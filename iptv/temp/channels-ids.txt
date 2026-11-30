@@ -48,7 +48,7 @@ IPTV-org#Canal Saude#CanalSaude.br@SD
 IPTV-org#Canal Sete (1080p)#CanalSete.br@SD
 IPTV-org#Canal START (720p)#CanalSTART.br@SD
 IPTV-org#Canal UOL (1080p)#CanalUOL.br@SD
-IPTV-org#Cartoon Network Latin America Brazil (720p) [Geo-blocked]#CartoonNetworkLatinAmerica.us@Brazil
+IPTV-org#Cartoon Network Latin America Brazil#CartoonNetworkLatinAmerica.us@Brazil
 IPTV-org#Catve FM (720p) [Not 24/7]#CatveFM.br@SD
 IPTV-org#Catve Master TV (720p) [Not 24/7]#CatveMasterTV.br@SD
 IPTV-org#Catve2 (720p)#Catve2.br@SD
@@ -312,6 +312,7 @@ IPTV-org#TV Camara (Brazil) (1080p)#TVCamara.br@SD
 IPTV-org#TV Camara 2 (1080p) [Not 24/7]#TVCamara2.br@SD
 IPTV-org#TV Camara Salvador (288p) [Not 24/7]#TVCamaraSalvador.br@SD
 IPTV-org#TV Cancao Nova (720p)#TVCancaoNova.br@SD
+IPTV-org#TV Caravelas (1080p)#TVCaravelas.br@SD
 IPTV-org#TV Carioca (720p)#TVCarioca.br@SD
 IPTV-org#TV Cidade de Petropolis (1080p) [Not 24/7]#TVCidadedePetropolis.br@SD
 IPTV-org#TV Cidade Verde Cuiaba#TVCidadeVerdeCuiaba.br@SD

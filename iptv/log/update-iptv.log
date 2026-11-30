@@ -10,18 +10,18 @@ Baixando: WhaleTVPlus...
 Baixando: IPTV-org...
 === 2. Extraindo metadados para temp/ ===
 === 3. Atualizando favorites/favorites-channels.txt ===
-Novos canais adicionados em favorites-channels.txt: 2
+Novos canais adicionados em favorites-channels.txt: 4
 Download e extração concluídos!
 === 1. Detectando novos canais para news-channels.log ===
-Adicionados 2 novos canais no topo de /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
+Adicionados 4 novos canais no topo de /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
 === 2. Atualizando arquivos de favoritos ===
 Arquivos sincronizados com sucesso:
    58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
    58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt
    58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-urls.txt
    58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-groups.txt
- 1832 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
- 2064 total
+ 1834 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
+ 2066 total
 === Gerando playlist final: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/LLS_TV.m3u ===
 Playlist gerada com sucesso! Total de canais: 58
 Limpando tags, números e palavras configuradas em clean-words.txt...
