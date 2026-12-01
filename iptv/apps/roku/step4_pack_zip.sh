@@ -249,6 +249,33 @@ end sub
 EOF
 sed -i "s|__M3U_URL__|${M3U_URL}|g" "${WORK_DIR}/components/MainScene/MainScene.brs"
 
+# Verifique também os colchetes nos outros arquivos .brs
+python3 -c '
+for path, reps in [
+    ("simple-iptv-edit/components/get_channel_list/get_channel_list.brs", [
+        ("maPath.Trim()", "maPath[1].Trim()"),
+        ("maGrp <> \"\"", "maGrp[1] <> \"\""),
+        ("groupName = maGrp\n", "groupName = maGrp[1]\n"),
+        ("tvgId = maId\n", "tvgId = maId[1]\n"),
+        ("title = maExtinf\n", "title = maExtinf[2]\n")
+    ]),
+    ("simple-iptv-edit/components/get_epg/get_epg.brs", [
+        ("p.title.GetText()", "p.title[0].GetText()"),
+        ("p.desc.GetText()", "p.desc[0].GetText()")
+    ]),
+    ("simple-iptv-edit/components/MainScene/MainScene.brs", [
+        ("m.descContent.translation =\n", "m.descContent.translation = [0, 0]\n"),
+        ("lbl1.translation = curY", "lbl1.translation = [0, curY]"),
+        ("lblHdr.translation = curY", "lblHdr.translation = [0, curY]"),
+        ("lbl2.translation = curY", "lbl2.translation = [0, curY]"),
+        ("m.descContent.translation = m.descScrollY", "m.descContent.translation = [0, m.descScrollY]")
+    ])
+]:
+    with open(path, "r", encoding="utf-8") as f: s = f.read()
+    for a, b in reps: s = s.replace(a, b)
+    with open(path, "w", encoding="utf-8") as f: f.write(s)
+'
+
 # Limpa arquivos desnecessarios e empacota o ZIP final
 rm -f "${WORK_DIR}/SimpleIPTVRoku.zip" "${WORK_DIR}/1.m3u" "${WORK_DIR}/README.md"
 rm -rf "${WORK_DIR}/.git"
