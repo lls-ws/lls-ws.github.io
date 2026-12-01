@@ -15,7 +15,7 @@ IPTV-org#Pluto TV Terror Trash#Terror
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Telecine Cult#Clássicos
 IPTV-org#Telecine Fun#Comédia
-IPTV-org#Telecine Premium#8Premium
+IPTV-org#Telecine Premium#Premium
 IPTV-org#Telecine Touch#Drama
 LG#161 Sony One Emoções#Sem EPG
 LG#162 FilmRise Séries Gratuitas#Séries
