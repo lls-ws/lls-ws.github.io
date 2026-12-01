@@ -207,6 +207,83 @@ awk -F'#' '
 sync_favorite_file "${FAV_GROUPS}" "${MAPPED_GROUPS_REF}" "NOGROUP"
 rm -f "${MAPPED_GROUPS_REF}" "${ACTIVE_TMP}"
 
+echo "=== 3. Herdando logos de canais semelhantes ==="
+
+python3 - "${FAV_LOGOS}" "${TEMP_DIR}/channels-logos.txt" << 'EOF'
+import sys, re
+
+fav_logos_file, temp_logos_file = sys.argv[1:3]
+
+def normalizar(nome):
+    # Remove numero inicial (ex: 2646 ), parenteses, colchetes e palavras genericas
+    n = re.sub(r"^\d+\s+", "", nome.lower())
+    n = re.sub(r"\([^)]*\)|\[[^\]]*\]", "", n)
+    n = re.sub(r"\b(tv|channel|brasil|brazil|br|hd|sd|720p|1080p|lite|plus|substituto|tcl|lg|pluto)\b", "", n)
+    n = re.sub(r"[^a-z0-9à-ú]+", " ", n).strip()
+    return n
+
+com_logo = []
+
+# 1. Coleta logos de referência tanto de favorites-logos.txt quanto de temp/channels-logos.txt
+for path in [fav_logos_file, temp_logos_file]:
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            for line in f:
+                l = line.rstrip("\r\n")
+                parts = l.split("#", 2)
+                if len(parts) == 3 and parts[2].strip().startswith("http"):
+                    norm = normalizar(parts[1])
+                    if norm:
+                        com_logo.append((norm, parts[2].strip()))
+    except FileNotFoundError:
+        pass
+
+# 2. Lê favorites-logos.txt e preenche os vazios
+linhas = []
+with open(fav_logos_file, "r", encoding="utf-8") as f:
+    for line in f:
+        l = line.rstrip("\r\n")
+        if not l:
+            continue
+        parts = l.split("#", 2)
+        if len(parts) == 3:
+            linhas.append([parts[0], parts[1], parts[2].strip()])
+
+herdados = 0
+for item in linhas:
+    prov, canal, url = item
+    if not url:
+        norm_alvo = normalizar(canal)
+        if not norm_alvo:
+            continue
+
+        melhor_url = ""
+        # 1ª tentativa: correspondência exata do nome limpo
+        for norm_ref, ref_url in com_logo:
+            if norm_alvo == norm_ref:
+                melhor_url = ref_url
+                break
+
+        # 2ª tentativa: um nome contém o outro (ex: "adrenalina pura" em "adrenalina pura halloween")
+        if not melhor_url:
+            for norm_ref, ref_url in com_logo:
+                if len(norm_alvo) >= 5 and len(norm_ref) >= 5:
+                    if norm_alvo in norm_ref or norm_ref in norm_alvo:
+                        melhor_url = ref_url
+                        break
+
+        if melhor_url:
+            item[2] = melhor_url
+            herdados += 1
+            print(f"  [LOGO HERDADO] {prov}#{canal} -> {melhor_url}")
+
+with open(fav_logos_file, "w", encoding="utf-8") as f:
+    for prov, canal, url in linhas:
+        f.write(f"{prov}#{canal}#{url}\n")
+
+print(f"Total de logos preenchidos por semelhança: {herdados}")
+EOF
+
 echo "Arquivos sincronizados com sucesso:"
 wc -l "${FAV_IDS}" "${FAV_LOGOS}" "${FAV_URLS}" "${FAV_GROUPS}" "${NEWS_LOG}"
 

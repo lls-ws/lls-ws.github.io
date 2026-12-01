@@ -1751,7 +1751,7 @@ Movieark#Film Plus Emotion
 Movieark#Film Plus Family
 Movieark#Filmelier TV
 Movieark#Filmelier TV Esperança
-Movieark#Filmelier TV Paixão
+#Movieark#Filmelier TV Paixão
 Movieark#Filmelier TV Vida Real
 Movieark#Medo TV
 #Movieark#Moviesphere

@@ -2,7 +2,7 @@
 
 # Fontes M3U [apsattv](https://www.apsattv.com) | [iptv-org](https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md)
 
-Total: 58 canais
+Total: 57 canais
 
 ### Provedores M3U Utilizados
 
@@ -12,7 +12,7 @@ Total: 58 canais
 * **IPTV-org (19 Canais)**
   * [br.m3u](https://iptv-org.github.io/iptv/countries/br.m3u)
 
-* **Movieark (14 Canais)**
+* **Movieark (13 Canais)**
   * [moviearkbr.m3u](https://www.apsattv.com/moviearkbr.m3u)
 
 * **Whale TV Plus (0 Canais)**
