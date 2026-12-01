@@ -1693,7 +1693,7 @@ SamsungTVPlus#2732 Moviesphere (BR)
 #WhaleTVPlus#World Poker Tour
 #WhaleTVPlus#Xtrem Sports
 #WhaleTVPlus#ZenLife
-IPTV-org#AMC Latin America Brazil (720p)
+#IPTV-org#AMC Latin America Brazil (720p)
 IPTV-org#AXN (Brazil) (720p)
 IPTV-org#CSI: Miami BR
 IPTV-org#NCIS (United States)
