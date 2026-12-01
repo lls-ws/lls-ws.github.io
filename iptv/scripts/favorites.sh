@@ -160,11 +160,22 @@ sync_favorite_file() {
     && mv "${TARGET_FILE}.tmp" "${TARGET_FILE}"
 }
 
+# ... (código anterior permanece igual até a chamada de sync_favorite_file para URLs) ...
+
 sync_favorite_file "${FAV_IDS}"    "${TEMP_DIR}/channels-ids.txt"   ""
 sync_favorite_file "${FAV_LOGOS}"  "${TEMP_DIR}/channels-logos.txt" ""
 sync_favorite_file "${FAV_URLS}"   "${TEMP_DIR}/channels-urls.txt"  ""
 
-# Gera referência de grupos a partir de config/groups-map.txt
+# Apaga os nomes dos grupos antigos em favorites-groups.txt (mantendo source_name#channel_name#)
+awk -F'#' '
+    {
+        gsub(/\r/, "", $0)
+        if ($0 == "") next
+        print $1 "#" $2 "#"
+    }
+' "${FAV_GROUPS}" > "${FAV_GROUPS}.tmp" && mv "${FAV_GROUPS}.tmp" "${FAV_GROUPS}"
+
+# Gera referência de grupos a partir de config/groups-map.txt (respeitando a ordem atual)
 MAPPED_GROUPS_REF=$(mktemp)
 awk -F'#' '
     idx == 1 {
@@ -198,3 +209,4 @@ rm -f "${MAPPED_GROUPS_REF}" "${ACTIVE_TMP}"
 
 echo "Arquivos sincronizados com sucesso:"
 wc -l "${FAV_IDS}" "${FAV_LOGOS}" "${FAV_URLS}" "${FAV_GROUPS}" "${NEWS_LOG}"
+

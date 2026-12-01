@@ -1,4 +1,3 @@
-IPTV-org#AMC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
 IPTV-org#AXN (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
 IPTV-org#CSI: Miami BR#https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png
 IPTV-org#NCIS (United States)#https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png
@@ -38,7 +37,6 @@ LG#920 Runtime Comédia#https://lge-static.ottera.tv/prod/run/linear_channel/thu
 LG#921 Runtime Ação#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_action_brazil_1400x2000.png
 LG#923 Sessao Trash#https://d2mxb63djushzm.cloudfront.net/images/Logo_SESSAOTRASH_400x200.png
 LG#924 Cindie TV#http://accio.its-newid.net/rt_channel/newid_rt077/lg_channels/img/channel_logo/default/channel_logo.png
-LG#925 Filmelier TV Vida Real#
 LG#940 Sony One Cinema#http://img.platform.wurl.dev/channel/1585/lg/9ed3aa/LG-Logo-PNG-100x100_v2.png
 Movieark#Ação Total TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvLs3tK7wPtRK_7phyNMead3BShGbYH4nXmA&s
 Movieark#Booh!#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl0je_3YrLEwiBHw8QYLHk30XIka8Ruym1oI3ZSjuQaQ&s
@@ -48,11 +46,13 @@ Movieark#Film Plus#https://www.jwave.com.br/wp-content/uploads/2026/05/Film-Plus
 Movieark#Film Plus Action#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-3-1024x576.jpg
 Movieark#Film Plus Emotion#https://yt3.googleusercontent.com/eGjUuYEUojgg-i0PY8kNUTwQ3pce1lbWonb2MTyMPfWFf0LrRuc_9Fm-SqVzHLbP-LRG30jaaw=s176-c-k-c0x00ffffff-no-rj-mo
 Movieark#Film Plus Family#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-5-1024x576.jpg
+Movieark#Filmelier TV#
+Movieark#Filmelier TV Esperança#
+Movieark#Filmelier TV Paixão#
+Movieark#Filmelier TV Vida Real#
 Movieark#Medo TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGay7mqY6LQSqwVNzii1aORvT7auOJBYEWpQ&s
 Movieark#Netmovies#https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png
 Redeitv#TOP MIX TV CANAL 4 FILMES#https://s3minio.webativa.com.br/redeitv/top-mix-tv-canal-4-filmes.png
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#
-SamsungTVPlus#2710 Filmelier Esperanca (BR)#
-SamsungTVPlus#2714 Filmelier TV (BR)#
 SamsungTVPlus#2732 Moviesphere (BR)#

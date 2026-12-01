@@ -10,8 +10,8 @@
 | Descrição | Total |
 | :-- | --: |
 | **Total de canais:** | **58** canais |
-| **Total com EPG** | **43** canais |
-| **Total sem EPG** | **15** canais |
+| **Total com EPG** | **41** canais |
+| **Total sem EPG** | **17** canais |
 
 ---
 #### Nota:
@@ -19,16 +19,15 @@
 * **11 canais de Séries**
 ---
 
-## Lista dos 15 Canais sem EPG
+## Lista dos 17 Canais sem EPG
 
 
-### LG (4 canais)
+### LG (3 canais)
 * `900` Dark Matter
-* `925` Filmelier Vida Real
 * `940` Sony One Cinema
 * `161` Sony One Emoções
 
-### Movieark (8 canais)
+### Movieark (12 canais)
 * Ação Total
 * Booh!
 * Cine Familia
@@ -36,11 +35,14 @@
 * Film Plus Action
 * Film Plus Emotion
 * Film Plus Family
+* Filmelier
+* Filmelier Esperança
+* Filmelier Paixão
+* Filmelier Vida Real
 * Medo
 
 ### Redeitv (1 canal)
 * Top Mix
 
-### SamsungTVPlus (2 canais)
+### SamsungTVPlus (1 canal)
 * `2670` Adrenalina Pura Halloween
-* `2710` Filmelier Esperanca

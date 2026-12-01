@@ -1,4 +1,3 @@
-IPTV-org#AMC Latin America Brazil (720p)#Top
 IPTV-org#AXN (Brazil) (720p)#Variedades
 IPTV-org#CSI: Miami BR#Séries
 IPTV-org#NCIS (United States)#Séries
@@ -38,7 +37,6 @@ LG#920 Runtime Comédia#Comédia
 LG#921 Runtime Ação#Ação
 LG#923 Sessao Trash#Terror
 LG#924 Cindie TV#Top
-LG#925 Filmelier TV Vida Real#Drama
 LG#940 Sony One Cinema#Ação
 Movieark#Ação Total TV#Ação
 Movieark#Booh!#Terror
@@ -48,11 +46,13 @@ Movieark#Film Plus#Top
 Movieark#Film Plus Action#Ação
 Movieark#Film Plus Emotion#Drama
 Movieark#Film Plus Family#Família
+Movieark#Filmelier TV#Top
+Movieark#Filmelier TV Esperança#Drama
+Movieark#Filmelier TV Paixão#Top
+Movieark#Filmelier TV Vida Real#Drama
 Movieark#Medo TV#Terror
 Movieark#Netmovies#Top
 Redeitv#TOP MIX TV CANAL 4 FILMES#Variedades
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Top
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Terror
-SamsungTVPlus#2710 Filmelier Esperanca (BR)#Drama
-SamsungTVPlus#2714 Filmelier TV (BR)#Top
 SamsungTVPlus#2732 Moviesphere (BR)#Top
