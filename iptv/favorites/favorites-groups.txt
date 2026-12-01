@@ -47,8 +47,8 @@ Movieark#Film Plus Action#Sem EPG
 Movieark#Film Plus Emotion#Sem EPG
 Movieark#Film Plus Family#Sem EPG
 Movieark#Filmelier TV#Top
-Movieark#Filmelier TV Esperança#Top
-Movieark#Filmelier TV Vida Real#Top
+Movieark#Filmelier TV Esperança#Sem EPG
+Movieark#Filmelier TV Vida Real#Sem EPG
 Movieark#Medo TV#Sem EPG
 Movieark#Netmovies#Top
 Redeitv#TOP MIX TV CANAL 4 FILMES#Sem EPG
