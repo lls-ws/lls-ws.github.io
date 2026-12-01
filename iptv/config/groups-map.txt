@@ -1,13 +1,14 @@
 Premium#Premium
-Sony#Sony Channel|Sony One Cinema
-Séries#Séries|Series|CSI|NCIS|TV Series|FilmRise|Aliens|Sony One Emoções
+Sony#Sony Channel
+Séries#Séries|Series|CSI|NCIS|TV Series|FilmRise|Aliens
 Clássicos#Clássicos|Classicos|Classic|Classique|Cult|Channel Network
-Terror#Terror|Espanto|Halloween|Trash|Medo|Booh!
+Terror#Terror|Espanto|Trash
 Suspense#Suspense|Crime|Criminais
-Ficção#Sci-Fi|Ficção|Ficcao|Scifi|Dark Matter
+Ficção#Sci-Fi|Ficção|Ficcao|Scifi
 Comédia#Comédia|Comedia|Fun
 Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperança|Esperanca|Vida Real
 Família#Familia|Família|Family|Aventura
 Ação#Ação|Acao|Action|Luta
-Variedades#A&E|AXN|Filmzie|Nacionais|Movie Mania|TOP MIX
-Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Film Plus|Netmovies|Sucessos
+Variedades#AXN
+Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Netmovies|Sucessos
+Sem EPG#Sony One Cinema|Film Plus|Ação Total|Dark Matter|Halloween|Booh!|Medo|Filmelier Esperança|Filmelier Vida Real|Cine Familia|Sony One Emoções|TOP MIX|
