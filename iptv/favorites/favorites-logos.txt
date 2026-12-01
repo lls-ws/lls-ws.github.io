@@ -46,12 +46,12 @@ Movieark#Film Plus#https://www.jwave.com.br/wp-content/uploads/2026/05/Film-Plus
 Movieark#Film Plus Action#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-3-1024x576.jpg
 Movieark#Film Plus Emotion#https://yt3.googleusercontent.com/eGjUuYEUojgg-i0PY8kNUTwQ3pce1lbWonb2MTyMPfWFf0LrRuc_9Fm-SqVzHLbP-LRG30jaaw=s176-c-k-c0x00ffffff-no-rj-mo
 Movieark#Film Plus Family#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-5-1024x576.jpg
-Movieark#Filmelier TV#
-Movieark#Filmelier TV Esperança#
-Movieark#Filmelier TV Vida Real#https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png
+Movieark#Filmelier TV#https://yt3.googleusercontent.com/_vATl2NPfiD7rocQVCzaUFilT83YPW7-VHASIhs_6yVgY2jlFUmd6j89jARhfbLaKy-JQkuD9g=s160-c-k-c0x00ffffff-no-rj
+Movieark#Filmelier TV Esperança#https://yt3.googleusercontent.com/hLEshhWnDH-pwrFJbRTv2pJ6wQH7rdv2BR2TKHs8yS4kBYkBRWz--UNi1E-m0FMOGq5rgKoC=s160-c-k-c0x00ffffff-no-rj
+Movieark#Filmelier TV Vida Real#https://yt3.googleusercontent.com/OAwx_vwElWh-0lXjYKYTCa9x-7dA1jE90QogEdoV5vGtN537NhHi4hokXvHb_I27bngP7rrtsA=s160-c-k-c0x00ffffff-no-rj
 Movieark#Medo TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGay7mqY6LQSqwVNzii1aORvT7auOJBYEWpQ&s
 Movieark#Netmovies#https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png
 Redeitv#TOP MIX TV CANAL 4 FILMES#https://s3minio.webativa.com.br/redeitv/top-mix-tv-canal-4-filmes.png
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png
-SamsungTVPlus#2732 Moviesphere (BR)#
+SamsungTVPlus#2732 Moviesphere (BR)#https://static.wikia.nocookie.net/logopedia/images/3/3f/MovieSphere_2022_logo.svg/revision/latest/scale-to-width-down/200?cb=20250814091532

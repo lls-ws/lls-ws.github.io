@@ -9,9 +9,9 @@ https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/playlist.m3u8
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=cindietv&channel_id=newid_rt077&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=d3f60e44-cb709537-6a6b3eaf-d9186bf8&live_type=retransmission
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.jwave.com.br/wp-content/uploads/2026/05/Film-Plus-1068x601.jpg" group-title="Top",Film Plus
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/aab19982787e483a8350a1ba06826cab/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Top",Filmelier
+#EXTINF:-1 tvg-id="FilmelierTV.us@BR" tvg-logo="https://yt3.googleusercontent.com/_vATl2NPfiD7rocQVCzaUFilT83YPW7-VHASIhs_6yVgY2jlFUmd6j89jARhfbLaKy-JQkuD9g=s160-c-k-c0x00ffffff-no-rj" group-title="Top",Filmelier
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/59df292b969c470fb6201c8c99dc02de/playlist.m3u8
-#EXTINF:-1 tvg-id="MovieSphere.us@BR" tvg-logo="" group-title="Top",Moviesphere
+#EXTINF:-1 tvg-id="MovieSphere.us@BR" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/MovieSphere_2022_logo.svg/revision/latest/scale-to-width-down/200?cb=20250814091532" group-title="Top",Moviesphere
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-moviespherebrazil-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVNetmovies.us@BR" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" group-title="Top",Netmovies
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalcon/RestreamLive/v1/6a731cc3056f7bc47781e9fc/main.m3u8
@@ -57,9 +57,9 @@ https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 https://amg00711-amg00711c11-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00711-amg00711c11-amgplt0026/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/eGjUuYEUojgg-i0PY8kNUTwQ3pce1lbWonb2MTyMPfWFf0LrRuc_9Fm-SqVzHLbP-LRG30jaaw=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Drama",Film Plus Emotion
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/c2483f88d9b34e3abbea1544f72ddb16/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Drama",Filmelier Esperança
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/hLEshhWnDH-pwrFJbRTv2pJ6wQH7rdv2BR2TKHs8yS4kBYkBRWz--UNi1E-m0FMOGq5rgKoC=s160-c-k-c0x00ffffff-no-rj" group-title="Drama",Filmelier Esperança
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/d8c82ef3962a4866bbff81317936d8cf/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png" group-title="Drama",Filmelier Vida Real
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/OAwx_vwElWh-0lXjYKYTCa9x-7dA1jE90QogEdoV5vGtN537NhHi4hokXvHb_I27bngP7rrtsA=s160-c-k-c0x00ffffff-no-rj" group-title="Drama",Filmelier Vida Real
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/565cfbea4dd84fe9af37cf67e9036de7/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineDrama.us@BR" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png" group-title="Drama",Pluto Drama
 https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8

@@ -10,8 +10,8 @@
 | Descrição | Total |
 | :-- | --: |
 | **Total de canais:** | **57** canais |
-| **Total com EPG** | **41** canais |
-| **Total sem EPG** | **16** canais |
+| **Total com EPG** | **42** canais |
+| **Total sem EPG** | **15** canais |
 
 ---
 #### Nota:
@@ -19,7 +19,7 @@
 * **11 canais de Séries**
 ---
 
-## Lista dos 16 Canais sem EPG
+## Lista dos 15 Canais sem EPG
 
 
 ### LG (3 canais)
@@ -27,7 +27,7 @@
 * `940` Sony One Cinema
 * `161` Sony One Emoções
 
-### Movieark (11 canais)
+### Movieark (10 canais)
 * Ação Total
 * Booh!
 * Cine Familia
@@ -35,7 +35,6 @@
 * Film Plus Action
 * Film Plus Emotion
 * Film Plus Family
-* Filmelier
 * Filmelier Esperança
 * Filmelier Vida Real
 * Medo

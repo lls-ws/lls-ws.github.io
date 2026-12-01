@@ -207,6 +207,48 @@ awk -F'#' '
 sync_favorite_file "${FAV_GROUPS}" "${MAPPED_GROUPS_REF}" "NOGROUP"
 rm -f "${MAPPED_GROUPS_REF}" "${ACTIVE_TMP}"
 
+# Preenche IDs vazios em favorites-ids.txt buscando correspondência exata no config/channels.xml
+CHANNELS_XML="${CONFIG_DIR}/channels.xml"
+if [ -f "${CHANNELS_XML}" ]; then
+    python3 - "${FAV_IDS}" "${CHANNELS_XML}" << 'EOF'
+import sys, re
+import xml.etree.ElementTree as ET
+
+fav_ids_file, xml_file = sys.argv[1:3]
+
+def norm(s):
+    s = re.sub(r"^\d+\s+", "", s.lower())
+    s = re.sub(r"\([^)]*\)|\[[^\]]*\]", "", s)
+    return re.sub(r"[^a-z0-9à-ú]+", "", s)
+
+xml_map = {}
+for ch in ET.parse(xml_file).findall(".//channel"):
+    xid = ch.attrib.get("xmltv_id", "").strip()
+    name = (ch.text or "").strip()
+    if xid and name:
+        xml_map[norm(name)] = xid
+
+linhas = []
+with open(fav_ids_file, "r", encoding="utf-8") as f:
+    for line in f:
+        l = line.rstrip("\r\n")
+        if not l:
+            continue
+        parts = l.split("#", 2)
+        if len(parts) == 3:
+            prov, canal, cur_id = parts[0], parts[1], parts[2].strip()
+            if not cur_id:
+                matched = xml_map.get(norm(canal), "")
+                if matched:
+                    cur_id = matched
+                    print(f"  [ID HERDADO DO XML] {prov}#{canal} -> {cur_id}")
+            linhas.append(f"{prov}#{canal}#{cur_id}\n")
+
+with open(fav_ids_file, "w", encoding="utf-8") as f:
+    f.writelines(linhas)
+EOF
+fi
+
 echo "=== 3. Herdando logos de canais semelhantes ==="
 
 python3 - "${FAV_LOGOS}" "${TEMP_DIR}/channels-logos.txt" << 'EOF'
