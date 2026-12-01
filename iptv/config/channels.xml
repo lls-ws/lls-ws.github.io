@@ -3,8 +3,7 @@
   <!-- 1 Canal via Matt Huisman (i.mjh.nz) -->
   <channel site="i.mjh.nz" site_id="PlutoTV/br#63eb9fdda995710008991c54" lang="pt" xmltv_id="NCIS.us@BR">NCIS</channel>  
 
-  <!-- 7 Canais via Mi TV (mi.tv) -->
-  <channel site="mi.tv" site_id="br#amc-hd" lang="pt" xmltv_id="AMCLatinAmerica.us@Brazil">AMC HD</channel>
+  <!-- 6 Canais via Mi TV (mi.tv) -->
   <channel site="mi.tv" site_id="br#axn" lang="pt" xmltv_id="AXN.br@SD">AXN</channel>
   <channel site="mi.tv" site_id="br#sony" lang="pt" xmltv_id="SonyChannel.br@SD">Sony</channel>
   <channel site="mi.tv" site_id="br#telecine-cult" lang="pt" xmltv_id="TelecineCult.br@SD">Telecine Cult</channel>
