@@ -16,18 +16,18 @@ Download e extração concluídos!
 Adicionados 4 novos canais no topo de /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
 === 2. Atualizando arquivos de favoritos ===
 Arquivos sincronizados com sucesso:
-   58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
-   58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt
-   58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-urls.txt
-   58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-groups.txt
+   59 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
+   59 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt
+   59 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-urls.txt
+   59 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-groups.txt
  1834 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
- 2066 total
+ 2070 total
 === Gerando playlist final: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/LLS_TV.m3u ===
-Playlist gerada com sucesso! Total de canais: 58
+Playlist gerada com sucesso! Total de canais: 59
 Limpando tags, números e palavras configuradas em clean-words.txt...
 Formatando nomes configurados em format-names.txt...
 Ordenando playlist por prioridade de grupos (groups-map-order.txt)...
-Playlist ordenada com sucesso! (58 canais organizados)
+Playlist ordenada com sucesso! (59 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
 Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 57)
-Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (58 total | 43 com EPG | 15 sem EPG)
+Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (59 total | 42 com EPG | 17 sem EPG)
