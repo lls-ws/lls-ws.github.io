@@ -21,7 +21,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p iptv/log iptv/temp iptv/config
-          cp .github/workflows/update-iptv.yml iptv/config/update-iptv.yml
+          cp .github/workflows/update-iptv.yml iptv/config/update-iptv.yml iptv/config/sync-wiki.yml
           chmod +x iptv/run.sh iptv/scripts/*.sh
           bash iptv/run.sh all 2>&1 | tee iptv/log/update-iptv.log
 
