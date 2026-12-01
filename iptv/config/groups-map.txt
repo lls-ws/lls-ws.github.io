@@ -1,5 +1,5 @@
 Premium#Premium
-Sony#Sony Channel
+Sony#Sony Channel|Sony One Cinema
 Séries#Séries|Series|CSI|NCIS|TV Series|FilmRise|Aliens|Sony One Emoções
 Clássicos#Clássicos|Classicos|Classic|Classique|Cult|Channel Network
 Terror#Terror|Espanto|Halloween|Trash|Medo|Booh!
@@ -8,6 +8,6 @@ Ficção#Sci-Fi|Ficção|Ficcao|Scifi|Dark Matter
 Comédia#Comédia|Comedia|Fun
 Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperança|Esperanca|Vida Real
 Família#Familia|Família|Family|Aventura
-Ação#Ação|Acao|Action|Luta|Sony One Cinema
+Ação#Ação|Acao|Action|Luta
 Variedades#A&E|AXN|Filmzie|Nacionais|Movie Mania|TOP MIX
 Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Film Plus|Netmovies|Sucessos

@@ -37,7 +37,7 @@ LG#920 Runtime Comédia#Comédia
 LG#921 Runtime Ação#Ação
 LG#923 Sessao Trash#Terror
 LG#924 Cindie TV#Top
-LG#940 Sony One Cinema#Ação
+LG#940 Sony One Cinema#Sony
 Movieark#Ação Total TV#Ação
 Movieark#Booh!#Terror
 Movieark#Cine Familia#Família
