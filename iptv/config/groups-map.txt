@@ -1,7 +1,7 @@
-Premium#Premium
+8Premium#Premium
 Sony#Sony Channel
 Sem EPG#Sony One Cinema|Film Plus|Ação Total|Dark Matter|Halloween|Booh!|Medo|Filmelier Esperança|Filmelier Vida Real|Cine Familia|Sony One Emoções|TOP MIX
-Séries#Séries|Series|CSI|NCIS|TV Series|FilmRise|Aliens
+Séries#Séries|Series|CSI|NCIS|TV Series|FilmRise|Aliens|AXN
 Clássicos#Clássicos|Classicos|Classic|Classique|Cult|Channel Network
 Terror#Terror|Espanto|Trash
 Suspense#Suspense|Crime|Criminais
@@ -10,5 +10,4 @@ Comédia#Comédia|Comedia|Fun
 Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperança|Esperanca|Vida Real
 Família#Familia|Família|Family|Aventura
 Ação#Ação|Acao|Action|Luta
-Variedades#AXN
 Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Netmovies|Sucessos
