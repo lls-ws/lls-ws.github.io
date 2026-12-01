@@ -13,7 +13,7 @@ IPTV-org#Pluto TV Series Criminais#Séries
 IPTV-org#Pluto TV Series Drama#Séries
 IPTV-org#Pluto TV Series Sci-Fi#Séries
 IPTV-org#Pluto TV Terror Trash#Terror
-IPTV-org#Sony Channel (Brazil) (720p)#Variedades
+IPTV-org#Sony Channel (Brazil) (720p)#Top
 IPTV-org#Telecine Cult#Clássicos
 IPTV-org#Telecine Fun#Comédia
 IPTV-org#Telecine Premium#Top
@@ -39,7 +39,7 @@ LG#921 Runtime Ação#Ação
 LG#923 Sessao Trash#Terror
 LG#924 Cindie TV#Top
 LG#925 Filmelier TV Vida Real#Drama
-LG#940 Sony One Cinema#Top
+LG#940 Sony One Cinema#Ação
 Movieark#Ação Total TV#Ação
 Movieark#Booh!#Terror
 Movieark#Cine Familia#Família
@@ -51,7 +51,7 @@ Movieark#Film Plus Family#Família
 Movieark#Medo TV#Terror
 Movieark#Netmovies#Top
 Redeitv#TOP MIX TV CANAL 4 FILMES#Variedades
-SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Ação
+SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Top
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Terror
 SamsungTVPlus#2710 Filmelier Esperanca (BR)#Drama
 SamsungTVPlus#2714 Filmelier TV (BR)#Top
