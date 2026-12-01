@@ -40,7 +40,7 @@ LG#924 Cindie TV#http://accio.its-newid.net/rt_channel/newid_rt077/lg_channels/i
 LG#940 Sony One Cinema#http://img.platform.wurl.dev/channel/1585/lg/9ed3aa/LG-Logo-PNG-100x100_v2.png
 Movieark#Ação Total TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvLs3tK7wPtRK_7phyNMead3BShGbYH4nXmA&s
 Movieark#Booh!#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl0je_3YrLEwiBHw8QYLHk30XIka8Ruym1oI3ZSjuQaQ&s
-Movieark#Cine Familia#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGMr_V-oGaLlMj-PcLRfMAAQISoBAX81fX5Jw-QkuAgQ&s
+Movieark#Cine Familia#https://yt3.googleusercontent.com/z3_Zb1xdf1HKV7-wda8AmN8HKyM00njbTnp1lcyqZKK5HR4vWkL_fa9XuPjlD6KImCehmYRX1KY=s160-c-k-c0x00ffffff-no-rj
 Movieark#CSI New York#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF-QF9AQJTxZYUTQIfi8RYaT1-9eSeZwHukjQ4lgCl4g&s=10
 Movieark#Film Plus#https://www.jwave.com.br/wp-content/uploads/2026/05/Film-Plus-1068x601.jpg
 Movieark#Film Plus Action#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-3-1024x576.jpg
