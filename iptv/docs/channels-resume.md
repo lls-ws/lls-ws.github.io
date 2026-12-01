@@ -23,6 +23,7 @@
 
 * **Roku Express 3930br (3 canais não funcionando)**
   * A&E
+  * AMC
   * Telecine Action
   * Studio Universal
   
