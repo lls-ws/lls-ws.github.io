@@ -1,71 +1,39 @@
-name: Sincronizar Docs com a Wiki
+name: Atualizar Playlist IPTV (LLS_TV.m3u)
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'iptv/README.md'
-      - 'iptv/docs/*.md'
-      - '.github/workflows/sync-wiki.yml'
-  workflow_run:
-    workflows:
-      - "Atualizar Playlist IPTV (LLS_TV.m3u)"
-    types:
-      - completed
+  # Executa toda segunda-feira às 05:00 (horário de Brasília / 08:00 UTC)
+  schedule:
+    - cron: '0 8 * * 1'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  sync-wiki:
+  build-playlist:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Checkout do repositório principal
+      - name: Baixar repositório
         uses: actions/checkout@v4
 
-      - name: Checkout do repositório da Wiki
-        uses: actions/checkout@v4
-        with:
-          repository: lls-ws/lls-ws.github.io.wiki
-          token: ${{ secrets.GITHUB_TOKEN }}
-          path: wiki-repo
-
-      - name: Copiar e mapear arquivos Markdown para a Wiki
+      - name: Executar scripts IPTV
         run: |
-          cp iptv/README.md wiki-repo/Home.md
-          [ -f iptv/docs/m3u-sources.md ]      && cp iptv/docs/m3u-sources.md      wiki-repo/Fontes-M3U.md
-          [ -f iptv/docs/epg-sources.md ]      && cp iptv/docs/epg-sources.md      wiki-repo/Fontes-EPG.md
-          [ -f iptv/docs/channels-summary.md ] && cp iptv/docs/channels-summary.md wiki-repo/Balanco-Canais-EPG.md
-          [ -f iptv/docs/channels-resume.md ]  && cp iptv/docs/channels-resume.md  wiki-repo/Compatibilidade-Apps.md
+          set -o pipefail
+          mkdir -p iptv/log iptv/temp iptv/config
+          cp .github/workflows/update-iptv.yml iptv/config/update-iptv.yml
+          cp .github/workflows/update-iptv.yml iptv/config/sync-wiki.yml
+          chmod +x iptv/run.sh iptv/scripts/*.sh
+          bash iptv/run.sh all 2>&1 | tee iptv/log/update-iptv.log
 
-          cat << 'EOF' > wiki-repo/_Sidebar.md
-          ### 📺 LLS-WS IPTV
-          * **[🏠 Início & Documentação](Home)**
-
-          ### 📊 Relatórios & Fontes
-          * **[📡 Fontes M3U](Fontes-M3U)**
-          * **[📅 Fontes EPG](Fontes-EPG)**
-          * **[📈 Balanço & Canais sem EPG](Balanco-Canais-EPG)**
-          * **[📱 Compatibilidade & Apps](Compatibilidade-Apps)**
-
-          ---
-          **Links Diretos**
-          * [Playlist M3U](/iptv/LLS_TV.m3u)
-          * [Portal Público](/)
-          * [Repositório EPG](../../epg)
-          EOF
-
-      - name: Commit e Push para a Wiki
-        working-directory: wiki-repo
+      - name: Salvar alterações no GitHub (Commit & Push)
         run: |
-          git config user.name "GitHub Action"
-          git config user.email "action@github.com"
-          git add .
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add -f iptv/LLS_TV.m3u iptv/log/ iptv/temp/channels-*.txt iptv/config/update-iptv.yml iptv/config/sync-wiki.yml iptv/docs/ iptv/favorites/
           if ! git diff --staged --quiet; then
-            git commit -m "docs: atualiza Wiki automaticamente"
+            git commit -m "chore(iptv): atualização automática LLS_TV.m3u e relatórios"
             git push
           else
-            echo "Nenhuma alteração detectada para a Wiki."
+            echo "Nenhuma alteração detectada nos canais ou URLs."
           fi

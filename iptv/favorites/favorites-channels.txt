@@ -8,6 +8,7 @@
 #IPTV-org#AgroMais (720p)
 #IPTV-org#Alpha Channel (720p)
 #IPTV-org#Amazon Sat (1080p)
+#IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#Angel TV Portuguese (720p)
 #IPTV-org#Araruna TV
 #IPTV-org#Araruna TV (614p)
@@ -48,6 +49,7 @@
 #IPTV-org#Canal Sete (1080p)
 #IPTV-org#Canal START (720p)
 #IPTV-org#Canal UOL (1080p)
+#IPTV-org#Cartoon Network Latin America Brazil
 #IPTV-org#Cartoon Network Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#Catve FM (720p) [Not 24/7]
 #IPTV-org#Catve Master TV (720p) [Not 24/7]
@@ -302,10 +304,12 @@
 #IPTV-org#TV Brasil Oeste (720p)
 #IPTV-org#TV BRICS Portuguese (1080p)
 #IPTV-org#TV Brusque (720p)
+#IPTV-org#TV CAJUI WEB (720p)
 #IPTV-org#TV Camara (Brazil) (1080p)
 #IPTV-org#TV Camara 2 (1080p) [Not 24/7]
 #IPTV-org#TV Camara Salvador (288p) [Not 24/7]
 #IPTV-org#TV Cancao Nova (720p)
+#IPTV-org#TV Caravelas (1080p)
 #IPTV-org#TV Carioca (720p)
 #IPTV-org#TV Cidade de Petropolis (1080p) [Not 24/7]
 #IPTV-org#TV Cidade Verde Cuiaba
@@ -338,6 +342,7 @@
 #IPTV-org#TV Liberdade (720p) [Not 24/7]
 #IPTV-org#TV Life America (720p)
 #IPTV-org#TV Litoral RN (720p)
+#IPTV-org#TV Maanaim (720p) [Not 24/7]
 #IPTV-org#TV Mackenzie (480p)
 #IPTV-org#TV Mais Marica (1080p)
 #IPTV-org#TV Mana Brasil (1080p)
@@ -582,6 +587,11 @@
 #LG#897 Xumo Filmes Grátis
 #LG#898 NEW KMOVIES
 #LG#899 American Classics
+#LG#907 Pluto TV Filmes Nacionais
+#LG#909 Pluto TV Cine Romance
+#LG#910 Spark TV Luz E Amor
+#LG#911 Pluto TV Cine Comédia Romântica
+#LG#918 Runtime Romance
 #LG#925 Filmelier TV Vida Real
 #LG#926 Filmelier TV Esperança
 #LG#927 Filmelier TV Paixão
@@ -592,6 +602,8 @@
 #Movieark#3 Palavrinhas
 #Movieark#Acelerados
 #Movieark#Adoro Cinema
+#Movieark#Adrenalina Pura TV
+#Movieark#Adrenalina Pura TV Halloween
 #Movieark#Agro360
 #Movieark#Amor de Aluguel by Noverama TV
 #Movieark#Andromeda
@@ -632,6 +644,7 @@
 #Movieark#Fatos Desconhecidos
 #Movieark#FIFA+
 #Movieark#Film Plus Shorts
+#Movieark#Filmelier TV Paixão
 #Movieark#FilmRise Séries Gratuitas
 #Movieark#FitDance
 #Movieark#FREETV CRIME
@@ -654,6 +667,7 @@
 #Movieark#MasterChef Brasil
 #Movieark#Metropoles
 #Movieark#Moranguinho
+#Movieark#Moviesphere
 #Movieark#Mr.Bean
 #Movieark#Mr.Bean Live Action
 #Movieark#Mundo
@@ -682,6 +696,7 @@
 #Movieark#Record News
 #Movieark#Red Bull TV
 #Movieark#Rede Vida
+#Movieark#Romance Channel
 #Movieark#Rookie Blue
 #Movieark#Runtime Ação
 #Movieark#Runtime Comédia
@@ -1252,9 +1267,8 @@
 #SamsungTVPlus#2640 Grjingo Filmes de Faroeste (BR)
 #SamsungTVPlus#2645 Runtime Ação (BR)
 #SamsungTVPlus#2645 Runtime Ação alt (BR)
-SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
-SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 #SamsungTVPlus#2685 Cindie Lite Portuguese (BR)
+#SamsungTVPlus#2695 MyTime Movie Network (BR)
 #SamsungTVPlus#2695 MyTime Movie Network alt (BR)
 #SamsungTVPlus#2697 Film Plus TV (BR)
 #SamsungTVPlus#2705 Spark TV (BR)
@@ -1263,7 +1277,6 @@ SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 #SamsungTVPlus#2714 Filmelier TV (BR)
 #SamsungTVPlus#2720 Runtime TV e Filmes (BR)
 #SamsungTVPlus#2725 Sony One Cinema (BR)
-SamsungTVPlus#2732 Moviesphere (BR)
 #SamsungTVPlus#Assombrações
 #SamsungTVPlus#Canal UOL (BR) via PLuto
 #SamsungTVPlus#Kenan & Kel
@@ -1693,7 +1706,6 @@ SamsungTVPlus#2732 Moviesphere (BR)
 #WhaleTVPlus#World Poker Tour
 #WhaleTVPlus#Xtrem Sports
 #WhaleTVPlus#ZenLife
-#IPTV-org#AMC Latin America Brazil (720p)
 IPTV-org#AXN (Brazil) (720p)
 IPTV-org#CSI: Miami BR
 IPTV-org#NCIS (United States)
@@ -1722,25 +1734,18 @@ LG#903 Pluto TV Cine Comédia
 LG#904 Pluto TV Cine Drama
 LG#905 Pluto TV Cine Terror
 LG#906 Filmes Suspense
-#LG#907 Pluto TV Filmes Nacionais
 LG#908 Pluto TV Cine Clássicos
-#LG#909 Pluto TV Cine Romance
-#LG#910 Spark TV Luz E Amor
-#LG#911 Pluto TV Cine Comédia Romântica
 LG#912 Pluto TV Ficção Científica
 LG#913 Pluto TV Cine Família
 LG#915 Runtime
 LG#916 CinEspanto
 LG#917 Runtime Crime
-#LG#918 Runtime Romance
 LG#919 Runtime Familia
 LG#920 Runtime Comédia
 LG#921 Runtime Ação
 LG#923 Sessao Trash
 LG#924 Cindie TV
 LG#940 Sony One Cinema
-#Movieark#Adrenalina Pura TV
-#Movieark#Adrenalina Pura TV Halloween
 Movieark#Ação Total TV
 Movieark#Booh!
 Movieark#Cine Familia
@@ -1751,11 +1756,10 @@ Movieark#Film Plus Emotion
 Movieark#Film Plus Family
 Movieark#Filmelier TV
 Movieark#Filmelier TV Esperança
-#Movieark#Filmelier TV Paixão
 Movieark#Filmelier TV Vida Real
 Movieark#Medo TV
-#Movieark#Moviesphere
 Movieark#Netmovies
-#Movieark#Romance Channel
 Redeitv#TOP MIX TV CANAL 4 FILMES
-#SamsungTVPlus#2695 MyTime Movie Network (BR)
+SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
+SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
+SamsungTVPlus#2732 Moviesphere (BR)

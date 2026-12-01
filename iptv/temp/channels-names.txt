@@ -400,6 +400,229 @@ IPTV-org#UniTV Porto Alegre (480p)
 IPTV-org#VEJA+ TV (1080p)
 IPTV-org#VRT Channel (720p)
 IPTV-org#WooHoo (720p)
+LG#126 Veja+
+LG#127 Jovem Pan
+LG#129 Bloomberg TV+
+LG#130 SBT News
+LG#131 Rádio BandNews FM
+LG#132 CNN Brasil
+LG#133 CNN MONEY
+LG#134 Times Brasil
+LG#135 Bandeirantes
+LG#137 TIME
+LG#138 Pluto TV Record News
+LG#140 Euronews Português
+LG#141 USA TODAY News
+LG#142 CBS News 24/7
+LG#143 Metropoles
+LG#144 Pluto TV Canal UOL
+LG#146 Superfinanças
+LG#147 AuriVerde Brasil
+LG#151 Terraviva
+LG#152 Canal Rural
+LG#153 Brintv
+LG#155 TV Aparecida
+LG#156 Rede Vida
+LG#158 The Chosen
+LG#159 Malhacao
+LG#160 The Walking Dead by AMC
+LG#161 Sony One Emoções
+LG#162 FilmRise Séries Gratuitas
+LG#163 Z Nation Brazil
+LG#164 Misty
+LG#165 ROMCOM K-Drama
+LG#166 PlayTV
+LG#167 Amor de Aluguel by Noverama TV
+LG#170 Heartland
+LG#171 Rookie Blue
+LG#191 Porta TV
+LG#192 DiaTV
+LG#193 Podpah
+LG#194 TV Flow
+LG#195 Manual do Mundo
+LG#198 CARAS+
+LG#205 IA Channel
+LG#206 Canal Like+
+LG#209 TVPS
+LG#230 Receitas FAST
+LG#232 Tastemade
+LG#236 Homeful
+LG#237 NEW KFOOD
+LG#240 TRAVEL PLUS
+LG#243 FashionTV
+LG#244 WhE Play
+LG#245 This Old House
+LG#246 JOURNY TV
+LG#247 Trace Sport Stars
+LG#249 O Encantador de Cães
+LG#280 The Pet Collective
+LG#281 FailArmy
+LG#282 My Little Pet
+LG#283 Just for Laughs Gags
+LG#284 Comedy Central Pluto TV
+LG#285 We Play
+LG#301 Nature Time
+LG#302 WeatherSpy
+LG#306 Stingray Naturescape
+LG#307 Pluto TV Natureza
+LG#310 Smithsonian Channel Pluto TV
+LG#313 WedoAmorPielSalvaje
+LG#351 Sony One Shark Tank Brasil
+LG#352 MasterChef Brasil
+LG#355 Pluto TV Negócio Fechado
+LG#356 MTV Catfish
+LG#358 Pluto TV Animais
+LG#359 Pluto TV Vida Real
+LG#360 Pluto TV História
+LG#379 Fatos Desconhecidos
+LG#380 Pluto TV Investigação
+LG#381 Os Arquivos do FBI
+LG#382 Assombrações
+LG#383 Pluto TV Mistérios
+LG#406 MTV Pluto TV
+LG#407 MTV Com o Ex
+LG#408 MTV Are you the One?
+LG#409 MTV Jovens e Mães
+LG#410 MTV Shore
+LG#411 Pluto TV Retrô
+LG#412 Detetives Médicos
+LG#420 Weekly Idol
+LG#421 SMTOWN
+LG#520 Pluto TV KFOOD
+LG#521 PBS Digital Studios
+LG#522 Gusto TV
+LG#523 NatureVision
+LG#524 Arirang
+LG#525 YTN
+LG#526 Newsmax2
+LG#527 Bloomberg Originals
+LG#528 SPEEDVISION
+LG#531 Highway To Heaven Brazil
+LG#533 Pluto TV Turbo
+LG#534 BET Pluto TV
+LG#537 NEW KPOP
+LG#538 This Is Happening
+LG#540 Powernation
+LG#541 K-STAR GOLF
+LG#542 Refresh my Soul CBS
+LG#544 Pluto TV Esportes
+LG#545 KBS World
+LG#600 DPA
+LG#601 Winx Club TV
+LG#602 Turma Da Monica
+LG#604 El Reino Infantil POR
+LG#605 Dove Channel
+LG#606 Super Onze
+LG#608 Pluto TV Junior
+LG#609 Nick Jr. Club
+LG#611 Pluto TV Kids
+LG#612 Bob Esponja Calça Quadrada
+LG#613 Nickelodeon Clássico
+LG#614 Baby Einstein
+LG#615 Oggy e as Baratas Tontas
+LG#616 Os Padrinhos Mágicos
+LG#617 Nickelodeon Toons
+LG#618 Beyblade
+LG#620 Cocobi
+LG#621 Kongsuni
+LG#622 TOBOT
+LG#623 Robocar POLI
+LG#624 BABY SHARK TV
+LG#630 Nickelodeon Teen
+LG#631 Kenan & Kel
+LG#632 Nickelodeon iCarly
+LG#650 UBISOFT TV Brasil
+LG#651 Good Game
+LG#652 Hunter x Hunter
+LG#654 Pluto TV Anime
+LG#655 Pluto TV Anime Ação
+LG#656 Naruto
+LG#657 Death Note
+LG#658 Tokusato
+LG#660 Boruto: Naruto Next Generations
+LG#800 GE TV
+LG#801 N Sports
+LG#802 Desimpedidos
+LG#803 FIFA+
+LG#804 CazeTV
+LG#805 CANAL GOAT
+LG#806 Top Barca Spanish
+LG#810 RACER BRASIL
+LG#811 GPTV
+LG#812 Acelerados
+LG#813 FUEL TV
+LG#814 Red Bull TV
+LG#817 EASL TV
+LG#818 People Are Awesome
+LG#820 Fit Dance
+LG#821 PFL MMA
+LG#822 SFT Combat
+LG#824 World Billiards TV
+LG#825 Billiard TV
+LG#826 Waypoint TV
+LG#827 Nitro Circus
+LG#829 GLORY Kickboxing
+LG#837 YG TV
+LG#838 Mubeat
+LG#839 TRACE Brasil
+LG#843 MTV Biggest Pop
+LG#844 Qwest TV
+LG#845 Show Champion
+LG#846 @K-MUSIC
+LG#847 K-ASMR
+LG#848 essential;
+LG#852 Stingray Hinos de futebol
+LG#853 Stingray Pop Adult
+LG#854 Stingray Hip Hop
+LG#855 Stingray Exitos del Momento
+LG#856 Stingray Hit List
+LG#857 Stingray Greatest Hits
+LG#858 Stingray Hot Country
+LG#859 Stingray Soul Storm
+LG#860 Stingray Remember the 80s
+LG#861 TikTok Radio Brasil
+LG#862 Qello Concerts by Stingray
+LG#863 ZenLIFE by Stingray
+LG#883 Minha Vênus
+LG#884 Friendly Rivalry
+LG#885 Mi identificación es Belleza de Gangnam
+LG#886 Herdeiros
+LG#887 Where Stars Land
+LG#890 K-Vibe
+LG#897 Xumo Filmes Grátis
+LG#898 NEW KMOVIES
+LG#899 American Classics
+LG#900 Dark Matter TV Brazil
+LG#901 Pluto TV Cine Sucessos
+LG#902 Pluto TV Filmes Ação
+LG#903 Pluto TV Cine Comédia
+LG#904 Pluto TV Cine Drama
+LG#905 Pluto TV Cine Terror
+LG#906 Filmes Suspense
+LG#907 Pluto TV Filmes Nacionais
+LG#908 Pluto TV Cine Clássicos
+LG#909 Pluto TV Cine Romance
+LG#910 Spark TV Luz E Amor
+LG#911 Pluto TV Cine Comédia Romântica
+LG#912 Pluto TV Ficção Científica
+LG#913 Pluto TV Cine Família
+LG#915 Runtime
+LG#916 CinEspanto
+LG#917 Runtime Crime
+LG#918 Runtime Romance
+LG#919 Runtime Familia
+LG#920 Runtime Comédia
+LG#921 Runtime Ação
+LG#923 Sessao Trash
+LG#924 Cindie TV
+LG#925 Filmelier TV Vida Real
+LG#926 Filmelier TV Esperança
+LG#927 Filmelier TV Paixão
+LG#928 Filmelier TV
+LG#930 Adrenalina Pura TV
+LG#931 Adrenalina Pura TV Halloween
+LG#939 Moviesphere
+LG#940 Sony One Cinema
 Movieark#3 Palavrinhas
 Movieark#Acelerados
 Movieark#Adoro Cinema

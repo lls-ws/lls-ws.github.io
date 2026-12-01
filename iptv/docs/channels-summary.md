@@ -15,8 +15,8 @@
 
 ---
 #### Nota:
-* **46 canais de Filmes**
-* **11 canais de Séries**
+* **47 canais de Filmes**
+* **10 canais de Séries**
 ---
 
 ## Lista dos 15 Canais sem EPG

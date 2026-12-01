@@ -1,6 +1,5 @@
 === 1. Baixando listas M3U ===
 Baixando: LG...
-[ERRO] Falha ao baixar LG (HTTP 000)
 Baixando: TCL...
 Baixando: Soultv...
 Baixando: Redeitv...
@@ -16,19 +15,21 @@ Download e extração concluídos!
 === 1. Detectando novos canais para news-channels.log ===
 Adicionados 4 novos canais no topo de /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
 === 2. Atualizando arquivos de favoritos ===
+=== 3. Herdando logos de canais semelhantes ===
+Total de logos preenchidos por semelhança: 0
 Arquivos sincronizados com sucesso:
-   58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
-   58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt
-   58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-urls.txt
-   58 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-groups.txt
- 1834 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
- 2066 total
+   57 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
+   57 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt
+   57 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-urls.txt
+   57 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-groups.txt
+ 1898 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
+ 2126 total
 === Gerando playlist final: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/LLS_TV.m3u ===
-Playlist gerada com sucesso! Total de canais: 58
+Playlist gerada com sucesso! Total de canais: 57
 Limpando tags, números e palavras configuradas em clean-words.txt...
 Formatando nomes configurados em format-names.txt...
 Ordenando playlist por prioridade de grupos (groups-map-order.txt)...
-Playlist ordenada com sucesso! (58 canais organizados)
+Playlist ordenada com sucesso! (57 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
-Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 57)
-Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (58 total | 41 com EPG | 17 sem EPG)
+Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 42)
+Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (57 total | 42 com EPG | 15 sem EPG)
