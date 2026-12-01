@@ -13,15 +13,15 @@ IPTV-org#Pluto TV Series Criminais#Séries
 IPTV-org#Pluto TV Series Drama#Séries
 IPTV-org#Pluto TV Series Sci-Fi#Séries
 IPTV-org#Pluto TV Terror Trash#Terror
-IPTV-org#Sony Channel (Brazil) (720p)#Top
+IPTV-org#Sony Channel (Brazil) (720p)#Premium
 IPTV-org#Telecine Cult#Clássicos
 IPTV-org#Telecine Fun#Comédia
-IPTV-org#Telecine Premium#Top
+IPTV-org#Telecine Premium#Premium
 IPTV-org#Telecine Touch#Drama
 LG#161 Sony One Emoções#Séries
 LG#162 FilmRise Séries Gratuitas#Séries
 LG#900 Dark Matter TV Brazil#Ficção
-LG#901 Pluto TV Cine Sucessos#Top
+LG#901 Pluto TV Cine Sucessos#Premium
 LG#902 Pluto TV Filmes Ação#Ação
 LG#903 Pluto TV Cine Comédia#Comédia
 LG#904 Pluto TV Cine Drama#Drama
