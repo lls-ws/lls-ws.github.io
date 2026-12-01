@@ -6,7 +6,7 @@ IPTV-org#Pluto TV Cine Crime#Suspense
 IPTV-org#Pluto TV Cine Inspiracao#Drama
 IPTV-org#Pluto TV Filmes Aventura#Família
 IPTV-org#Pluto TV Filmes de Luta#Ação
-IPTV-org#Pluto TV Series Acao#Séries
+IPTV-org#Pluto TV Series Acao#Sony
 IPTV-org#Pluto TV Series Comedia#Séries
 IPTV-org#Pluto TV Series Criminais#Séries
 IPTV-org#Pluto TV Series Drama#Séries
