@@ -1,4 +1,4 @@
-IPTV-org#AXN (Brazil) (720p)#Variedades
+IPTV-org#AXN (Brazil) (720p)#Séries
 IPTV-org#CSI: Miami BR#Séries
 IPTV-org#NCIS (United States)#Séries
 IPTV-org#Pluto TV Aliens#Séries
@@ -15,7 +15,7 @@ IPTV-org#Pluto TV Terror Trash#Terror
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Telecine Cult#Clássicos
 IPTV-org#Telecine Fun#Comédia
-IPTV-org#Telecine Premium#Premium
+IPTV-org#Telecine Premium#8Premium
 IPTV-org#Telecine Touch#Drama
 LG#161 Sony One Emoções#Sem EPG
 LG#162 FilmRise Séries Gratuitas#Séries
@@ -47,8 +47,8 @@ Movieark#Film Plus Action#Sem EPG
 Movieark#Film Plus Emotion#Sem EPG
 Movieark#Film Plus Family#Sem EPG
 Movieark#Filmelier TV#Top
-Movieark#Filmelier TV Esperança#Drama
-Movieark#Filmelier TV Vida Real#Drama
+Movieark#Filmelier TV Esperança#Top
+Movieark#Filmelier TV Vida Real#Top
 Movieark#Medo TV#Sem EPG
 Movieark#Netmovies#Top
 Redeitv#TOP MIX TV CANAL 4 FILMES#Sem EPG
