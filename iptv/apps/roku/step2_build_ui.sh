@@ -12,10 +12,10 @@ cat << 'EOF' > "${WORK_DIR}/components/MainScene/MainScene.xml"
 <children>
 	<Video id="Video" translation="_0_0_" width="1920" height="1080" />
 
-	<Group id="sidebarGroup" translation="_40_15_" visible="true">
-		<Rectangle width="620" height="800" color="0x0B0F19E6" />
-		<Label text="LLS TV • Canais" translation="_25_25_" font="font:MediumBoldSystemFont" color="0x38BDF8FF" />
-		<LabelList id="list" translation="_25_85_" itemSize="_570_52_" numRows="9" clippingRect="_0_0_570_660_" clippingRect="_0_0_570_560_" sectionDividerTextColor="0x38BDF8FF" focusedColor="0x0B0F19FF" color="0xCBD5E1FF" />
+	<Group id="sidebarGroup" translation="_40_20_" visible="true">
+		<Rectangle width="620" height="790" color="0x0B0F19E6" />
+		<Label text="LLS TV • Canais" translation="_25_20_" font="font:MediumBoldSystemFont" color="0x38BDF8FF" />
+		<LabelList id="list" translation="_25_75_" itemSize="_570_46_" numRows="13" clippingRect="_0_0_570_695_" sectionDividerTextColor="0x38BDF8FF" focusedColor="0x0B0F19FF" color="0xCBD5E1FF" />
 	</Group>
 
 	<Group id="descGroup" translation="_1140_20_" visible="false">
