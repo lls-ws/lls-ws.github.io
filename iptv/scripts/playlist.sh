@@ -185,13 +185,13 @@ GROUPS_ORDER_TXT="${CONFIG_DIR}/groups-map-order.txt"
 
 if [ ! -f "${GROUPS_ORDER_TXT}" ]; then
     cat << 'EOF' > "${GROUPS_ORDER_TXT}"
-1#Filmes
-2#Séries
-3#Ação & Luta
-4#Terror & Suspense
-5#Comédia & Romance
-6#Faroeste & Clássicos
-7#TV & Variedades
+Filmes
+Séries
+Ação & Luta
+Terror & Suspense
+Comédia & Romance
+Faroeste & Clássicos
+TV & Variedades
 EOF
 fi
 
@@ -200,18 +200,17 @@ import sys, re
 
 order_file, m3u_file = sys.argv[1:3]
 
-# 1. Carrega prioridades de grupos (order_number#group_map)
+# 1. Carrega prioridades de grupos pela posição da linha
 prioridades = {}
 with open(order_file, "r", encoding="utf-8") as f:
-    for line in f:
+    for idx, line in enumerate(f, start=1):
         l = line.strip()
-        if not l or l.startswith("#") or "#" not in l:
+        if not l or l.startswith("#"):
             continue
-        num_str, grp = l.split("#", 1)
-        try:
-            prioridades[grp.strip().lower()] = int(num_str.strip())
-        except ValueError:
-            pass
+        # Remove prefixo numérico caso exista por engano (ex: "1#Premium" -> "Premium")
+        grp = re.sub(r"^\d+#", "", l).strip().lower()
+        if grp and grp not in prioridades:
+            prioridades[grp] = idx
 
 # 2. Lê cabeçalho e blocos de canais (#EXTINF + URL)
 with open(m3u_file, "r", encoding="utf-8") as f:

@@ -1,4 +1,5 @@
-Premium#Premium|Sony Channel|Sucessos
+Premium#Premium
+Sony#Sony Channel
 Séries#Séries|Series|CSI|NCIS|TV Series|FilmRise|Aliens|Sony One Emoções
 Clássicos#Clássicos|Classicos|Classic|Classique|Cult|Channel Network
 Terror#Terror|Espanto|Halloween|Trash|Medo|Booh!
@@ -9,4 +10,4 @@ Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperança|Esperanca|Vida Real
 Família#Familia|Família|Family|Aventura
 Ação#Ação|Acao|Action|Luta|Sony One Cinema
 Variedades#A&E|AXN|Filmzie|Nacionais|Movie Mania|TOP MIX
-Top#AMC|Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Film Plus|Netmovies
+Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Film Plus|Netmovies|Sucessos
