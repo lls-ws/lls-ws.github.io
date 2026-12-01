@@ -6,6 +6,6 @@ Ficção#Sci-Fi|Ficção|Ficcao|Scifi|Dark Matter
 Comédia#Comédia|Comedia|Fun
 Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperança|Esperanca|Vida Real
 Família#Familia|Família|Family|Aventura
-Ação#Ação|Acao|Action|Adrenalina|Luta
-Variedades#A&E|AXN|Filmzie|Nacionais|Movie Mania|TOP MIX|Sony Channel
-Top#AMC|Telecine|Filmelier|Runtime|Cindie|Moviesphere|Film Plus|Netmovies|Sony One Cinema|Sucessos|Studio Universal
+Ação#Ação|Acao|Action|Luta|Sony One Cinema
+Variedades#A&E|AXN|Filmzie|Nacionais|Movie Mania|TOP MIX
+Top#AMC|Telecine|Adrenalina|Sony Channel|Filmelier|Runtime|Cindie|Moviesphere|Film Plus|Netmovies|Sucessos
