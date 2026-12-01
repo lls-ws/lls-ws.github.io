@@ -2,10 +2,10 @@
 2#Ação
 3#Suspense
 4#Ficção
-5#Drama
-6#Família
-7#Comédia
-8#Terror
+5#Terror
+6#Drama
+7#Família
+8#Comédia
 9#Clássicos
 10#Séries
 11#Variedades
