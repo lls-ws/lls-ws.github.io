@@ -1,0 +1,71 @@
+name: Sincronizar Docs com a Wiki
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'iptv/README.md'
+      - 'iptv/docs/*.md'
+      - '.github/workflows/sync-wiki.yml'
+  workflow_run:
+    workflows:
+      - "Atualizar Playlist IPTV (LLS_TV.m3u)"
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-wiki:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório principal
+        uses: actions/checkout@v4
+
+      - name: Checkout do repositório da Wiki
+        uses: actions/checkout@v4
+        with:
+          repository: lls-ws/lls-ws.github.io.wiki
+          token: ${{ secrets.GITHUB_TOKEN }}
+          path: wiki-repo
+
+      - name: Copiar e mapear arquivos Markdown para a Wiki
+        run: |
+          cp iptv/README.md wiki-repo/Home.md
+          [ -f iptv/docs/m3u-sources.md ]      && cp iptv/docs/m3u-sources.md      wiki-repo/Fontes-M3U.md
+          [ -f iptv/docs/epg-sources.md ]      && cp iptv/docs/epg-sources.md      wiki-repo/Fontes-EPG.md
+          [ -f iptv/docs/channels-summary.md ] && cp iptv/docs/channels-summary.md wiki-repo/Balanco-Canais-EPG.md
+          [ -f iptv/docs/channels-resume.md ]  && cp iptv/docs/channels-resume.md  wiki-repo/Compatibilidade-Apps.md
+
+          cat << 'EOF' > wiki-repo/_Sidebar.md
+          ### 📺 LLS-WS IPTV
+          * **[🏠 Início & Documentação](Home)**
+
+          ### 📊 Relatórios & Fontes
+          * **[📡 Fontes M3U](Fontes-M3U)**
+          * **[📅 Fontes EPG](Fontes-EPG)**
+          * **[📈 Balanço & Canais sem EPG](Balanco-Canais-EPG)**
+          * **[📱 Compatibilidade & Apps](Compatibilidade-Apps)**
+
+          ---
+          **Links Diretos**
+          * [Playlist M3U](/iptv/LLS_TV.m3u)
+          * [Portal Público](/)
+          * [Repositório EPG](../../epg)
+          EOF
+
+      - name: Commit e Push para a Wiki
+        working-directory: wiki-repo
+        run: |
+          git config user.name "GitHub Action"
+          git config user.email "action@github.com"
+          git add .
+          if ! git diff --staged --quiet; then
+            git commit -m "docs: atualiza Wiki automaticamente"
+            git push
+          else
+            echo "Nenhuma alteração detectada para a Wiki."
+          fi
