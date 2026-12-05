@@ -21,7 +21,7 @@ LG#902 Pluto TV Filmes Ação#Pluto
 LG#903 Pluto TV Cine Comédia#Pluto
 LG#904 Pluto TV Cine Drama#Pluto
 LG#905 Pluto TV Cine Terror#Pluto
-LG#906 Filmes Suspense#NOGROUP
+LG#906 Filmes Suspense#Pluto
 LG#908 Pluto TV Cine Clássicos#Pluto
 LG#912 Pluto TV Ficção Científica#Pluto
 LG#913 Pluto TV Cine Família#Pluto
@@ -32,7 +32,7 @@ LG#918 Runtime Romance#Runtime
 LG#919 Runtime Familia#Runtime
 LG#920 Runtime Comédia#Runtime
 LG#921 Runtime Ação#Runtime
-LG#923 Sessao Trash#NOGROUP
+LG#923 Sessao Trash#Suspense
 LG#924 Cindie TV#Premium
 LG#940 Sony One Cinema#Sony
 Movieark#Ação Total TV#Premium

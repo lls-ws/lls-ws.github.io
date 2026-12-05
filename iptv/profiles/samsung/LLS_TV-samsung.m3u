@@ -49,6 +49,8 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=11824
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=11826
 #EXTINF:-1 tvg-id="RuntimeRomance.es@SD" tvg-logo="https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_brazil_1400x2000.png" group-title="Runtime",Runtime Romance
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=11828
+#EXTINF:-1 tvg-id="FilmesSuspense.us@Brazil" tvg-logo="https://images.pluto.tv/channels/5f171d3442a0500007362f22/logoAlt.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png" group-title="Pluto",Filmes Suspense
+https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmesAventura.us@BR" tvg-logo="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png" group-title="Pluto",Pluto Aventura
 https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmesAcao.us@BR" tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/logoAlt_1770996295190.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png" group-title="Pluto",Pluto Ação
@@ -103,11 +105,9 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ae48d90078a
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992147&ads.xumo_streamId=99992147&ads.channelId=99992147&ads.inventory_router_id=377&ads.csid=lgchannels_br_tricoasttvdarkmattertvportuguesebrazil_ssai&ads.channelName=TricoastTVDarkMatterTVPortugueseBrazil&ads.xumo_contentName=TricoastTVDarkMatterTVPortugueseBrazil&ads.xumo_contentId=2626&ads.xumo_providerName=TricoastTVDarkMatterTVPortugueseBrazil&ads.xumo_providerId=2626&ads.content_category=IAB1-5&ads.content_genre=Entertainment,Action,Drama,GD&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads._fw_content_genre=Entertainment,Action,Drama,GD&aws.brightLineAdSignalingEnabled=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGay7mqY6LQSqwVNzii1aORvT7auOJBYEWpQ&s" group-title="Suspense",Medo
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa9ee9e90f4e11dd42ea/bunnycontent_main.m3u8
+#EXTINF:-1 tvg-id="SessaoTrash.br@BR" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Logo_SESSAOTRASH_400x200.png" group-title="Suspense",Sessao Trash
+https://amg00711-amg00711c11-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00711-amg00711c11-amgplt0026/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png" group-title="Romance",Romance Channel
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3f5318807c544310b8a422251ea1afaa/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="http://img.platform.wurl.dev/channel/1042/lg/7fd93c/LG-Logo-PNG-100x100_v1.png" group-title="Romance",Spark Luz E Amor
 https://17aaa99d12174024acbe552cc2f26b17.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCL-br_SparkTVLuzyAmor/playlist.m3u8
-#EXTINF:-1 tvg-id="FilmesSuspense.us@Brazil" tvg-logo="https://images.pluto.tv/channels/5f171d3442a0500007362f22/logoAlt.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png" group-title="NOGROUP",Filmes Suspense
-https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
-#EXTINF:-1 tvg-id="SessaoTrash.br@BR" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Logo_SESSAOTRASH_400x200.png" group-title="NOGROUP",Sessao Trash
-https://amg00711-amg00711c11-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00711-amg00711c11-amgplt0026/playlist.m3u8
