@@ -1,24 +1,20 @@
-IPTV-org#AXN (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
-IPTV-org#CSI: Miami BR#https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png
-IPTV-org#NCIS (United States)#https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png
-IPTV-org#Pluto TV Aliens#https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png
+IPTV-org#A&E Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png
+IPTV-org#AMC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
+IPTV-org#Pluto TV Cine Comedia Romantica#https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png
 IPTV-org#Pluto TV Cine Crime#https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png
 IPTV-org#Pluto TV Cine Inspiracao#https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png
+IPTV-org#Pluto TV Cine Romance#https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png
 IPTV-org#Pluto TV Filmes Aventura#https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png
 IPTV-org#Pluto TV Filmes de Luta#https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png
-IPTV-org#Pluto TV Series Acao#https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoPNG.png
-IPTV-org#Pluto TV Series Comedia#https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png
-IPTV-org#Pluto TV Series Criminais#https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png
-IPTV-org#Pluto TV Series Drama#https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoPNG.png
-IPTV-org#Pluto TV Series Sci-Fi#https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoPNG.png
 IPTV-org#Pluto TV Terror Trash#https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png
 IPTV-org#Sony Channel (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png
+IPTV-org#Studio Universal Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png
+IPTV-org#Telecine Action (1080p)#https://i.imgur.com/BHYWG0h.png
 IPTV-org#Telecine Cult#https://i.imgur.com/6GuHXnr.png
 IPTV-org#Telecine Fun#https://i.imgur.com/MO2Ynki.png
 IPTV-org#Telecine Premium#https://i.imgur.com/uVFgIr8.png
 IPTV-org#Telecine Touch#https://i.imgur.com/Nky0hRo.png
 LG#161 Sony One Emoções#http://img.platform.wurl.dev/channel/1422/lg/01620a/LG-Logo-PNG-100x100_v2.png
-LG#162 FilmRise Séries Gratuitas#https://image.xumo.com/v1/channels/channel/99992531/400x200.png?type=white_cropped
 LG#900 Dark Matter TV Brazil#https://image.xumo.com/v1/channels/channel/99992147/400x200.png?type=white_cropped
 LG#901 Pluto TV Cine Sucessos#https://images.pluto.tv/channels/5f120e94a5714d00074576a1/logoAlt_1785430166268.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png
 LG#902 Pluto TV Filmes Ação#https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/logoAlt_1770996295190.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png
@@ -32,6 +28,7 @@ LG#913 Pluto TV Cine Família#https://images.pluto.tv/channels/5f171f032cd22e000
 LG#915 Runtime#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_brazil_1400x2000_0.png
 LG#916 CinEspanto#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/cinespanto_brazil_1400x2000.png
 LG#917 Runtime Crime#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_crime_brazil_1400x2000.png
+LG#918 Runtime Romance#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_brazil_1400x2000.png
 LG#919 Runtime Familia#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_family_brazil_1400x2000.png
 LG#920 Runtime Comédia#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_comedy_brazil_1400x2000.png
 LG#921 Runtime Ação#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_action_brazil_1400x2000.png
@@ -41,16 +38,18 @@ LG#940 Sony One Cinema#http://img.platform.wurl.dev/channel/1585/lg/9ed3aa/LG-Lo
 Movieark#Ação Total TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvLs3tK7wPtRK_7phyNMead3BShGbYH4nXmA&s
 Movieark#Booh!#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl0je_3YrLEwiBHw8QYLHk30XIka8Ruym1oI3ZSjuQaQ&s
 Movieark#Cine Familia#https://yt3.googleusercontent.com/z3_Zb1xdf1HKV7-wda8AmN8HKyM00njbTnp1lcyqZKK5HR4vWkL_fa9XuPjlD6KImCehmYRX1KY=s160-c-k-c0x00ffffff-no-rj
-Movieark#CSI New York#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF-QF9AQJTxZYUTQIfi8RYaT1-9eSeZwHukjQ4lgCl4g&s=10
 Movieark#Film Plus#https://www.jwave.com.br/wp-content/uploads/2026/05/Film-Plus-1068x601.jpg
 Movieark#Film Plus Action#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-3-1024x576.jpg
 Movieark#Film Plus Emotion#https://yt3.googleusercontent.com/eGjUuYEUojgg-i0PY8kNUTwQ3pce1lbWonb2MTyMPfWFf0LrRuc_9Fm-SqVzHLbP-LRG30jaaw=s176-c-k-c0x00ffffff-no-rj-mo
 Movieark#Film Plus Family#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-5-1024x576.jpg
 Movieark#Filmelier TV#https://yt3.googleusercontent.com/_vATl2NPfiD7rocQVCzaUFilT83YPW7-VHASIhs_6yVgY2jlFUmd6j89jARhfbLaKy-JQkuD9g=s160-c-k-c0x00ffffff-no-rj
 Movieark#Filmelier TV Esperança#https://yt3.googleusercontent.com/hLEshhWnDH-pwrFJbRTv2pJ6wQH7rdv2BR2TKHs8yS4kBYkBRWz--UNi1E-m0FMOGq5rgKoC=s160-c-k-c0x00ffffff-no-rj
+Movieark#Filmelier TV Paixão#https://preview-amagicloud-sofa-automation-sofa.cloudport.amagi.tv/Images/S3/paxiao_Logo700x200.png
 Movieark#Filmelier TV Vida Real#https://yt3.googleusercontent.com/OAwx_vwElWh-0lXjYKYTCa9x-7dA1jE90QogEdoV5vGtN537NhHi4hokXvHb_I27bngP7rrtsA=s160-c-k-c0x00ffffff-no-rj
 Movieark#Medo TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGay7mqY6LQSqwVNzii1aORvT7auOJBYEWpQ&s
 Movieark#Netmovies#https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png
+Movieark#Romance Channel#https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png
+Movieark#Spark TV Luz E Amor#http://img.platform.wurl.dev/channel/1042/lg/7fd93c/LG-Logo-PNG-100x100_v1.png
 Redeitv#TOP MIX TV CANAL 4 FILMES#https://s3minio.webativa.com.br/redeitv/top-mix-tv-canal-4-filmes.png
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png

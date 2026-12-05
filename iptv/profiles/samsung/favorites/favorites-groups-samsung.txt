@@ -1,57 +1,56 @@
-IPTV-org#AXN (Brazil) (720p)#Séries
-IPTV-org#CSI: Miami BR#Séries
-IPTV-org#NCIS (United States)#Séries
-IPTV-org#Pluto TV Aliens#Séries
-IPTV-org#Pluto TV Cine Crime#Suspense
-IPTV-org#Pluto TV Cine Inspiracao#Drama
-IPTV-org#Pluto TV Filmes Aventura#Família
-IPTV-org#Pluto TV Filmes de Luta#Ação
-IPTV-org#Pluto TV Series Acao#Sony
-IPTV-org#Pluto TV Series Comedia#Séries
-IPTV-org#Pluto TV Series Criminais#Séries
-IPTV-org#Pluto TV Series Drama#Séries
-IPTV-org#Pluto TV Series Sci-Fi#Séries
-IPTV-org#Pluto TV Terror Trash#Terror
+IPTV-org#A&E Latin America Brazil (720p)#Premium
+IPTV-org#AMC Latin America Brazil (720p)#Premium
+IPTV-org#Pluto TV Cine Comedia Romantica#Pluto
+IPTV-org#Pluto TV Cine Crime#Pluto
+IPTV-org#Pluto TV Cine Inspiracao#Pluto
+IPTV-org#Pluto TV Cine Romance#Pluto
+IPTV-org#Pluto TV Filmes Aventura#Pluto
+IPTV-org#Pluto TV Filmes de Luta#Pluto
+IPTV-org#Pluto TV Terror Trash#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
-IPTV-org#Telecine Cult#Clássicos
-IPTV-org#Telecine Fun#Comédia
-IPTV-org#Telecine Premium#Premium
-IPTV-org#Telecine Touch#Drama
-LG#161 Sony One Emoções#Sem EPG
-LG#162 FilmRise Séries Gratuitas#Séries
-LG#900 Dark Matter TV Brazil#Sem EPG
-LG#901 Pluto TV Cine Sucessos#Top
-LG#902 Pluto TV Filmes Ação#Ação
-LG#903 Pluto TV Cine Comédia#Comédia
-LG#904 Pluto TV Cine Drama#Drama
-LG#905 Pluto TV Cine Terror#Terror
-LG#906 Filmes Suspense#Suspense
-LG#908 Pluto TV Cine Clássicos#Clássicos
-LG#912 Pluto TV Ficção Científica#Ficção
-LG#913 Pluto TV Cine Família#Família
-LG#915 Runtime#Top
-LG#916 CinEspanto#Terror
-LG#917 Runtime Crime#Suspense
-LG#919 Runtime Familia#Família
-LG#920 Runtime Comédia#Comédia
-LG#921 Runtime Ação#Ação
-LG#923 Sessao Trash#Terror
-LG#924 Cindie TV#Top
-LG#940 Sony One Cinema#Sem EPG
-Movieark#Ação Total TV#Sem EPG
-Movieark#Booh!#Sem EPG
-Movieark#Cine Familia#Sem EPG
-Movieark#CSI New York#Séries
-Movieark#Film Plus#Sem EPG
-Movieark#Film Plus Action#Sem EPG
-Movieark#Film Plus Emotion#Sem EPG
-Movieark#Film Plus Family#Sem EPG
-Movieark#Filmelier TV#Top
-Movieark#Filmelier TV Esperança#Sem EPG
-Movieark#Filmelier TV Vida Real#Sem EPG
-Movieark#Medo TV#Sem EPG
-Movieark#Netmovies#Top
-Redeitv#TOP MIX TV CANAL 4 FILMES#Sem EPG
-SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Top
-SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Sem EPG
-SamsungTVPlus#2732 Moviesphere (BR)#Top
+IPTV-org#Studio Universal Latin America Brazil (720p)#Premium
+IPTV-org#Telecine Action (1080p)#Telecine
+IPTV-org#Telecine Cult#Telecine
+IPTV-org#Telecine Fun#Telecine
+IPTV-org#Telecine Premium#Telecine
+IPTV-org#Telecine Touch#Telecine
+LG#161 Sony One Emoções#Sony
+LG#900 Dark Matter TV Brazil#Suspense
+LG#901 Pluto TV Cine Sucessos#Pluto
+LG#902 Pluto TV Filmes Ação#Pluto
+LG#903 Pluto TV Cine Comédia#Pluto
+LG#904 Pluto TV Cine Drama#Pluto
+LG#905 Pluto TV Cine Terror#Pluto
+LG#906 Filmes Suspense#NOGROUP
+LG#908 Pluto TV Cine Clássicos#Pluto
+LG#912 Pluto TV Ficção Científica#Pluto
+LG#913 Pluto TV Cine Família#Pluto
+LG#915 Runtime#Runtime
+LG#916 CinEspanto#Runtime
+LG#917 Runtime Crime#Runtime
+LG#918 Runtime Romance#Runtime
+LG#919 Runtime Familia#Runtime
+LG#920 Runtime Comédia#Runtime
+LG#921 Runtime Ação#Runtime
+LG#923 Sessao Trash#NOGROUP
+LG#924 Cindie TV#Premium
+LG#940 Sony One Cinema#Sony
+Movieark#Ação Total TV#Premium
+Movieark#Booh!#Suspense
+Movieark#Cine Familia#Premium
+Movieark#Film Plus#Film Plus
+Movieark#Film Plus Action#Film Plus
+Movieark#Film Plus Emotion#Film Plus
+Movieark#Film Plus Family#Film Plus
+Movieark#Filmelier TV#Filmelier
+Movieark#Filmelier TV Esperança#Filmelier
+Movieark#Filmelier TV Paixão#Filmelier
+Movieark#Filmelier TV Vida Real#Filmelier
+Movieark#Medo TV#Suspense
+Movieark#Netmovies#Premium
+Movieark#Romance Channel#Romance
+Movieark#Spark TV Luz E Amor#Romance
+Redeitv#TOP MIX TV CANAL 4 FILMES#Premium
+SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
+SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
+SamsungTVPlus#2732 Moviesphere (BR)#Premium

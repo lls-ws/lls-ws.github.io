@@ -1,6 +1,6 @@
 #IPTV-org#+MaisUm (720p)
 #IPTV-org#1001 Noites (480p)
-#IPTV-org#A&E Latin America Brazil (720p)
+IPTV-org#A&E Latin America Brazil (720p)
 #IPTV-org#Adesso TV (720p)
 #IPTV-org#Adrenalina Pura TV Brazil
 #IPTV-org#AgroBrasil TV (720p) [Not 24/7]
@@ -8,7 +8,7 @@
 #IPTV-org#AgroMais (720p)
 #IPTV-org#Alpha Channel (720p)
 #IPTV-org#Amazon Sat (1080p)
-#IPTV-org#AMC Latin America Brazil (720p)
+IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#Angel TV Portuguese (720p)
 #IPTV-org#Araruna TV
 #IPTV-org#Araruna TV (614p)
@@ -176,10 +176,10 @@
 #IPTV-org#Pluto TV Canal UOL (720p)
 #IPTV-org#Pluto TV Cine Classicos
 #IPTV-org#Pluto TV Cine Comedia (United States) BR
-#IPTV-org#Pluto TV Cine Comedia Romantica
+IPTV-org#Pluto TV Cine Comedia Romantica
 #IPTV-org#Pluto TV Cine Drama
 #IPTV-org#Pluto TV Cine Familia
-#IPTV-org#Pluto TV Cine Romance
+IPTV-org#Pluto TV Cine Romance
 #IPTV-org#Pluto TV Cine Sucessos
 #IPTV-org#Pluto TV Cozinha
 #IPTV-org#Pluto TV Desenhos Classicos
@@ -269,13 +269,13 @@
 #IPTV-org#SporTV 2 (1080p)
 #IPTV-org#SporTV 3 (1080p)
 #IPTV-org#Star Trek
-#IPTV-org#Studio Universal Latin America Brazil (720p)
+IPTV-org#Studio Universal Latin America Brazil (720p)
 #IPTV-org#STZ TV (1080p)
 #IPTV-org#Tastemade Brasil (720p)
 #IPTV-org#TCM 10 HD (1080p)
 #IPTV-org#TELE 6 (1080p)
 #IPTV-org#TELE 6 (720p)
-#IPTV-org#Telecine Action (1080p)
+IPTV-org#Telecine Action (1080p)
 #IPTV-org#Terra Viva (720p)
 #IPTV-org#The Pet Collective Brazil (720p)
 #IPTV-org#TikTok Radio Brasil (1080p)
@@ -591,7 +591,7 @@
 #LG#909 Pluto TV Cine Romance
 #LG#910 Spark TV Luz E Amor
 #LG#911 Pluto TV Cine Comédia Romântica
-#LG#918 Runtime Romance
+LG#918 Runtime Romance
 #LG#925 Filmelier TV Vida Real
 #LG#926 Filmelier TV Esperança
 #LG#927 Filmelier TV Paixão
@@ -644,7 +644,7 @@
 #Movieark#Fatos Desconhecidos
 #Movieark#FIFA+
 #Movieark#Film Plus Shorts
-#Movieark#Filmelier TV Paixão
+Movieark#Filmelier TV Paixão
 #Movieark#FilmRise Séries Gratuitas
 #Movieark#FitDance
 #Movieark#FREETV CRIME
@@ -696,7 +696,7 @@
 #Movieark#Record News
 #Movieark#Red Bull TV
 #Movieark#Rede Vida
-#Movieark#Romance Channel
+Movieark#Romance Channel
 #Movieark#Rookie Blue
 #Movieark#Runtime Ação
 #Movieark#Runtime Comédia
@@ -716,7 +716,7 @@
 #Movieark#Sony One Cinema
 #Movieark#SONY ONE EMOÇÕES
 #Movieark#Sony One Shark Tank Brasil
-#Movieark#Spark TV Luz E Amor
+Movieark#Spark TV Luz E Amor
 #Movieark#Sporty Net
 #Movieark#Stingray Brazilian Pop
 #Movieark#Stingray Classica
@@ -1706,19 +1706,19 @@
 #WhaleTVPlus#World Poker Tour
 #WhaleTVPlus#Xtrem Sports
 #WhaleTVPlus#ZenLife
-IPTV-org#AXN (Brazil) (720p)
-IPTV-org#CSI: Miami BR
-IPTV-org#NCIS (United States)
-IPTV-org#Pluto TV Aliens
+#IPTV-org#AXN (Brazil) (720p)
+#IPTV-org#CSI: Miami BR
+#IPTV-org#NCIS (United States)
+#IPTV-org#Pluto TV Aliens
 IPTV-org#Pluto TV Cine Crime
 IPTV-org#Pluto TV Cine Inspiracao
 IPTV-org#Pluto TV Filmes Aventura
 IPTV-org#Pluto TV Filmes de Luta
-IPTV-org#Pluto TV Series Acao
-IPTV-org#Pluto TV Series Comedia
-IPTV-org#Pluto TV Series Criminais
-IPTV-org#Pluto TV Series Drama
-IPTV-org#Pluto TV Series Sci-Fi
+#IPTV-org#Pluto TV Series Acao
+#IPTV-org#Pluto TV Series Comedia
+#IPTV-org#Pluto TV Series Criminais
+#IPTV-org#Pluto TV Series Drama
+#IPTV-org#Pluto TV Series Sci-Fi
 IPTV-org#Pluto TV Terror Trash
 IPTV-org#Sony Channel (Brazil) (720p)
 IPTV-org#Telecine Cult
@@ -1726,7 +1726,7 @@ IPTV-org#Telecine Fun
 IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
 LG#161 Sony One Emoções
-LG#162 FilmRise Séries Gratuitas
+#LG#162 FilmRise Séries Gratuitas
 LG#900 Dark Matter TV Brazil
 LG#901 Pluto TV Cine Sucessos
 LG#902 Pluto TV Filmes Ação
@@ -1749,7 +1749,7 @@ LG#940 Sony One Cinema
 Movieark#Ação Total TV
 Movieark#Booh!
 Movieark#Cine Familia
-Movieark#CSI New York
+#Movieark#CSI New York
 Movieark#Film Plus
 Movieark#Film Plus Action
 Movieark#Film Plus Emotion

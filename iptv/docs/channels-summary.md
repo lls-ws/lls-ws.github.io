@@ -10,8 +10,8 @@
 | Descrição | Total |
 | :-- | --: |
 | **Total de canais:** | **57** canais |
-| **Total com EPG** | **42** canais |
-| **Total sem EPG** | **15** canais |
+| **Total com EPG** | **31** canais |
+| **Total sem EPG** | **26** canais |
 
 ---
 #### Nota:
@@ -19,18 +19,31 @@
 * **10 canais de Séries**
 ---
 
-## Lista dos 15 Canais sem EPG
+## Lista dos 26 Canais sem EPG
 
 
-### LG (3 canais)
+### IPTV-org (9 canais)
+* AXN
+* CSI: Miami
+* NCIS
+* Pluto Aliens
+* Pluto Series Acao
+* Pluto Series Comedia
+* Pluto Series Criminais
+* Pluto Series Drama
+* Pluto Series Sci-Fi
+
+### LG (4 canais)
 * `900` Dark Matter
+* `162` FilmRise Séries
 * `940` Sony One Cinema
 * `161` Sony One Emoções
 
-### Movieark (10 canais)
+### Movieark (11 canais)
 * Ação Total
 * Booh!
 * Cine Familia
+* CSI New York
 * Film Plus
 * Film Plus Action
 * Film Plus Emotion

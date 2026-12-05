@@ -31,6 +31,7 @@
 #IPTV-org#Box Kids TV (720p)
 #IPTV-org#BR8 TV
 #IPTV-org#Cabo Frio TV (720p)
+#IPTV-org#Canal 25 Jundiai (404p) [Not 24/7]
 #IPTV-org#Canal 25 Jundiai (720p)
 #IPTV-org#Canal 38 (720p)
 #IPTV-org#Canal do Boi (720p)
@@ -80,7 +81,9 @@
 #IPTV-org#Elemental Channel (1080p)
 #IPTV-org#ElyTV (360p)
 #IPTV-org#ESPN (Brazil) (1080p)
+#IPTV-org#ESPN 3 (1080p)
 #IPTV-org#ESPN 3 (Brazil) (1080p)
+#IPTV-org#ESPN 4 (1080p)
 #IPTV-org#ESPN 4 (Brazil) (1080p)
 #IPTV-org#EUTV (720p)
 #IPTV-org#FailArmy Brazil
@@ -112,6 +115,7 @@
 #IPTV-org#Jovem Pan News (720p)
 #IPTV-org#Kenan & Kel BR
 #IPTV-org#KpopTV Play (576p)
+#IPTV-org#KpopTV Play (720p)
 #IPTV-org#Kuriakos Kids (1080p)
 #IPTV-org#L!ke (1080p)
 #IPTV-org#Laboral TV (360p)
@@ -347,6 +351,7 @@
 #IPTV-org#TV Mais Marica (1080p)
 #IPTV-org#TV Mana Brasil (1080p)
 #IPTV-org#TV Marajoara (720p)
+#IPTV-org#TV Mega Brejo HD (1080i)
 #IPTV-org#TV Meio (720p)
 #IPTV-org#TV Metropole (720p) [Not 24/7]
 #IPTV-org#TV Mon (720p)
