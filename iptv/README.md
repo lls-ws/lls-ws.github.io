@@ -16,6 +16,12 @@
 https://lls-ws.github.io/iptv/LLS_TV.m3u
 ```
 
+* **Playlist Principal:** `https://lls-ws.github.io/iptv/LLS_TV.m3u`
+* **Guia EPG Principal:** `https://lls-ws.github.io/iptv/guide.xml` (ou `.xml.gz`)
+* **Perfis Personalizados (`<perfil>`):**
+  * Playlist: `https://github.io<perfil>/LLS_TV-<perfil>.m3u`
+  * EPG Filtrado (gerado automaticamente): `https://github.io<perfil>/guide-<perfil>.xml`
+
 ---
 
 <a name="painel"></a>
@@ -108,6 +114,23 @@ iptv/
 │   ├── check.sh                  # Etapa Extra (check / disable-broken): Teste HTTP e limpeza offline
 │   └── dedupe.sh                 # Etapa Extra (dedupe / dedupe-apply): Deduplicação e resgate de ID/Logo
 │
+├── profiles/                     # Perfis personalizados isolados (ex.: roku, kids, filmes)
+│   ├── profiles.txt              # Lista de perfis ativos (um nome por linha; '#' para pausar)
+│   └── <perfil>/                 # Diretório individual de cada perfil
+│       ├── LLS_TV-<perfil>.m3u   # Playlist final exclusiva do perfil
+│       ├── guide-<perfil>.xml    # EPG filtrado automaticamente com os canais do perfil
+│       ├── config/               # Regras opcionais (faz fallback para config/ global)
+│       │   ├── groups-map-<perfil>.txt
+│       │   ├── groups-map-order-<perfil>.txt
+│       │   ├── clean-words-<perfil>.txt
+│       │   ├── format-names-<perfil>.txt
+│       │   └── providers-priority-<perfil>.txt
+│       └── favorites/            # Curadoria e metadados exclusivos do perfil
+│           ├── favorites-channels-<perfil>.txt
+│           ├── favorites-ids-<perfil>.txt
+│           ├── favorites-logos-<perfil>.txt
+│           ├── favorites-urls-<perfil>.txt
+│           └── favorites-groups-<perfil>.txt
 └── temp/                         # Arquivos temporários de processamento (ignorado no Git)
 ```
 
@@ -143,6 +166,7 @@ Todas as operações do projeto são centralizadas através do gerenciador `run.
 | `bash run.sh edit-sources` | `config/sources.txt`, `config/epg.txt` | Adicionar/remover URLs de listas M3U ou alterar a fonte do EPG. |
 | `bash run.sh edit-config` | `clean-words.txt`, `format-names.txt` | Ajustar palavras removidas e formatação de nomes (Title Case). |
 | `bash run.sh edit-docs` | `README.md` | Editar esta documentação. |
+| `bash run.sh edit-profiles` | `profiles/profiles.txt`, `favorites-channels-<perfil>.txt` | Gerenciar perfis ativos e editar a lista de canais de cada perfil. |
 | `bash run.sh show` | `LLS_TV.m3u` | Inspecionar o resultado final da playlist gerada. |
 
 ---

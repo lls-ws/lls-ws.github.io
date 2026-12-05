@@ -1,5 +1,5 @@
 #!/bin/bash
-# Etapa Extra: Remoção de duplicados por prioridade de provedor + Herança de Logo e ID
+# Etapa Extra: Remoção de duplicados por prioridade de provedor + Herança de Logo e ID (Padrão + Perfis)
 #
 # Autor: Leandro Luiz
 # Autor: Modo IA Google
@@ -8,21 +8,16 @@ BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 CONFIG_DIR="${BASE_DIR}/config"
 FAV_DIR="${BASE_DIR}/favorites"
 LOG_DIR="${BASE_DIR}/log"
+PROFILES_DIR="${BASE_DIR}/profiles"
+PROFILES_TXT="${PROFILES_DIR}/profiles.txt"
 
-PRIORITY_TXT="${CONFIG_DIR}/providers-priority.txt"
-CLEAN_WORDS_TXT="${CONFIG_DIR}/clean-words.txt"
+PRIORITY_DEFAULT="${CONFIG_DIR}/providers-priority.txt"
+CLEAN_WORDS_DEFAULT="${CONFIG_DIR}/clean-words.txt"
 
-FAV_CHANNELS="${FAV_DIR}/favorites-channels.txt"
-FAV_IDS="${FAV_DIR}/favorites-ids.txt"
-FAV_LOGOS="${FAV_DIR}/favorites-logos.txt"
-DUPLICATES_LOG="${LOG_DIR}/duplicates.log"
+mkdir -p "${CONFIG_DIR}" "${FAV_DIR}" "${LOG_DIR}"
 
-mkdir -p "${CONFIG_DIR}" "${FAV_DIR}"
-touch "${FAV_IDS}" "${FAV_LOGOS}"
-
-# Cria config/providers-priority.txt padrão se não existir
-if [ ! -f "${PRIORITY_TXT}" ]; then
-    cat << 'EOF' > "${PRIORITY_TXT}"
+if [ ! -f "${PRIORITY_DEFAULT}" ]; then
+    cat << 'EOF' > "${PRIORITY_DEFAULT}"
 SamsungTVPlus
 LG
 TCL
@@ -37,13 +32,29 @@ fi
 
 MODO="${1:-check}" # check = apenas simula e gera log | apply = aplica herança e comenta (#) duplicados
 
-python3 - "${PRIORITY_TXT}" "${CLEAN_WORDS_TXT}" "${FAV_CHANNELS}" "${FAV_IDS}" "${FAV_LOGOS}" "${DUPLICATES_LOG}" "${MODO}" << 'EOF'
+executar_dedupe() {
+    local NOME_PERFIL="$1"
+    local PRIO_FILE="$2"
+    local WORDS_FILE="$3"
+    local CHANNELS_FILE="$4"
+    local IDS_FILE="$5"
+    local LOGOS_FILE="$6"
+    local LOG_FILE="$7"
+
+    if [ ! -f "${CHANNELS_FILE}" ]; then
+        echo "[AVISO] (${NOME_PERFIL}) Arquivo ${CHANNELS_FILE} não encontrado. Pulando..."
+        return
+    fi
+
+    touch "${IDS_FILE}" "${LOGOS_FILE}"
+    echo "=== Dedupe [${NOME_PERFIL}] (Modo: ${MODO}) ==="
+
+    python3 - "${NOME_PERFIL}" "${PRIO_FILE}" "${WORDS_FILE}" "${CHANNELS_FILE}" "${IDS_FILE}" "${LOGOS_FILE}" "${LOG_FILE}" "${MODO}" << 'EOF'
 import sys, re, unicodedata
 from datetime import datetime
 
-prio_file, words_file, fav_file, ids_file, logos_file, log_file, modo = sys.argv[1:8]
+perfil, prio_file, words_file, fav_file, ids_file, logos_file, log_file, modo = sys.argv[1:9]
 
-# 1. Carrega ranking de provedores
 prioridades = {}
 with open(prio_file, "r", encoding="utf-8") as f:
     idx = 1
@@ -53,7 +64,6 @@ with open(prio_file, "r", encoding="utf-8") as f:
             prioridades[p.lower()] = idx
             idx += 1
 
-# 2. Carrega palavras de limpeza para normalizar o nome base
 clean_words = []
 try:
     with open(words_file, "r", encoding="utf-8") as f:
@@ -76,7 +86,6 @@ def normalizar_nome(nome):
     s = re.sub(r"[^a-zA-Z0-9]", "", s).lower()
     return s
 
-# 3. Funções para ler e salvar metadados (IDs e Logos)
 def carregar_meta(caminho):
     mapa = {}
     with open(caminho, "r", encoding="utf-8") as f:
@@ -85,8 +94,7 @@ def carregar_meta(caminho):
             if not l or l.startswith("#"): continue
             partes = l.split("#", 2)
             if len(partes) == 3:
-                chave = f"{partes[0]}#{partes[1]}"
-                mapa[chave] = partes[2]
+                mapa[f"{partes[0]}#{partes[1]}"] = partes[2]
     return mapa
 
 def salvar_meta(caminho, mapa):
@@ -97,7 +105,6 @@ def salvar_meta(caminho, mapa):
 mapa_ids = carregar_meta(ids_file)
 mapa_logos = carregar_meta(logos_file)
 
-# 4. Lê canais ativos
 with open(fav_file, "r", encoding="utf-8") as f:
     linhas = f.readlines()
 
@@ -106,11 +113,9 @@ for i, l in enumerate(linhas):
     txt = l.strip()
     if txt and not txt.startswith("#") and "#" in txt:
         fonte, canal = txt.split("#", 1)
-        chave_norm = normalizar_nome(canal)
-        rank = prioridades.get(fonte.lower(), 999)
         ativos.append({
-            "norm": chave_norm,
-            "rank": rank,
+            "norm": normalizar_nome(canal),
+            "rank": prioridades.get(fonte.lower(), 999),
             "idx": i,
             "fonte": fonte,
             "canal": canal,
@@ -131,16 +136,12 @@ for chave_norm, itens in sorted(grupos.items()):
         itens.sort(key=lambda x: (x["rank"], x["idx"]))
         escolhido = itens[0]
         descartados = itens[1:]
-
         chave_esc = escolhido["chave"]
-        id_atual = mapa_ids.get(chave_esc, "").strip()
-        logo_atual = mapa_logos.get(chave_esc, "").strip()
 
         relatorio.append(f"Canal Base: [{chave_norm}]")
         relatorio.append(f"  [MANTIDO]    {chave_esc} (Prioridade: {escolhido['rank']})")
 
-        # Busca ID faltante nos duplicados
-        if not id_atual:
+        if not mapa_ids.get(chave_esc, "").strip():
             for d in descartados:
                 id_dup = mapa_ids.get(d["chave"], "").strip()
                 if id_dup:
@@ -150,8 +151,7 @@ for chave_norm, itens in sorted(grupos.items()):
                     ids_herdados += 1
                     break
 
-        # Busca Logo faltante nos duplicados
-        if not logo_atual:
+        if not mapa_logos.get(chave_esc, "").strip():
             for d in descartados:
                 logo_dup = mapa_logos.get(d["chave"], "").strip()
                 if logo_dup:
@@ -169,16 +169,12 @@ for chave_norm, itens in sorted(grupos.items()):
 data_atual = datetime.now().strftime("%d/%m/%Y às %H:%M:%S")
 with open(log_file, "w", encoding="utf-8") as f:
     f.write("==========================================================\n")
-    f.write(f"Verificação de Duplicados em: {data_atual} (Modo: {modo})\n")
+    f.write(f"Perfil: {perfil} | Data: {data_atual} (Modo: {modo})\n")
     f.write(f"Ativos: {len(ativos)} | Duplicados: {len(duplicados_para_comentar)} | IDs herdados: {ids_herdados} | Logos herdados: {logos_herdados}\n")
     f.write("==========================================================\n")
-    if relatorio:
-        f.write("\n".join(relatorio) + "\n")
-    else:
-        f.write("Nenhum canal duplicado encontrado!\n")
+    f.write(("\n".join(relatorio) + "\n") if relatorio else "Nenhum canal duplicado encontrado!\n")
 
-print(f"Relatório gerado em: {log_file}")
-print(f"Duplicados: {len(duplicados_para_comentar)} | IDs para herdar: {ids_herdados} | Logos para herdar: {logos_herdados}")
+print(f"  [{perfil}] Duplicados: {len(duplicados_para_comentar)} | IDs: {ids_herdados} | Logos: {logos_herdados} -> {log_file}")
 
 if modo == "apply":
     if ids_herdados > 0:
@@ -186,13 +182,45 @@ if modo == "apply":
     if logos_herdados > 0:
         salvar_meta(logos_file, mapa_logos)
     if duplicados_para_comentar:
-        novas_linhas = []
-        for i, l in enumerate(linhas):
-            if i in duplicados_para_comentar:
-                novas_linhas.append("#" + l.lstrip())
-            else:
-                novas_linhas.append(l)
+        novas_linhas = ["#" + l.lstrip() if i in duplicados_para_comentar else l for i, l in enumerate(linhas)]
         with open(fav_file, "w", encoding="utf-8") as f:
             f.writelines(novas_linhas)
-    print("[OK] Herança de metadados aplicada e duplicados comentados (#)!")
 EOF
+}
+
+# 1. Executa para a playlist padrão (raiz)
+executar_dedupe \
+    "default" \
+    "${PRIORITY_DEFAULT}" \
+    "${CLEAN_WORDS_DEFAULT}" \
+    "${FAV_DIR}/favorites-channels.txt" \
+    "${FAV_DIR}/favorites-ids.txt" \
+    "${FAV_DIR}/favorites-logos.txt" \
+    "${LOG_DIR}/duplicates.log"
+
+# 2. Executa para cada perfil ativo em profiles/profiles.txt
+if [ -f "${PROFILES_TXT}" ]; then
+    while IFS= read -r line || [ -n "$line" ]; do
+        prof=$(echo "${line}" | tr -d '\r' | xargs)
+        [ -z "${prof}" ] && continue
+        [[ "${prof}" == \#* ]] && continue
+
+        P_CFG_DIR="${PROFILES_DIR}/${prof}/config"
+        P_FAV_DIR="${PROFILES_DIR}/${prof}/favorites"
+
+        PRIO_USE="${PRIORITY_DEFAULT}"
+        [ -f "${P_CFG_DIR}/providers-priority-${prof}.txt" ] && PRIO_USE="${P_CFG_DIR}/providers-priority-${prof}.txt"
+
+        WORDS_USE="${CLEAN_WORDS_DEFAULT}"
+        [ -f "${P_CFG_DIR}/clean-words-${prof}.txt" ] && WORDS_USE="${P_CFG_DIR}/clean-words-${prof}.txt"
+
+        executar_dedupe \
+            "${prof}" \
+            "${PRIO_USE}" \
+            "${WORDS_USE}" \
+            "${P_FAV_DIR}/favorites-channels-${prof}.txt" \
+            "${P_FAV_DIR}/favorites-ids-${prof}.txt" \
+            "${P_FAV_DIR}/favorites-logos-${prof}.txt" \
+            "${LOG_DIR}/duplicates-${prof}.log"
+    done < "${PROFILES_TXT}"
+fi

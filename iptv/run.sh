@@ -4,13 +4,16 @@
 # Autor: Leandro Luiz
 # Autor: Modo IA Google
 
-BASE_DIR="$(cd "$(dirname "${BASH_SOURCE}")" && pwd)"
+BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TEXT_EDITOR="featherpad"
 
 # Diretórios
 CONFIG_DIR="${BASE_DIR}/config"
 SCRIPTS_DIR="${BASE_DIR}/scripts"
 FAV_DIR="${BASE_DIR}/favorites"
+LOG_DIR="${BASE_DIR}/log"
+PROFILES_DIR="${BASE_DIR}/profiles"
+PROFILES_TXT="${PROFILES_DIR}/profiles.txt"
 
 # Scripts das etapas
 SCRIPT_DOWNLOAD="${SCRIPTS_DIR}/download.sh"
@@ -18,19 +21,18 @@ SCRIPT_FAVORITES="${SCRIPTS_DIR}/favorites.sh"
 SCRIPT_PLAYLIST="${SCRIPTS_DIR}/playlist.sh"
 SCRIPT_GITHUB="${SCRIPTS_DIR}/github.sh"
 SCRIPT_CHECK="${SCRIPTS_DIR}/check.sh"
-
 SCRIPT_DEDUPE="${SCRIPTS_DIR}/dedupe.sh"
-FILE_PRIORITY="${CONFIG_DIR}/providers-priority.txt"
-FILE_DUPLICATES_LOG="${FAV_DIR}/duplicates.log"
+
+# Logs
+FILE_DUPLICATES_LOG="${LOG_DIR}/duplicates.log"
+FILE_NEWS_LOG="${LOG_DIR}/news-channels.log"
+FILE_BROKEN_LOG="${LOG_DIR}/broken-links.log"
 
 # Arquivos de configuração e edição
 FILE_SOURCES="${CONFIG_DIR}/sources.txt"
 FILE_EPG="${CONFIG_DIR}/epg.txt"
 FILE_README="${BASE_DIR}/README.md"
-
-FILE_NEWS_LOG="${FAV_DIR}/news-channels.log"
-FILE_BROKEN_LOG="${FAV_DIR}/broken-links.log"
-
+FILE_PRIORITY="${CONFIG_DIR}/providers-priority.txt"
 FILE_GROUPS_MAP="${CONFIG_DIR}/groups-map.txt"
 FILE_GROUPS_ORDER="${CONFIG_DIR}/groups-map-order.txt"
 
@@ -48,27 +50,45 @@ show_help() {
     echo "Uso: bash $0 {comando}"
     echo ""
     echo "Comandos de Execução:"
-    echo "  download     -> Baixa listas e atualiza favorites-channels.txt"
-    echo "  favorites    -> Sincroniza IDs, Logos, URLs e Grupos dos ativos"
-    echo "  playlist     -> Gera a playlist final LLS_TV.m3u"
-    echo "  all          -> Executa todas as 3 etapas em sequência"
-    echo "  update       -> Envia alterações e LLS_TV.m3u para o GitHub"
+    echo "  download       -> Baixa listas e atualiza favorites-channels.txt"
+    echo "  favorites      -> Sincroniza IDs, Logos, URLs e Grupos (padrão + perfis)"
+    echo "  playlist       -> Gera as playlists finais LLS_TV.m3u (padrão + perfis)"
+    echo "  all            -> Executa todas as 3 etapas em sequência"
+    echo "  update         -> Envia alterações, playlists e perfis para o GitHub"
     echo ""
     echo "Comandos de Edição e Visualização:"
-    echo "  edit-sources -> Abre sources.txt e epg.txt no editor"
-    echo "  edit-groups  -> Abre groups-map.txt e favorites-groups.txt no editor"
-    echo "  edit-config  -> Abre clean-words.txt e format-names.txt no editor"
-    echo "  edit-docs    -> Abre README.md no editor"
-    echo "  edit-favs    -> Abre favorites-channels.txt para ativar canais"
-    echo "  edit-meta    -> Abre Logos, IDs e URLs para edição manual"
-    echo "  news         -> Abre news-channels.log no editor"
-    echo "  show         -> Abre a playlist final LLS_TV.m3u no editor"
-    echo "  check        -> Testa todos os links da LLS_TV.m3u e gera broken-links.log"
-    echo "  disable-broken -> Comenta (#) em favorites-channels.txt os canais do broken-links.log"
-    echo "  dedupe       -> Lista canais duplicados em duplicates.log sem alterar nada"
-    echo "  dedupe-apply -> Comenta (#) os duplicados mantendo só o melhor provedor"
-    echo "  edit-prio    -> Abre providers-priority.txt para definir ordem dos provedores"
+    echo "  edit-sources   -> Abre sources.txt e epg.txt no editor"
+    echo "  edit-groups    -> Abre groups-map.txt e favorites-groups.txt no editor"
+    echo "  edit-config    -> Abre clean-words.txt e format-names.txt no editor"
+    echo "  edit-profiles  -> Abre profiles.txt e arquivos de perfis ativos"
+    echo "  edit-docs      -> Abre README.md no editor"
+    echo "  edit-favs      -> Abre favorites-channels.txt (padrão e perfis)"
+    echo "  edit-meta      -> Abre Logos, IDs e URLs para edição manual"
+    echo "  news           -> Abre news-channels.log no editor"
+    echo "  show           -> Abre a playlist final LLS_TV.m3u (padrão e perfis)"
+    echo "  check          -> Testa links da LLS_TV.m3u e gera broken-links.log"
+    echo "  disable-broken -> Comenta (#) canais quebrados do broken-links.log"
+    echo "  dedupe         -> Lista duplicados (padrão + perfis) em duplicates*.log"
+    echo "  dedupe-apply   -> Comenta (#) duplicados mantendo só o melhor provedor"
+    echo "  edit-prio      -> Abre providers-priority.txt (padrão e perfis)"
     echo "======================================================================"
+}
+
+# Coleta arquivos extras de todos os perfis ativos em profiles/profiles.txt
+get_profile_files() {
+    local SUBDIR="$1"
+    local PREFIX="$2"
+    local FOUND=()
+    if [ -f "${PROFILES_TXT}" ]; then
+        while IFS= read -r line || [ -n "$line" ]; do
+            prof=$(echo "${line}" | tr -d '\r' | xargs)
+            [ -z "${prof}" ] && continue
+            [[ "${prof}" == \#* ]] && continue
+            f="${PROFILES_DIR}/${prof}/${SUBDIR}/${PREFIX}-${prof}.txt"
+            [ -f "${f}" ] && FOUND+=("${f}")
+        done < "${PROFILES_TXT}"
+    fi
+    echo "${FOUND[@]}"
 }
 
 case "$1" in
@@ -97,15 +117,25 @@ case "$1" in
     edit-groups)
         mkdir -p "${CONFIG_DIR}" "${FAV_DIR}"
         touch "${FILE_GROUPS_MAP}" "${FILE_GROUPS_ORDER}" "${FILE_FAV_GROUPS}"
-        ${TEXT_EDITOR} "${FILE_GROUPS_MAP}" "${FILE_GROUPS_ORDER}" "${FILE_FAV_GROUPS}" &
+        EXTRA_MAPS=$(get_profile_files "config" "groups-map")
+        EXTRA_ORDERS=$(get_profile_files "config" "groups-map-order")
+        EXTRA_GRPS=$(get_profile_files "favorites" "favorites-groups")
+        ${TEXT_EDITOR} "${FILE_GROUPS_MAP}" "${FILE_GROUPS_ORDER}" "${FILE_FAV_GROUPS}" ${EXTRA_MAPS} ${EXTRA_ORDERS} ${EXTRA_GRPS} &
         ;;
     edit-config)
         mkdir -p "${CONFIG_DIR}"
         touch "${CONFIG_DIR}/clean-words.txt" "${CONFIG_DIR}/format-names.txt"
-        ${TEXT_EDITOR} "${CONFIG_DIR}/clean-words.txt" "${CONFIG_DIR}/format-names.txt" &
+        EXTRA_CLEAN=$(get_profile_files "config" "clean-words")
+        EXTRA_FMT=$(get_profile_files "config" "format-names")
+        ${TEXT_EDITOR} "${CONFIG_DIR}/clean-words.txt" "${CONFIG_DIR}/format-names.txt" ${EXTRA_CLEAN} ${EXTRA_FMT} &
+        ;;
+    edit-profiles)
+        mkdir -p "${PROFILES_DIR}"
+        touch "${PROFILES_TXT}"
+        EXTRA_CH=$(get_profile_files "favorites" "favorites-channels")
+        ${TEXT_EDITOR} "${PROFILES_TXT}" ${EXTRA_CH} &
         ;;
     edit-docs)
-        mkdir -p "${CONFIG_DIR}"
         touch "${FILE_README}"
         ${TEXT_EDITOR} "${FILE_README}" &
         ;;
@@ -114,7 +144,8 @@ case "$1" in
             echo "[AVISO] Arquivo não existe ainda. Rode 'bash $0 download' primeiro."
             exit 1
         fi
-        ${TEXT_EDITOR} "${FILE_FAV_CHANNELS}" &
+        EXTRA_CH=$(get_profile_files "favorites" "favorites-channels")
+        ${TEXT_EDITOR} "${FILE_FAV_CHANNELS}" ${EXTRA_CH} &
         ;;
     edit-meta)
         if [ ! -f "${FILE_FAV_LOGOS}" ]; then
@@ -135,7 +166,16 @@ case "$1" in
             echo "[AVISO] Playlist final não encontrada. Rode 'bash $0 playlist' primeiro."
             exit 1
         fi
-        ${TEXT_EDITOR} "${FILE_OUT_M3U}" &
+        M3U_FILES=("${FILE_OUT_M3U}")
+        if [ -f "${PROFILES_TXT}" ]; then
+            while IFS= read -r line || [ -n "$line" ]; do
+                prof=$(echo "${line}" | tr -d '\r' | xargs)
+                [ -z "${prof}" ] && continue
+                [[ "${prof}" == \#* ]] && continue
+                [ -f "${PROFILES_DIR}/${prof}/LLS_TV-${prof}.m3u" ] && M3U_FILES+=("${PROFILES_DIR}/${prof}/LLS_TV-${prof}.m3u")
+            done < "${PROFILES_TXT}"
+        fi
+        ${TEXT_EDITOR} "${M3U_FILES[@]}" &
         ;;
     check)
         bash "${SCRIPT_CHECK}"
@@ -175,7 +215,17 @@ case "$1" in
     dedupe)
         chmod +x "${SCRIPT_DEDUPE}"
         bash "${SCRIPT_DEDUPE}" check
-        [ -f "${FILE_DUPLICATES_LOG}" ] && ${TEXT_EDITOR} "${FILE_DUPLICATES_LOG}" &
+        LOGS_TO_OPEN=()
+        [ -f "${FILE_DUPLICATES_LOG}" ] && LOGS_TO_OPEN+=("${FILE_DUPLICATES_LOG}")
+        if [ -f "${PROFILES_TXT}" ]; then
+            while IFS= read -r line || [ -n "$line" ]; do
+                prof=$(echo "${line}" | tr -d '\r' | xargs)
+                [ -z "${prof}" ] && continue
+                [[ "${prof}" == \#* ]] && continue
+                [ -f "${LOG_DIR}/duplicates-${prof}.log" ] && LOGS_TO_OPEN+=("${LOG_DIR}/duplicates-${prof}.log")
+            done < "${PROFILES_TXT}"
+        fi
+        [ ${#LOGS_TO_OPEN[@]} -gt 0 ] && ${TEXT_EDITOR} "${LOGS_TO_OPEN[@]}" &
         ;;
     dedupe-apply)
         chmod +x "${SCRIPT_DEDUPE}"
@@ -184,9 +234,9 @@ case "$1" in
     edit-prio)
         mkdir -p "${CONFIG_DIR}"
         touch "${FILE_PRIORITY}"
-        ${TEXT_EDITOR} "${FILE_PRIORITY}" &
+        EXTRA_PRIO=$(get_profile_files "config" "providers-priority")
+        ${TEXT_EDITOR} "${FILE_PRIORITY}" ${EXTRA_PRIO} &
         ;;
-
     *)
         show_help
         exit 1

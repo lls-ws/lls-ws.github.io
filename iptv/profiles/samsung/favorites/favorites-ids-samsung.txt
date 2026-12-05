@@ -1,0 +1,57 @@
+IPTV-org#AXN (Brazil) (720p)#AXN.br@SD
+IPTV-org#CSI: Miami BR#CSIMiami.us@BR
+IPTV-org#NCIS (United States)#NCIS.us@BR
+IPTV-org#Pluto TV Aliens#PlutoTVAliens.us@BR
+IPTV-org#Pluto TV Cine Crime#PlutoTVCineCrime.us@BR
+IPTV-org#Pluto TV Cine Inspiracao#PlutoTVCineInspiracao.us@BR
+IPTV-org#Pluto TV Filmes Aventura#PlutoTVFilmesAventura.us@BR
+IPTV-org#Pluto TV Filmes de Luta#PlutoTVFilmesdeLuta.us@BR
+IPTV-org#Pluto TV Series Acao#PlutoTVSeriesAcao.us@BR
+IPTV-org#Pluto TV Series Comedia#PlutoTVSeriesComedia.us@BR
+IPTV-org#Pluto TV Series Criminais#PlutoTVSeriesCriminais.us@BR
+IPTV-org#Pluto TV Series Drama#PlutoTVSeriesDrama.us@BR
+IPTV-org#Pluto TV Series Sci-Fi#PlutoTVSeriesSciFi.us@BR
+IPTV-org#Pluto TV Terror Trash#PlutoTVTerrorTrash.us@BR
+IPTV-org#Sony Channel (Brazil) (720p)#SonyChannel.br@SD
+IPTV-org#Telecine Cult#TelecineCult.br@SD
+IPTV-org#Telecine Fun#TelecineFun.br@SD
+IPTV-org#Telecine Premium#TelecinePremium.br@SD
+IPTV-org#Telecine Touch#TelecineTouch.br@SD
+LG#161 Sony One Emoções#SonyOneEmocoes.br@BR
+LG#162 FilmRise Séries Gratuitas#FilmRiseSeriesGratuitas.br@BR
+LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
+LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR
+LG#902 Pluto TV Filmes Ação#PlutoTVFilmesAcao.us@BR
+LG#903 Pluto TV Cine Comédia#PlutoTVCineComedia.us@BR
+LG#904 Pluto TV Cine Drama#PlutoTVCineDrama.us@BR
+LG#905 Pluto TV Cine Terror#CineTerror.us@BR
+LG#906 Filmes Suspense#FilmesSuspense.us@Brazil
+LG#908 Pluto TV Cine Clássicos#PlutoTVCineClassicos.us@BR
+LG#912 Pluto TV Ficção Científica#PlutoTVFiccaoCientifica.us@BR
+LG#913 Pluto TV Cine Família#PlutoTVCineFamilia.us@BR
+LG#915 Runtime#Runtime.us@SD
+LG#916 CinEspanto#CinEspanto.br@BR
+LG#917 Runtime Crime#RuntimeCrimen.es@SD
+LG#919 Runtime Familia#RuntimeFamilia.br@BR
+LG#920 Runtime Comédia#RuntimeComedia.br@BR
+LG#921 Runtime Ação#RuntimeAcao.br@BR
+LG#923 Sessao Trash#SessaoTrash.br@BR
+LG#924 Cindie TV#CindieTV.br@BR
+LG#940 Sony One Cinema#SonyOneCinema.br@BR
+Movieark#Ação Total TV#
+Movieark#Booh!#
+Movieark#Cine Familia#
+Movieark#CSI New York#CSINY.us@BR
+Movieark#Film Plus#
+Movieark#Film Plus Action#
+Movieark#Film Plus Emotion#
+Movieark#Film Plus Family#
+Movieark#Filmelier TV#FilmelierTV.us@BR
+Movieark#Filmelier TV Esperança#
+Movieark#Filmelier TV Vida Real#
+Movieark#Medo TV#
+Movieark#Netmovies#PlutoTVNetmovies.us@BR
+Redeitv#TOP MIX TV CANAL 4 FILMES#
+SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#AdrenalinaPuraTV.us@Brazil
+SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#
+SamsungTVPlus#2732 Moviesphere (BR)#MovieSphere.us@BR
