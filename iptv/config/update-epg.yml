@@ -51,9 +51,56 @@ jobs:
           cp guide.xml guide.xml.gz pages-repo/iptv/
           cp lls/channels.xml pages-repo/iptv/config/
           cp lls/update-epg.log pages-repo/iptv/log/
+
+          python3 - << 'EOF'
+          import os, re, gzip
+          import xml.etree.ElementTree as ET
+
+          base_dir = "pages-repo/iptv"
+          guide_global = os.path.join(base_dir, "guide.xml")
+          profiles_txt = os.path.join(base_dir, "profiles/profiles.txt")
+          profiles_dir = os.path.join(base_dir, "profiles")
+
+          if os.path.exists(guide_global) and os.path.exists(profiles_txt):
+              tree_global = ET.parse(guide_global)
+              root_global = tree_global.getroot()
+
+              with open(profiles_txt, "r", encoding="utf-8") as f:
+                  perfis = [l.strip() for l in f if l.strip() and not l.strip().startswith("#")]
+
+              for prof in perfis:
+                  m3u_prof = os.path.join(profiles_dir, prof, f"LLS_TV-{prof}.m3u")
+                  if not os.path.exists(m3u_prof):
+                      continue
+
+                  ids_perfil = set()
+                  with open(m3u_prof, "r", encoding="utf-8") as f:
+                      for line in f:
+                          if line.startswith("#EXTINF"):
+                              m = re.search(r'tvg-id="([^"]+)"', line)
+                              if m and m.group(1).strip():
+                                  ids_perfil.add(m.group(1).strip())
+
+                  novo_root = ET.Element("tv", root_global.attrib)
+                  for ch in root_global.findall("channel"):
+                      if ch.attrib.get("id", "").strip() in ids_perfil:
+                          novo_root.append(ch)
+                  for prog in root_global.findall("programme"):
+                      if prog.attrib.get("channel", "").strip() in ids_perfil:
+                          novo_root.append(prog)
+
+                  out_xml = os.path.join(profiles_dir, prof, f"guide-{prof}.xml")
+                  novo_tree = ET.ElementTree(novo_root)
+                  ET.indent(novo_tree, space="  ")
+                  novo_tree.write(out_xml, encoding="utf-8", xml_declaration=True)
+
+                  with open(out_xml, "rb") as f_in, gzip.open(f"{out_xml}.gz", "wb") as f_out:
+                      f_out.writelines(f_in)
+          EOF
+
           cd pages-repo
           git config user.email "action@github.com"
           git config user.name "GitHub Action"
-          git add iptv/guide.xml iptv/guide.xml.gz iptv/config/channels.xml iptv/log/update-epg.log
+          git add -f iptv/guide.xml iptv/guide.xml.gz iptv/config/channels.xml iptv/log/update-epg.log iptv/profiles/
           git commit -m "Update EPG files" || exit 0
           git push

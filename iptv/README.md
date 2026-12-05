@@ -19,8 +19,8 @@ https://lls-ws.github.io/iptv/LLS_TV.m3u
 * **Playlist Principal:** `https://lls-ws.github.io/iptv/LLS_TV.m3u`
 * **Guia EPG Principal:** `https://lls-ws.github.io/iptv/guide.xml` (ou `.xml.gz`)
 * **Perfis Personalizados (`<perfil>`):**
-  * Playlist: `https://github.io<perfil>/LLS_TV-<perfil>.m3u`
-  * EPG Filtrado (gerado automaticamente): `https://github.io<perfil>/guide-<perfil>.xml`
+  * Playlist: `https://lls-ws.github.io/iptv/profiles/<perfil>/LLS_TV-<perfil>.m3u`
+  * EPG Filtrado (gerado automaticamente): `https://lls-ws.github.io/iptv/profiles/<perfil>/guide-<perfil>.xml`
 
 ---
 
