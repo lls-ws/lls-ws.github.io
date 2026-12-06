@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>  
-  <!-- 9 Canais via Mi TV (mi.tv) -->
+  <!-- 10 Canais via Mi TV (mi.tv) -->
   <channel site="mi.tv" site_id="br#a-e" lang="pt" xmltv_id="AELatinAmerica.us@Brazil">A&amp;E</channel>
   <channel site="mi.tv" site_id="br#amc-brasil" lang="pt" xmltv_id="AMCLatinAmerica.us@Brazil">AMC Brasil</channel>
   <channel site="mi.tv" site_id="br#studio-universal" lang="pt" xmltv_id="StudioUniversalLatinAmerica.us@Brazil">Studio Universal</channel>
@@ -10,8 +10,9 @@
   <channel site="mi.tv" site_id="br#telecine-premium" lang="pt" xmltv_id="TelecinePremium.br@SD">Telecine Premium</channel>
   <channel site="mi.tv" site_id="br#telecine-touch" lang="pt" xmltv_id="TelecineTouch.br@SD">Telecine Touch</channel>
   <channel site="mi.tv" site_id="br#telecine-action" lang="pt" xmltv_id="TelecineAction.br@SD">Telecine Action</channel>
+  <channel site="mi.tv" site_id="br#tlc" lang="pt" xmltv_id="TLCLatinAmerica.us@Brazil">TLC</channel>
 
-  <!-- 11 Canais via Plex TV (plex.tv) -->
+  <!-- 12 Canais via Plex TV (plex.tv) -->
   <channel site="plex.tv" site_id="6685ad945ffde3f71a3977d5" lang="pt" xmltv_id="CindieTV.br@BR">Cindie TV</channel>
   <channel site="plex.tv" site_id="6683faa4cd6f1d394094114b" lang="pt" xmltv_id="CinEspanto.br@BR">CinEspanto</channel>
   <channel site="plex.tv" site_id="6623c836ed4918437ed56ec2" lang="pt" xmltv_id="MovieSphere.us@BR">MOVIESPHERE</channel>
@@ -23,6 +24,7 @@
   <channel site="plex.tv" site_id="6683f50ccd6f1d3940941145" lang="pt" xmltv_id="RuntimeRomance.es@SD">Runtime Romance</channel>
   <channel site="plex.tv" site_id="6864668119cc2e163e38d167" lang="pt" xmltv_id="SessaoTrash.br@BR">Sessão Trash</channel>
   <channel site="plex.tv" site_id="6623c114ed4918437ed56ebc" lang="pt" xmltv_id="SparkTVLuzyAmor.es@SD">Spark TV Luz y Amor</channel>
+  <channel site="plex.tv" site_id="644874236e1dc0bf5664a674" lang="pt" xmltv_id="MyTimeMovieNetwork.br@SD">MyTime Movie Network</channel>
 
   <!-- 19 Canais via Pluto TV (pluto.tv) -->
   <channel site="pluto.tv" site_id="61b790b985706b00072cb797" lang="pt" xmltv_id="AdrenalinaPuraTV.us@Brazil">Adrenalina Pura TV</channel>
