@@ -1,4 +1,4 @@
-IPTV-org#AXN (Brazil) (720p)#Séries
+IPTV-org#AXN (Brazil) (720p)#OFF
 IPTV-org#CSI: Miami BR#Séries
 IPTV-org#NCIS (United States)#Séries
 IPTV-org#Pluto TV Aliens#Séries
@@ -12,7 +12,7 @@ IPTV-org#Pluto TV Series Criminais#Séries
 IPTV-org#Pluto TV Series Drama#Séries
 IPTV-org#Pluto TV Series Sci-Fi#Séries
 IPTV-org#Pluto TV Terror Trash#Terror
-IPTV-org#Sony Channel (Brazil) (720p)#Sony
+IPTV-org#Sony Channel (Brazil) (720p)#OFF
 IPTV-org#Telecine Cult#Clássicos
 IPTV-org#Telecine Fun#Comédia
 IPTV-org#Telecine Premium#Premium
