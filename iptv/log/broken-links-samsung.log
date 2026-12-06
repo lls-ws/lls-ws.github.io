@@ -1,12 +1,12 @@
 ==========================================================
-Perfil: samsung | Verificação em: 06/12/2026 às 15:30:17
+Perfil: samsung | Verificação em: 06/12/2026 às 19:00:08
 Total testado: 60 | Com problema: 4
 ==========================================================
 IPTV-org#AMC Latin America Brazil (720p)  |  Grupo: [OFF]  |  Erro: TIMEOUT / SEM RESPOSTA
     URL: http://170.83.49.66:8083/AMCHD/index.m3u8
-IPTV-org#History (Brazil) (720p)  |  Grupo: [Diversos]  |  Erro: TIMEOUT / SEM RESPOSTA
+IPTV-org#History (Brazil) (720p)  |  Grupo: [OFF]  |  Erro: TIMEOUT / SEM RESPOSTA
     URL: http://45.177.114.114/HISTORY/index.m3u8
-IPTV-org#History 2 Latin America Brazil (720p)  |  Grupo: [Diversos]  |  Erro: TIMEOUT / SEM RESPOSTA
+IPTV-org#History 2 Latin America Brazil (720p)  |  Grupo: [OFF]  |  Erro: TIMEOUT / SEM RESPOSTA
     URL: http://45.177.114.114/HISTORY_2/index.m3u8
 Movieark#Spark TV Luz E Amor  |  Grupo: [Romance]  |  Erro: HTTP 400
     URL: https://17aaa99d12174024acbe552cc2f26b17.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCL-br_SparkTVLuzyAmor/playlist.m3u8?ads.wurl_channel=1042&ads.wurl_name=SparkTVLuzyAmor&ads.coppa=0&ads.device_id={{DID}}&ads.dnt={{DNT}}&ads.us_privacy={{UsPrivacy}}&ads.gdpr={{Gdpr}}&ads.app_name={{appName}}&ads.app_bundle={{appPackage}}&ads.app_store_url={{AppStoreUrl}}&ads.ifa_type=%7BIFA_TYPE%7D&ads.custom=%7BCUSTOM%7D&ads.video_id=66ebc0dcd4f4b36851a814b9&ads.consent={{GdprConsent}}
