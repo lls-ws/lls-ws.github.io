@@ -9,21 +9,20 @@
 
 | Descrição | Total |
 | :-- | --: |
-| **Total de canais:** | **46** canais |
-| **Total com EPG** | **31** canais |
-| **Total sem EPG** | **15** canais |
+| **Total de canais:** | **36** canais |
+| **Total com EPG** | **22** canais |
+| **Total sem EPG** | **14** canais |
 
 ---
 #### Nota:
-* **46 canais de Filmes**
+* **36 canais de Filmes**
 * **0 canais de Séries**
 ---
 
-## Lista dos 15 Canais sem EPG
+## Lista dos 14 Canais sem EPG
 
 
-### LG (3 canais)
-* `900` Dark Matter
+### LG (2 canais)
 * `940` Sony One Cinema
 * `161` Sony One Emoções
 

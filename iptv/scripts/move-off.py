@@ -1,12 +1,19 @@
 import sys
 import re
 
-if len(sys.argv) < 4:
+if len(sys.argv) < 5:
     sys.exit(1)
 
 perfil = sys.argv[1]
 broken_log = sys.argv[2]
-groups_map_file = sys.argv[3]
+ok_log = sys.argv[3]
+groups_map_file = sys.argv[4]
+
+def limpar_nome(chave):
+    canal = chave.split("#", 1)[1] if "#" in chave else chave
+    canal_limpo = re.sub(r"^\d+\s+", "", canal)
+    canal_limpo = re.sub(r"\s*\([^)]*\)", "", canal_limpo).strip()
+    return canal_limpo
 
 quebrados = []
 try:
@@ -15,17 +22,21 @@ try:
             line = line.strip()
             if "#" in line and "|  Grupo:" in line:
                 chave = line.split("|", 1)[0].strip()
-                if "#" in chave:
-                    canal = chave.split("#", 1)[1].strip()
-                    canal_limpo = re.sub(r"^\d+\s+", "", canal)
-                    canal_limpo = re.sub(r"\s*\([^)]*\)", "", canal_limpo).strip()
-                    if canal_limpo and canal_limpo not in quebrados:
-                        quebrados.append(canal_limpo)
+                nome = limpar_nome(chave)
+                if nome and nome not in quebrados:
+                    quebrados.append(nome)
 except FileNotFoundError:
-    sys.exit(0)
+    pass
 
-if not quebrados:
-    sys.exit(0)
+online = []
+try:
+    with open(ok_log, "r", encoding="utf-8") as f:
+        for line in f:
+            nome = limpar_nome(line.strip())
+            if nome and nome not in online:
+                online.append(nome)
+except FileNotFoundError:
+    pass
 
 try:
     with open(groups_map_file, "r", encoding="utf-8") as f:
@@ -50,18 +61,29 @@ for l in linhas:
         else:
             outras_linhas.append(l)
 
+removidos = []
+novos_off = []
+for t in off_terms:
+    if any(t.lower() == o.lower() for o in online):
+        removidos.append(t)
+    else:
+        novos_off.append(t)
+
 adicionados = []
 for q in quebrados:
-    if not any(q.lower() == t.lower() for t in off_terms):
-        off_terms.append(q)
+    if not any(q.lower() == t.lower() for t in novos_off):
+        novos_off.append(q)
         adicionados.append(q)
 
-if adicionados:
-    nova_linha_off = "OFF#" + "|".join(off_terms)
-    resultado = [nova_linha_off] + outras_linhas
+if adicionados or removidos:
+    resultado = []
+    if novos_off:
+        resultado.append("OFF#" + "|".join(novos_off))
+    resultado.extend(outras_linhas)
     with open(groups_map_file, "w", encoding="utf-8") as f:
         for r in resultado:
             f.write(r + "\n")
-    print(f"  [OFF -> {perfil}] Adicionados em {groups_map_file}: {', '.join(adicionados)}")
-else:
-    print(f"  [OFF -> {perfil}] Todos os canais com falha já estão mapeados em OFF.")
+    if adicionados:
+        print(f"  [OFF -> {perfil}] Movidos para OFF: {', '.join(adicionados)}")
+    if removidos:
+        print(f"  [ON  -> {perfil}] Restaurados de OFF: {', '.join(removidos)}")

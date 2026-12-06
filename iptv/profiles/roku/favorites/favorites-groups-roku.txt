@@ -1,51 +1,51 @@
 IPTV-org#AXN (Brazil) (720p)#OFF
-IPTV-org#CSI: Miami BR#EPG OFF
-IPTV-org#NCIS (United States)#EPG OFF
-IPTV-org#Pluto TV Aliens#EPG OFF
-IPTV-org#Pluto TV Cine Crime#EPG OFF
-IPTV-org#Pluto TV Cine Inspiracao#EPG OFF
-IPTV-org#Pluto TV Filmes Aventura#EPG OFF
-IPTV-org#Pluto TV Filmes de Luta#EPG OFF
-IPTV-org#Pluto TV Terror Trash#EPG OFF
+IPTV-org#CSI: Miami BR#NOGROUP
+IPTV-org#NCIS (United States)#NOGROUP
+IPTV-org#Pluto TV Aliens#NOGROUP
+IPTV-org#Pluto TV Cine Crime#Suspense
+IPTV-org#Pluto TV Cine Inspiracao#Drama
+IPTV-org#Pluto TV Filmes Aventura#Família
+IPTV-org#Pluto TV Filmes de Luta#Ação
+IPTV-org#Pluto TV Terror Trash#Terror
 IPTV-org#Sony Channel (Brazil) (720p)#OFF
-IPTV-org#Telecine Cult#EPG OFF
-IPTV-org#Telecine Fun#EPG OFF
-IPTV-org#Telecine Premium#EPG OFF
-IPTV-org#Telecine Touch#EPG OFF
-LG#162 FilmRise Séries Gratuitas#EPG OFF
+IPTV-org#Telecine Cult#Clássicos
+IPTV-org#Telecine Fun#Comédia
+IPTV-org#Telecine Premium#Premium
+IPTV-org#Telecine Touch#Drama
+LG#162 FilmRise Séries Gratuitas#NOGROUP
 LG#900 Dark Matter TV Brazil#EPG OFF
-LG#901 Pluto TV Cine Sucessos#EPG OFF
-LG#902 Pluto TV Filmes Ação#EPG OFF
-LG#903 Pluto TV Cine Comédia#EPG OFF
-LG#904 Pluto TV Cine Drama#EPG OFF
-LG#905 Pluto TV Cine Terror#EPG OFF
-LG#906 Filmes Suspense#EPG OFF
-LG#908 Pluto TV Cine Clássicos#EPG OFF
-LG#912 Pluto TV Ficção Científica#EPG OFF
-LG#913 Pluto TV Cine Família#EPG OFF
-LG#915 Runtime#EPG OFF
-LG#916 CinEspanto#EPG OFF
-LG#917 Runtime Crime#EPG OFF
-LG#919 Runtime Familia#EPG OFF
-LG#920 Runtime Comédia#EPG OFF
-LG#921 Runtime Ação#EPG OFF
-LG#923 Sessao Trash#EPG OFF
-LG#924 Cindie TV#EPG OFF
+LG#901 Pluto TV Cine Sucessos#Top
+LG#902 Pluto TV Filmes Ação#Ação
+LG#903 Pluto TV Cine Comédia#Comédia
+LG#904 Pluto TV Cine Drama#Drama
+LG#905 Pluto TV Cine Terror#Terror
+LG#906 Filmes Suspense#Suspense
+LG#908 Pluto TV Cine Clássicos#Clássicos
+LG#912 Pluto TV Ficção Científica#Ficção
+LG#913 Pluto TV Cine Família#Família
+LG#915 Runtime#Top
+LG#916 CinEspanto#Terror
+LG#917 Runtime Crime#Suspense
+LG#919 Runtime Familia#Família
+LG#920 Runtime Comédia#Comédia
+LG#921 Runtime Ação#Ação
+LG#923 Sessao Trash#Terror
+LG#924 Cindie TV#Top
 LG#940 Sony One Cinema#EPG OFF
 Movieark#Ação Total TV#EPG OFF
 Movieark#Booh!#EPG OFF
-Movieark#Cine Familia#EPG OFF
-Movieark#CSI New York#EPG OFF
+Movieark#Cine Familia#Família
+Movieark#CSI New York#NOGROUP
 Movieark#Film Plus#EPG OFF
 Movieark#Film Plus Action#EPG OFF
 Movieark#Film Plus Emotion#EPG OFF
 Movieark#Film Plus Family#EPG OFF
-Movieark#Filmelier TV#EPG OFF
-Movieark#Filmelier TV Esperança#EPG OFF
-Movieark#Filmelier TV Vida Real#EPG OFF
-Movieark#Medo TV#EPG OFF
-Movieark#Netmovies#EPG OFF
-Redeitv#TOP MIX TV CANAL 4 FILMES#EPG OFF
-SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#EPG OFF
+Movieark#Filmelier TV#Top
+Movieark#Filmelier TV Esperança#Top
+Movieark#Filmelier TV Vida Real#Top
+Movieark#Medo TV#NOGROUP
+Movieark#Netmovies#Top
+Redeitv#TOP MIX TV CANAL 4 FILMES#NOGROUP
+SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Top
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#EPG OFF
-SamsungTVPlus#2732 Moviesphere (BR)#EPG OFF
+SamsungTVPlus#2732 Moviesphere (BR)#Top

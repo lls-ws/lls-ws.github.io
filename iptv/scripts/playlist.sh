@@ -134,8 +134,12 @@ gerar_playlist() {
             logo  = (chave in logos)  ? logos[chave]  : ""
             grupo = (chave in groups && groups[chave] != "") ? groups[chave] : "NOGROUP"
 
+            # Ignora canais do grupo OFF para não entrarem na playlist final .m3u
+            if (toupper(grupo) == "OFF") next
+
             printf "#EXTINF:-1 tvg-id=\"%s\" tvg-logo=\"%s\" group-title=\"%s\",%s\n%s\n", id, logo, grupo, canal, url
             total++
+
         }
         END {
             print "Playlist gerada com sucesso! Total de canais: " (total + 0) > "/dev/stderr"
