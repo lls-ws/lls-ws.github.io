@@ -30,7 +30,6 @@ LG#940 Sony One Cinema#EPG OFF
 Movieark#Ação Total TV#EPG OFF
 Movieark#Booh!#EPG OFF
 Movieark#Cine Familia#Família
-Movieark#CSI New York#NOGROUP
 Movieark#Film Plus#EPG OFF
 Movieark#Film Plus Action#EPG OFF
 Movieark#Film Plus Emotion#EPG OFF

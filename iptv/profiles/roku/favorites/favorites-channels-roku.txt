@@ -1749,7 +1749,7 @@ LG#940 Sony One Cinema
 Movieark#Ação Total TV
 Movieark#Booh!
 Movieark#Cine Familia
-Movieark#CSI New York
+#Movieark#CSI New York
 Movieark#Film Plus
 Movieark#Film Plus Action
 Movieark#Film Plus Emotion
