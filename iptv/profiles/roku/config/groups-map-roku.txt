@@ -1,13 +1,12 @@
 OFF#Sony Channel|AXN
 EPG OFF#Sony One Cinema|Film Plus|Ação Total|Dark Matter|Halloween|Booh!
 Premium#Premium
-Medo|Esperança|Vida Real|Cine Familia|Sony One Emoções|TOP MIX
 Clássicos#Clássicos|Classicos|Classic|Classique|Cult|Channel Network
-Terror#Terror|Espanto|Trash
+Terror#Terror|Espanto|Trash|Medo
 Suspense#Suspense|Crime|Criminais
 Ficção#Sci-Fi|Ficção|Ficcao|Scifi
 Comédia#Comédia|Comedia|Fun
-Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca
-Família#Familia|Família|Family|Aventura
-Ação#Ação|Acao|Action|Luta
+Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca|Esperança|Vida Real
+Família#Familia|Família|Family|Aventura|Cine Familia
+Ação#Ação|Acao|Action|Luta|TOP MIX
 Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Netmovies|Sucessos

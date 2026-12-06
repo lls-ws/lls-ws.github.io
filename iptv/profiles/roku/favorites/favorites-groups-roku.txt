@@ -36,11 +36,11 @@ Movieark#Film Plus Action#EPG OFF
 Movieark#Film Plus Emotion#EPG OFF
 Movieark#Film Plus Family#EPG OFF
 Movieark#Filmelier TV#Top
-Movieark#Filmelier TV Esperança#Top
-Movieark#Filmelier TV Vida Real#Top
-Movieark#Medo TV#NOGROUP
+Movieark#Filmelier TV Esperança#Drama
+Movieark#Filmelier TV Vida Real#Drama
+Movieark#Medo TV#Terror
 Movieark#Netmovies#Top
-Redeitv#TOP MIX TV CANAL 4 FILMES#NOGROUP
+Redeitv#TOP MIX TV CANAL 4 FILMES#Ação
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Top
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#EPG OFF
 SamsungTVPlus#2732 Moviesphere (BR)#Top
