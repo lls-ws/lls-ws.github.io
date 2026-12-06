@@ -70,6 +70,9 @@
   <channel id="SessaoTrash.br@BR">
     <display-name>Sessão Trash</display-name>
   </channel>
+  <channel id="SparkTVLuzyAmor.es@SD">
+    <display-name>Spark TV Luz y Amor</display-name>
+  </channel>
   <channel id="AdrenalinaPuraTV.us@Brazil">
     <display-name>Adrenalina Pura TV</display-name>
     <icon src="https://i.imgur.com/Pvid2iH.png" />
@@ -12522,6 +12525,321 @@
     <desc lang="pt">Simone e Lucas tentam equilibrar seu relacionamento enquanto competem para ajudar em um transplante de rim; Teddy oferece a Amelia uma nova oportunidade; a entrevista de Ben não sai como planejado; o segredo de Meredith causa tensão com Richard.</desc>
     <category lang="pt">Temporada 21 Episódio 3 - I Can See Clearly Now</category>
     <image>https://cdn.mitvstatic.com/programs/br_grey-s-anatomy-s21e03-i-can-see-clearly-now_l_m.jpg</image>
+  </programme>
+  <programme start="20261204230025 +0000" stop="20261205004036 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Natal en Holly Lane</title>
+    <desc lang="pt">Sarah, Riley e Cat, três amigas de infância que guardam boas lembranças dos Natais na casa de Sarah, se reencontram na vida adulta para salvar o lar onde viveram tantos momentos especiais e garantir que possam celebrar muitos outros Natais juntas.</desc>
+    <date>20181216</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/57727-59775/119345082-Image-3_v1.jpg</image>
+  </programme>
+  <programme start="20261205004036 +0000" stop="20261205023330 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Un Desejo De Natal</title>
+    <sub-title lang="pt">Episode 1</sub-title>
+    <desc lang="pt">Abandonada por seu marido uns dias antes de Natal, a Marta Evans viaja "cross-country" com seus filhos procurando emprego.</desc>
+    <date>20111120</date>
+    <category lang="pt">Movies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/AChristmasWish_UnDesejoDeNatal_PORTUGUESE_1920x1080.jpg</image>
+  </programme>
+  <programme start="20261205023330 +0000" stop="20261205041644 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Admirador Secreto de Natal</title>
+    <desc lang="pt">Quando uma companhia de teatro realiza sua troca anual de presentes de amigo secreto, o novo funcionário Glenn recebe Lila, a diretora do teatro, que ele costumava provocar incansavelmente no ensino médio.</desc>
+    <date>20231118</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/01bc74e9-4bfc-4e82-b588-007dcd94dad9/Plex_SparkTV_key-art_Spanish-Portuguese_2000x3000_Erik_Monson.jpg</image>
+  </programme>
+  <programme start="20261205041644 +0000" stop="20261205060420 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">A Rainha do Natal</title>
+    <sub-title lang="pt">Episode 1</sub-title>
+    <desc lang="pt">Ashley sempre foi a “Rainha do Natal” da cidade. Isto é, até ela conhecer seu par, Ben, um belo rapaz novo na cidade.</desc>
+    <date>20221218</date>
+    <category lang="pt">Movies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/LovingChristmas_keyart_Portuguese_1920x1080.jpg</image>
+  </programme>
+  <programme start="20261205060420 +0000" stop="20261205074622 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Casamento De Natal</title>
+    <desc lang="pt">Maggie é uma editora literária cujo hobby é criar oportunidades de relacionamento entre seus amigos. Quando seu ex-namorado aparece como um autor recém-contratado e bem-sucedido, Maggie precisa examinar suas decisões anteriores para encontrar a combinação perfeita neste Natal.</desc>
+    <date>20191214</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/13134-15182/26899351-default_v1.jpg</image>
+  </programme>
+  <programme start="20261205074622 +0000" stop="20261205092844 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Constuindo Um Lar</title>
+    <desc lang="pt">Com a ajuda da sua paixão de infância e do seu filho de seis anos, Abbey redescobre o seu espírito natalício ao recriar os ornamentos feitos à mão pela sua avó para a feira anual de Natal da sua cidade natal.</desc>
+    <date>20201221</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/12796-14844/26208126-default_v1.jpg</image>
+  </programme>
+  <programme start="20261205092844 +0000" stop="20261205110929 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Laços de Amor</title>
+    <desc lang="pt">Quando uma fabricante de coroas de flores machuca o braço, um vizinho gentil entra em cena para ajudá-la a manter seu negócio de confecção de coroas de flores funcionando durante a movimentada temporada de festas. Ao trabalharem juntos, os dois formam um vínculo inesperado e uma conexão natalina.</desc>
+    <date>20241012</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/ChristmasWreathsAndRibbons_Portuguese_keyart_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261205110929 +0000" stop="20261205125411 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Dançando no Natal</title>
+    <desc lang="pt">Ao comprar uma árvore de Natal, Olivia se depara com Michael, que a ajuda na loja. Ele descobre que Olivia dá aulas de balé para sua adorada filha, Lily. Eles criam um vínculo instantâneo e concordam em sair juntos.</desc>
+    <date>20211119</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/01bc74e9-4bfc-4e82-b588-007dcd94dad9/Plex_SparkTV_key-art_Spanish-Portuguese_2000x3000_Erik_Monson.jpg</image>
+  </programme>
+  <programme start="20261205125411 +0000" stop="20261205143844 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Festividades Do Chocolate Quente</title>
+    <desc lang="pt">Colette dirige uma cafetaria conhecida pelo seu chocolate quente secreto e famoso. Marcus, um novo dono de sobremesa, começa a atrair os clientes da Colette, ela está determinada a expô-lo.</desc>
+    <date>19050713</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/13105-15153/26840293-default_v1.jpg</image>
+  </programme>
+  <programme start="20261205143844 +0000" stop="20261205161653 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Romance De Natal Arranjado</title>
+    <desc lang="pt">A Mandy descobre uma copia velha de "Um Conto de Natal" de Charles Dickens e uma carta de 70 anos para Papai Noel junto com uma moeda de muito valor.</desc>
+    <date>20201030</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/12734-14782/26081053-default_v1.jpg</image>
+  </programme>
+  <programme start="20261205161653 +0000" stop="20261205180221 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Tempo De Natal</title>
+    <sub-title lang="pt">Episode 1</sub-title>
+    <desc lang="pt">Dois irmãos distantes tentam se reconectar no Natal, mas há algo que um deles não consegue superar: o outro pensa que é um viajante do tempo.</desc>
+    <date>20171123</date>
+    <category lang="pt">Movies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/ChristmasTime_1920x1080_PORTUGUESE.jpg</image>
+  </programme>
+  <programme start="20261205180221 +0000" stop="20261205194553 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Como se Apaixonar no Natal</title>
+    <desc lang="pt">Uma escritora querida, que se tornou CEO de uma marca de estilo de vida, precisa de uma parceria para salvar sua empresa. Para conquistá-la, terá de escrever uma coluna sobre como se apaixonar até o Natal, com a ajuda de um fotógrafo charmoso.</desc>
+    <date>20231103</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/HowToFallInLoveByChristmas_Portuguese_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261205194553 +0000" stop="20261205212301 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Desembrulhando o Natal: O Destino de Lily</title>
+    <desc lang="pt">Com as responsabilidades das festas se acumulando, Lily, dona de uma loja de embrulhos para presentes, aceita animada um encontro com um charmoso corretor de imóveis da região. Mas será que ele é o homem que vai fazê-la se apaixonar perdidamente?</desc>
+    <date>20241121</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/UnwrappingChristmas_LilysDestiny_Portuguese_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261205212301 +0000" stop="20261205230820 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">O Escuadrón de Papá Noel</title>
+    <desc lang="pt">Allie, uma professora de arte desempregada, aceita trabalhar para a Equipe do Papai Noel. Sua missão é ajudar Gordon, um viúvo rico, e suas duas adoráveis filhas a redescobrirem a magia do Natal. Mas, nessa missão, Allie pode encontrar uma magia inesperada.</desc>
+    <date>20201207</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/TheSantaSquad_Portuguese_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261205230820 +0000" stop="20261206004658 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Desembrulhando o Natal: O Príncipe de Mia</title>
+    <desc lang="pt">Mia, apaixonada por romances, conhece Beau, um filantropo que é a cara do herói de seu livro favorito. Enquanto os dois consideram viver um romance na vida real, a mãe de Beau tem outros planos e fará de tudo para impedir que isso aconteça.</desc>
+    <date>20241114</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/UnwrappingChristmas_MiasPrince_Portuguese_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261205230820 +0000" stop="20261206004658 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Desembrulhando o Natal: O Príncipe de Mia</title>
+    <desc lang="pt">Mia, apaixonada por romances, conhece Beau, um filantropo que é a cara do herói de seu livro favorito. Enquanto os dois consideram viver um romance na vida real, a mãe de Beau tem outros planos e fará de tudo para impedir que isso aconteça.</desc>
+    <date>20241114</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/UnwrappingChristmas_MiasPrince_Portuguese_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261206004658 +0000" stop="20261206023131 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Festividades Do Chocolate Quente</title>
+    <desc lang="pt">Colette dirige uma cafetaria conhecida pelo seu chocolate quente secreto e famoso. Marcus, um novo dono de sobremesa, começa a atrair os clientes da Colette, ela está determinada a expô-lo.</desc>
+    <date>19050713</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/13105-15153/26840293-default_v1.jpg</image>
+  </programme>
+  <programme start="20261206023131 +0000" stop="20261206040839 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">O Natal Pormetido 2</title>
+    <desc lang="pt">Theo ainda sente falta de se conectar com sua namorada, Kim, enquanto tenta encontrar a maneira mais romântica de pedi-la em casamento no Natal.</desc>
+    <date>20231014</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/01bc74e9-4bfc-4e82-b588-007dcd94dad9/Plex_SparkTV_key-art_Spanish-Portuguese_2000x3000_Erik_Monson.jpg</image>
+  </programme>
+  <programme start="20261206040839 +0000" stop="20261206055408 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Tempo De Natal</title>
+    <sub-title lang="pt">Episode 1</sub-title>
+    <desc lang="pt">Dois irmãos distantes tentam se reconectar no Natal, mas há algo que um deles não consegue superar: o outro pensa que é um viajante do tempo.</desc>
+    <date>20171123</date>
+    <category lang="pt">Movies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/ChristmasTime_1920x1080_PORTUGUESE.jpg</image>
+  </programme>
+  <programme start="20261206055408 +0000" stop="20261206073610 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Casamento De Natal</title>
+    <desc lang="pt">Maggie é uma editora literária cujo hobby é criar oportunidades de relacionamento entre seus amigos. Quando seu ex-namorado aparece como um autor recém-contratado e bem-sucedido, Maggie precisa examinar suas decisões anteriores para encontrar a combinação perfeita neste Natal.</desc>
+    <date>20191214</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/13134-15182/26899351-default_v1.jpg</image>
+  </programme>
+  <programme start="20261206073610 +0000" stop="20261206091425 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Patinhas de Natal</title>
+    <desc lang="pt">Um veterano militar busca um propósito em sua vida depois que um ferimento interrompeu sua carreira. Ele o encontra em uma mulher bondosa que administra um abrigo de animais. Ao trabalharem juntos para encontrar lares para os animais durante a temporada de adoção nas festas de fim de ano, eles desenvolvem sentimentos um pelo outro e se ajudam com os desafios que enfrentam.</desc>
+    <date>20241102</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/TailsofChristmas_Portuguese_keyart_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261206091425 +0000" stop="20261206105739 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Admirador Secreto de Natal</title>
+    <desc lang="pt">Quando uma companhia de teatro realiza sua troca anual de presentes de amigo secreto, o novo funcionário Glenn recebe Lila, a diretora do teatro, que ele costumava provocar incansavelmente no ensino médio.</desc>
+    <date>20231118</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/01bc74e9-4bfc-4e82-b588-007dcd94dad9/Plex_SparkTV_key-art_Spanish-Portuguese_2000x3000_Erik_Monson.jpg</image>
+  </programme>
+  <programme start="20261206105739 +0000" stop="20261206124238 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Anjo De Natal</title>
+    <desc lang="pt">Ashley aceita um trabalho de ajuda aos outros mas não pode dizer a ninguém que o seu chefe é um Pai Natal Secreto.</desc>
+    <date>20101101</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodes/12796-14844/26208116-Samsung-Thumbnail_v1.jpg</image>
+  </programme>
+  <programme start="20261206124238 +0000" stop="20261206142349 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Um Amor de Conto de Fadas</title>
+    <desc lang="pt">Uma gerente de vendas de Nova York viaja às remotas Terras Altas da Escócia no Natal para comprar um perfume de edição limitada de um elegante conde, que se prepara para seu baile anual. Mas, em vez de sair com o perfume, ela acaba encontrando o amor.</desc>
+    <date>20241206</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/ChristmasInTheHighlands_Portuguese_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261206142349 +0000" stop="20261206160549 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Um Natal Mascarado</title>
+    <desc lang="pt">Confundida com sua chefe por um empresário durante um baile de máscaras, ela decide manter o disfarce até o Natal para conquistá-lo como cliente. Mas, quando as verdadeiras intenções dele vêm à tona, os dois percebem que pode ser amor.</desc>
+    <date>20221106</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/AChristmasMasquerade_Portuguese_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261206160549 +0000" stop="20261206174600 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Natal en Holly Lane</title>
+    <desc lang="pt">Sarah, Riley e Cat, três amigas de infância que guardam boas lembranças dos Natais na casa de Sarah, se reencontram na vida adulta para salvar o lar onde viveram tantos momentos especiais e garantir que possam celebrar muitos outros Natais juntas.</desc>
+    <date>20181216</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodemeta/57727-59775/119345082-Image-3_v1.jpg</image>
+  </programme>
+  <programme start="20261206174600 +0000" stop="20261206193237 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Natal Encantador</title>
+    <desc lang="pt">No Natal, a filha de um escultor de gelo deseja que a princesa de gelo que ele esculpiu ganhe vida. Quando seu desejo se realiza, Jade, a princesa de gelo, deve convencer seu escultor a aceitá-la ou voltará a se transformar em gelo.</desc>
+    <date>20241015</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/EnchantingChristmas_BPO_key-art_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261206193237 +0000" stop="20261206211550 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Natal dos Sonhos</title>
+    <sub-title lang="pt">Episode 1</sub-title>
+    <desc lang="pt">Ember Morley, uma designer gráfica e aspirante a ilustradora de livros de histórias em Manhattan, fica surpresa quando descobre que herdou a fazenda de árvores de Natal de sua avó.</desc>
+    <date>20221113</date>
+    <category lang="pt">Movies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/PictureofChristmas_Portuguese_keyart_1920x1080.jpg</image>
+  </programme>
+  <programme start="20261206211550 +0000" stop="20261206230049 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Anjo De Natal</title>
+    <desc lang="pt">Ashley aceita um trabalho de ajuda aos outros mas não pode dizer a ninguém que o seu chefe é um Pai Natal Secreto.</desc>
+    <date>20101101</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::episodes/12796-14844/26208116-Samsung-Thumbnail_v1.jpg</image>
+  </programme>
+  <programme start="20261206230049 +0000" stop="20261207004420 +0000" channel="SparkTVLuzyAmor.es@SD">
+    <title lang="pt">Como se Apaixonar no Natal</title>
+    <desc lang="pt">Uma escritora querida, que se tornou CEO de uma marca de estilo de vida, precisa de uma parceria para salvar sua empresa. Para conquistá-la, terá de escrever uma coluna sobre como se apaixonar até o Natal, com a ajuda de um fotógrafo charmoso.</desc>
+    <date>20231103</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://partner-upload-assets.wurl.com/candlelight_media/HowToFallInLoveByChristmas_Portuguese_2000x3000.jpg</image>
   </programme>
   <programme start="20261205044500 +0000" stop="20261205061000 +0000" channel="StudioUniversalLatinAmerica.us@Brazil">
     <title lang="pt">Natal em Graceland - Em Casa com Amor</title>
