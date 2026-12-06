@@ -1,0 +1,43 @@
+name: Verificar Perfis IPTV (Roku e Samsung)
+
+on:
+  # Executa toda quarta-feira às 05:00 (horário de Brasília / 08:00 UTC)
+  schedule:
+    - cron: '0 8 * * 3'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-profiles:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar dependências (ffmpeg/ffprobe)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Verificar links e codecs dos perfis
+        run: |
+          set -o pipefail
+          mkdir -p iptv/log iptv/temp iptv/config
+          cp .github/workflows/check-iptv-profiles.yml iptv/config/check-iptv-profiles.yml
+          chmod +x iptv/run.sh iptv/scripts/*.sh
+          bash iptv/scripts/check.sh profiles 2>&1 | tee iptv/log/check-profiles.log
+
+      - name: Salvar alterações no GitHub (Commit & Push)
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add -f iptv/log/ iptv/config/check-iptv-profiles.yml iptv/profiles/ iptv/docs/ iptv/favorites/ iptv/*.m3u
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(iptv): verificação semanal automática dos perfis"
+            git push
+          else
+            echo "Nenhuma alteração detectada nos perfis ou logs."
+          fi
