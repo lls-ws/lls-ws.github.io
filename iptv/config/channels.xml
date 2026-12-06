@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>  
-  <!-- 9 Canais via Mi TV (mi.tv) -->
+  <!-- 12 Canais via Mi TV (mi.tv) -->
   <channel site="mi.tv" site_id="br#a-e" lang="pt" xmltv_id="AELatinAmerica.us@Brazil">A&amp;E</channel>
   <channel site="mi.tv" site_id="br#amc-brasil" lang="pt" xmltv_id="AMCLatinAmerica.us@Brazil">AMC Brasil</channel>
   <channel site="mi.tv" site_id="br#sony" lang="pt" xmltv_id="SonyChannel.br@SD">Sony</channel>
@@ -10,6 +10,9 @@
   <channel site="mi.tv" site_id="br#telecine-touch" lang="pt" xmltv_id="TelecineTouch.br@SD">Telecine Touch</channel>
   <channel site="mi.tv" site_id="br#telecine-action" lang="pt" xmltv_id="TelecineAction.br@SD">Telecine Action</channel>
   <channel site="mi.tv" site_id="br#tlc" lang="pt" xmltv_id="TLCLatinAmerica.us@Brazil">TLC</channel>
+  <channel site="mi.tv" site_id="br#lifetime-brazil" lang="pt" xmltv_id="LifetimeLatinAmerica.us@Brazil">Lifetime Brazil</channel>
+  <channel site="mi.tv" site_id="br#h2" lang="pt" xmltv_id="History2LatinAmerica.us@Brazil">History 2</channel>
+  <channel site="mi.tv" site_id="br#history-channel" lang="pt" xmltv_id="History.br@SD">History Channel</channel>
 
   <!-- 12 Canais via Plex TV (plex.tv) -->
   <channel site="plex.tv" site_id="6685ad945ffde3f71a3977d5" lang="pt" xmltv_id="CindieTV.br@BR">Cindie TV</channel>
