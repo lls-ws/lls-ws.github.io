@@ -3,7 +3,7 @@ IPTV-org#Pluto TV Cine Inspiracao#Drama
 IPTV-org#Pluto TV Filmes Aventura#Família
 IPTV-org#Pluto TV Filmes de Luta#Ação
 IPTV-org#Pluto TV Terror Trash#Terror
-IPTV-org#Sony Channel (Brazil) (720p)#OFF
+IPTV-org#Sony Channel (Brazil) (720p)#NOGROUP
 IPTV-org#Telecine Cult#Clássicos
 IPTV-org#Telecine Fun#Comédia
 IPTV-org#Telecine Premium#Premium

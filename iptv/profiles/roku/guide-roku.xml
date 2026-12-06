@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv date="20261206">
+  <channel id="SonyChannel.br@SD">
+    <display-name>Sony</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" />
+  </channel>
   <channel id="TelecineCult.br@SD">
     <display-name>Telecine Cult</display-name>
     <icon src="https://i.imgur.com/6GuHXnr.png" />
@@ -8690,6 +8694,288 @@
       <value>APTA</value>
     </rating>
     <image>https://ns3137099.ip-51-77-134.eu/epg/sessaotrash/NOT-MY-LIFE_VBPO_1080p_20_25I.mp4.IMAGE_2000x3000.jpg</image>
+  </programme>
+  <programme start="20261206040500 +0000" stop="20261206063500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Velozes &amp; Furiosos 9</title>
+    <desc lang="pt">Dominic Toretto e Letty vivem uma vida pacata ao lado do filho. Mas eles logo são ameaçados pelo passado de Dom: seu irmão desaparecido Jakob, que retorna e está trabalhando ao lado de Cipher. Cabe a Dom reunir a equipe novamente para enfrentá-los.</desc>
+    <category lang="pt">Action / 2021</category>
+    <image>https://cdn.mitvstatic.com/programs/br_velozes-furiosos-9-2021_l_m.jpg</image>
+  </programme>
+  <programme start="20261206063500 +0000" stop="20261206070500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">Preocupada por engordar demais, Fran entra em trabalho de parto em um elevador com C.C.</desc>
+    <category lang="pt">Temporada 6 Episódio 15 - The Finale</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s06e15-the-finale_l_m.jpg</image>
+  </programme>
+  <programme start="20261206070500 +0000" stop="20261206073500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">Niles quer produzir a peça escrita por seu amigo para impressionar C.C. e Fran decide ajudá-lo; a produção é um desastre e Fran precisa da ajuda de Maxwell para resolver as coisas; Niles confessa seu amor por C.C.</desc>
+    <category lang="pt">Temporada 6 Episódio 18 - The Producers</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s06e18-the-producers_l_m.jpg</image>
+  </programme>
+  <programme start="20261206073500 +0000" stop="20261206080500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">C.C. se recusa a casar com Niles e ele fica louco da vida; a médica dá a Fran duas bonecas para ela treinar ser mãe de gêmeos; cansado de tudo após ser recusado pela segunda vez, Niles pede demissão e Fran precisa resolver a situação.</desc>
+    <category lang="pt">Temporada 6 Episódio 19 - The Dummy Twins</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s06e19-yetta-s-letters_l_m.jpg</image>
+  </programme>
+  <programme start="20261206080500 +0000" stop="20261206090000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Night Shift</title>
+    <desc lang="pt">TC e Scott trabalham para salvar um menino e sua mãe, feridos durante um acidente de carro. Com a vida do menino em risco, a equipe percebe algo por trás da dinâmica da família; Drew e Syd lidam com vítimas de disparos na sala de cirurgia.</desc>
+    <category lang="pt">Temporada 3 Episódio 2 - The Thing With Feathers</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-night-shift-s03e02-a-esperanca_l_m.jpg</image>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Grey's Anatomy</title>
+    <desc lang="pt">Simone e Lucas tentam equilibrar seu relacionamento enquanto competem para ajudar em um transplante de rim; Teddy oferece a Amelia uma nova oportunidade; a entrevista de Ben não sai como planejado; o segredo de Meredith causa tensão com Richard.</desc>
+    <category lang="pt">Temporada 21 Episódio 3 - I Can See Clearly Now</category>
+    <image>https://cdn.mitvstatic.com/programs/br_grey-s-anatomy-s21e03-i-can-see-clearly-now_l_m.jpg</image>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Grey's Anatomy</title>
+    <desc lang="pt">Mika luta com um problema pessoal que mudará sua vida; Bailey e Ben lutam com seus papéis pessoais e profissionais; Levi encontra uma conexão em um lugar inesperado; Jo e Link recebem notícias surpreendentes.</desc>
+    <category lang="pt">Temporada 21 Episódio 4 - This One's for the Girls</category>
+    <image>https://cdn.mitvstatic.com/programs/br_grey-s-anatomy-s21e04-this-one-s-for-the-girls_l_m.jpg</image>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206113000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Júnior ganha uma competição graças ao seu desenho. Michael se torna seu empresário, mas a reunião com os executivos não vai bem, e eles precisam consertar a situação. Enquanto isso, Claire ameaça romper com Tony a menos que ele apimente a relação.</desc>
+    <category lang="pt">Temporada 5 Episódio 21 - Jr.'s Cartoon</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e21-jr-s-cartoon_l_m.jpg</image>
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Jay quer ir com Michael a um piquenique, mas Michael recebe um convite de seus amigos para jogar golfe e ele tem 10 minutos para arrumar a mala e dizer a Jay que vai viajar, mas antes de ir ele vai ter que resolver alguns problemas.</desc>
+    <category lang="pt">Temporada 5 Episódio 22 - Michael's Sandwich</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e22-michael-s-sandwich_l_m.jpg</image>
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206134000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">65 - Ameaça Pré-Histórica</title>
+    <desc lang="pt">Após um acidente catastrófico em um planeta desconhecido, o piloto Mills descobre que, na verdade, está preso na Terra 65 milhões de anos atrás. Agora, com apenas uma chance de resgate, Mills e a única outra sobrevivente, Koa, enfrentam criaturas.</desc>
+    <category lang="pt">Science fiction / 2023</category>
+    <image>https://cdn.mitvstatic.com/programs/br_65-ameaca-pre-historica-2023_l_m.jpg</image>
+  </programme>
+  <programme start="20261206134000 +0000" stop="20261206153500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Os Cavaleiros do Zodíaco: Saint Seiya - O Começo</title>
+    <desc lang="pt">Seiya, um obstinado adolescente de rua, passa seu tempo lutando por dinheiro enquanto procura por sua irmã sequestrada. Quando uma de suas lutas inadvertidamente desperta poderes místicos que ele nunca soube que tinha, Seiya se vê lançado em um mundo de santos guerreiros, treinamento mágico antigo e uma deusa reencarnada que precisa de sua proteção. Se ele quiser sobreviver, precisará abraçar seu destino e sacrificar tudo para ocupar seu lugar de direito entre os Cavaleiros do Zodíaco.</desc>
+    <category lang="pt">Fantasy / 2023</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-cavaleiros-do-zodiaco-saint-seiya-o-comeco-2023_l_m.jpg</image>
+  </programme>
+  <programme start="20261206153500 +0000" stop="20261206171000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Viagem ao Centro da Terra - O Filme</title>
+    <desc lang="pt">Durante uma expedição na Islândia, o professor Trevor Anderson, o seu sobrinho Sean, e sua guia Hannah ficam presos em uma caverna. Enquanto seguem sua rota de fuga mais abaixo da superfície da Terra, eles passam por lugares estranhos e encontram criaturas incríveis, incluindo dinossauros. Porém, como a atividade vulcânica à sua volta aumenta, eles percebem que precisam encontrar o caminho para fora rapidamente.</desc>
+    <category lang="pt">Children / 2008</category>
+    <image>https://cdn.mitvstatic.com/programs/br_viagem-ao-centro-da-terra-o-filme-2008-2_l_m.jpg</image>
+  </programme>
+  <programme start="20261206171000 +0000" stop="20261206192000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Bad Boys para Sempre</title>
+    <desc lang="pt">Os policiais Mike Lowery e Marcus Burnett se juntam à recém-criada equipe de elite do departamento de polícia de Miami para derrubar o líder de um cartel de drogas da cidade.</desc>
+    <category lang="pt">Action / 2020</category>
+    <image>https://cdn.mitvstatic.com/programs/br_bad-boys-para-sempre-2020_l_m.jpg</image>
+  </programme>
+  <programme start="20261206192000 +0000" stop="20261206211000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">A Múmia</title>
+    <desc lang="pt">Na Mesopotâmia, séculos atrás, Ahmanet tem seus planos interrompidos quando estava prestes a invocar Set, o deus da morte, para que juntos pudessem governar o mundo. Mumificada, ela é aprisionada numa tumba. Atualmente, o local é descoberto por acidente por Nick Morton e Chris Vail, saqueadores de artefatos antigos que estavam na região em busca de raridades. Ao lado da pesquisadora Jenny Halsey, eles investigam a tumba recém-descoberta e, acidentalmente, despertam Ahmanet.</desc>
+    <category lang="pt">Action / 2017</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-mumia-2017_l_m.jpg</image>
+  </programme>
+  <programme start="20261206211000 +0000" stop="20261206231500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Jumanji - Próxima Fase</title>
+    <desc lang="pt">Spencer volta ao mundo fantástico de Jumanji. Os amigos Martha, Fridge e Bethany entram no jogo e tentam trazê-lo para casa. A turma descobre ainda mais obstáculos e perigos a serem superados.</desc>
+    <category lang="pt">Adventure / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_jumanji-proxima-fase-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261206231500 +0000" stop="20261207011500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Vigarista à Vista</title>
+    <desc lang="pt">Um homem vai atrás da mulher que clonou sua identidade e acabou com seu crédito financiando um estilo de vida luxuoso. Inesperadamente, ele acaba aprendendo grandes lições de vida.</desc>
+    <category lang="pt">Comedy / 2013</category>
+    <image>https://cdn.mitvstatic.com/programs/br_vigarista-a-vista-2013_l_m.jpg</image>
+  </programme>
+  <programme start="20261207011500 +0000" stop="20261207030500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">A Múmia</title>
+    <desc lang="pt">Na Mesopotâmia, séculos atrás, Ahmanet tem seus planos interrompidos quando estava prestes a invocar Set, o deus da morte, para que juntos pudessem governar o mundo. Mumificada, ela é aprisionada numa tumba. Atualmente, o local é descoberto por acidente por Nick Morton e Chris Vail, saqueadores de artefatos antigos que estavam na região em busca de raridades. Ao lado da pesquisadora Jenny Halsey, eles investigam a tumba recém-descoberta e, acidentalmente, despertam Ahmanet.</desc>
+    <category lang="pt">Action / 2017</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-mumia-2017_l_m.jpg</image>
+  </programme>
+  <programme start="20261207030500 +0000" stop="20261207050500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Vigarista à Vista</title>
+    <desc lang="pt">Um homem vai atrás da mulher que clonou sua identidade e acabou com seu crédito financiando um estilo de vida luxuoso. Inesperadamente, ele acaba aprendendo grandes lições de vida.</desc>
+    <category lang="pt">Comedy / 2013</category>
+    <image>https://cdn.mitvstatic.com/programs/br_vigarista-a-vista-2013_l_m.jpg</image>
+  </programme>
+  <programme start="20261207050500 +0000" stop="20261207060500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Grey's Anatomy</title>
+    <desc lang="pt">Simone e Lucas tentam equilibrar seu relacionamento enquanto competem para ajudar em um transplante de rim; Teddy oferece a Amelia uma nova oportunidade; a entrevista de Ben não sai como planejado; o segredo de Meredith causa tensão com Richard.</desc>
+    <category lang="pt">Temporada 21 Episódio 3 - I Can See Clearly Now</category>
+    <image>https://cdn.mitvstatic.com/programs/br_grey-s-anatomy-s21e03-i-can-see-clearly-now_l_m.jpg</image>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Grey's Anatomy</title>
+    <desc lang="pt">Mika luta com um problema pessoal que mudará sua vida; Bailey e Ben lutam com seus papéis pessoais e profissionais; Levi encontra uma conexão em um lugar inesperado; Jo e Link recebem notícias surpreendentes.</desc>
+    <category lang="pt">Temporada 21 Episódio 4 - This One's for the Girls</category>
+    <image>https://cdn.mitvstatic.com/programs/br_grey-s-anatomy-s21e04-this-one-s-for-the-girls_l_m.jpg</image>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207073000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">Para a consternação de Maxwell, Andrew Lloyd Webber negocia com Yetta a adaptação para peça de teatro das cartas que ela escreveu na juventude para seu verdadeiro amor, um capitão de navio; Fran e Maxwell pegam Niles e C.C. na cama.</desc>
+    <category lang="pt">Temporada 6 Episódio 20 - Yetta's Letters</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s06e20-the-dummy-twins_l_m.jpg</image>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">Fran está sofrendo com alterações de humor e começa a acreditar que Maxwell tem uma amante.</desc>
+    <category lang="pt">Temporada 6 Episódio 22 - The Baby Shower</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s06e22-the-baby-shower_l_m.jpg</image>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207090000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Night Shift</title>
+    <desc lang="pt">Drew volta do Afeganistão e sente o peso de ter passado tanto tempo fora de casa; Jordan e Kenny cuidam de uma noiva e de seus convidados feridos durante uma festa; TC ajuda Topher a divertir sua mãe exigente, que chega para uma visita.</desc>
+    <category lang="pt">Temporada 3 Episódio 3 - Caminho de Volta</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-night-shift-s03e03-a-volta_l_m.jpg</image>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Betty's Call</title>
+    <desc lang="pt">Lukas surpreende Sofia em seu primeiro aniversário com um encontro espontâneo em Safi. Em meio às emoções, ele faz o pedido.</desc>
+    <category lang="pt">Temporada 10 Episódio 16 - Für immer ... ?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_betty-s-call-s10e16-fur-immer_l_m.jpg</image>
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Betty's Call</title>
+    <desc lang="pt">Sofia recusa pedido de casamento de Lukas. Ele se sente rejeitado e uma verdadeira guerra se inicia.</desc>
+    <category lang="pt">Temporada 10 Episódio 17 - Nur du</category>
+    <image>https://cdn.mitvstatic.com/programs/br_betty-s-call-s10e17-nur-du_l_m.jpg</image>
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Betty's Call</title>
+    <desc lang="pt">A equipe de Karlsklinik recebe reforço. A irmã Zoe, amiga de infância de Betty, tem seu primeiro dia e é calorosamente recebida pela equipe.</desc>
+    <category lang="pt">Temporada 10 Episódio 18 - Nicht ohne dich</category>
+    <image>https://cdn.mitvstatic.com/programs/br_betty-s-call-s10e18-nicht-ohne-dich_l_m.jpg</image>
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207123000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">Maggie e Michael anunciam seu noivado, e Fran e Silvia planejam a festa; Maxwell diz que ela é muito jovem para casar; ao saber que Barbra Streisand vem para o casamento de Maggie, Fran fica tão aflita que entra em trabalho de parto.</desc>
+    <category lang="pt">Temporada 6 Episódio 21 - Maggie's Wedding</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s06e21-maggie-s-wedding_l_m.jpg</image>
+  </programme>
+  <programme start="20261207123000 +0000" stop="20261207130000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">Maxwell resolve fazer uma festa de aniversário de casamento para Fran; o mordomo Niles pede a mão de C.C. em casamento; o casal Sheffield se prepara para o nascimento dos gêmeos; o pai de Fran faz uma visita.</desc>
+    <category lang="pt">Temporada 6 Episódio 16 - The Finale</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s06e16-the-finale_l_m.jpg</image>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207133000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">A vendedora de cosméticos Fran é contratada para cuidar dos filhos de um viúvo, poderoso produtor da Broadway.</desc>
+    <category lang="pt">Temporada 1 Episódio 1 - Pilot</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s01e01-pilot_l_m.jpg</image>
+  </programme>
+  <programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">The Nanny</title>
+    <desc lang="pt">O filho do Sr. Sheffield, Brighton, é pego fumando na escola e Fran se sente culpada, pensando que talvez seja responsabilidade dela; Fran decide levar Brighton até o asilo onde vovó Yetta mora, para que isso sirva de lição ao menino.</desc>
+    <category lang="pt">Temporada 1 Episódio 2 - Smoke Gets in Your Lies</category>
+    <image>https://cdn.mitvstatic.com/programs/br_the-nanny-s01e02-smoke-gets-in-your-lies_l_m.jpg</image>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Jay quer ir com Michael a um piquenique, mas Michael recebe um convite de seus amigos para jogar golfe e ele tem 10 minutos para arrumar a mala e dizer a Jay que vai viajar, mas antes de ir ele vai ter que resolver alguns problemas.</desc>
+    <category lang="pt">Temporada 5 Episódio 22 - Michael's Sandwich</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e22-michael-s-sandwich_l_m.jpg</image>
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207150000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">É o dia da formatura de Jay e Michael quer tudo perfeito, mas o que poderia dar errado acontece, e o dia parece fadado ao desastre. Para piorar, Jay acha que Michael, que não queria que ela voltasse a estudar, está tentando estragar o seu dia.</desc>
+    <category lang="pt">Temporada 5 Episódio 23 - Graduation Day</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e23-graduation-day_l_m.jpg</image>
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Com uma lucrativa oferta para comprar a Kyle Trucking, Michael convence Jay que, se eles venderem a empresa, poderão passar mais tempo com o neto e vê-lo crescer. O negócio não dá certo, e o inimigo de Michael, Bobby Shaw, aparece com uma proposta.</desc>
+    <category lang="pt">Temporada 5 Episódio 24 - Michael Sells the Business</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e24-michael-sells-the-business_l_m.jpg</image>
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207160000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Michael está determinado a quebrar o recorde de tempo dirigindo de uma cidade para outra. Sua família passa por muitas aventuras e em sua pressa, ele deixa de ler um dos manuais essenciais para o bom funcionamento do carro.</desc>
+    <category lang="pt">Temporada 5 Episódio 25 - R.V. Dreams</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e25-r-v-dreams_l_m.jpg</image>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207175000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Todos Menos Você</title>
+    <desc lang="pt">Bea e Ben têm um primeiro encontro incrível, mas a atração inicial logo se torna ódio mútuo. Um casamento na Austrália força a aproximação dos dois, que decidem fingir um relacionamento para enganar a família e os amigos.</desc>
+    <category lang="pt">Romantic comedy / 2023</category>
+    <image>https://cdn.mitvstatic.com/programs/br_todos-menos-voce-2023_l_m.jpg</image>
+  </programme>
+  <programme start="20261207175000 +0000" stop="20261207182000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Jay quer ir com Michael a um piquenique, mas Michael recebe um convite de seus amigos para jogar golfe e ele tem 10 minutos para arrumar a mala e dizer a Jay que vai viajar, mas antes de ir ele vai ter que resolver alguns problemas.</desc>
+    <category lang="pt">Temporada 5 Episódio 22 - Michael's Sandwich</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e22-michael-s-sandwich_l_m.jpg</image>
+  </programme>
+  <programme start="20261207182000 +0000" stop="20261207185000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">É o dia da formatura de Jay e Michael quer tudo perfeito, mas o que poderia dar errado acontece, e o dia parece fadado ao desastre. Para piorar, Jay acha que Michael, que não queria que ela voltasse a estudar, está tentando estragar o seu dia.</desc>
+    <category lang="pt">Temporada 5 Episódio 23 - Graduation Day</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e23-graduation-day_l_m.jpg</image>
+  </programme>
+  <programme start="20261207185000 +0000" stop="20261207191500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Com uma lucrativa oferta para comprar a Kyle Trucking, Michael convence Jay que, se eles venderem a empresa, poderão passar mais tempo com o neto e vê-lo crescer. O negócio não dá certo, e o inimigo de Michael, Bobby Shaw, aparece com uma proposta.</desc>
+    <category lang="pt">Temporada 5 Episódio 24 - Michael Sells the Business</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e24-michael-sells-the-business_l_m.jpg</image>
+  </programme>
+  <programme start="20261207191500 +0000" stop="20261207194000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Michael está determinado a quebrar o recorde de tempo dirigindo de uma cidade para outra. Sua família passa por muitas aventuras e em sua pressa, ele deixa de ler um dos manuais essenciais para o bom funcionamento do carro.</desc>
+    <category lang="pt">Temporada 5 Episódio 25 - R.V. Dreams</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e25-r-v-dreams_l_m.jpg</image>
+  </programme>
+  <programme start="20261207194000 +0000" stop="20261207213000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Corra!</title>
+    <desc lang="pt">Chris é um jovem fotógrafo negro que está prestes a conhecer os pais de Rose, sua namorada caucasiana. Na luxuosa propriedade dos pais dela, Chris percebe que a família esconde algo muito perturbador.</desc>
+    <category lang="pt">Horror / 2017</category>
+    <image>https://cdn.mitvstatic.com/programs/br_corra-2017_l_m.jpg</image>
+  </programme>
+  <programme start="20261207213000 +0000" stop="20261207230000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Hotel Transilvânia 4 - Transformonstrão</title>
+    <desc lang="pt">A nova invenção de Van Helsing transforma Drac e os amigos em humanos, e Johnny em um monstro. Agora, Drac precisa encontrar uma maneira de reverter o feitiço antes que a mudança se torne permanente.</desc>
+    <category lang="pt">Children / 2022</category>
+    <image>https://cdn.mitvstatic.com/programs/br_hotel-transilvania-4-transformonstr-o-2022_l_m.jpg</image>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208004000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Viagem 2 - A Ilha Misteriosa</title>
+    <desc lang="pt">Sean Anderson descobre uma misteriosa mensagem de rádio, que parece ter sido enviada por seu avô, desaparecido há dois anos. Ele não gosta de seu padrasto Hank Parsons, mas recebe sua ajuda para decifrar os códigos do texto, e juntos eles descobrem o paradeiro do idoso aventureiro em uma ilha misteriosa. Para chegar lá, a dupla contrata o piloto de helicóptero Gabato e sua filha Kailani, mas muitos perigos aguardam os viajantes na ilha.</desc>
+    <category lang="pt">Adventure / 2012</category>
+    <image>https://cdn.mitvstatic.com/programs/br_viagem-2-a-ilha-misteriosa-2012-2_l_m.jpg</image>
+  </programme>
+  <programme start="20261208004000 +0000" stop="20261208024000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Quem Vai Ficar com Mário?</title>
+    <desc lang="pt">Mario deseja revelar à sua família toda a verdade sobre si. Ele se prepara para dar um grande passo. Contudo, seu irmão mais velho o impede de falar com a família.</desc>
+    <category lang="pt">Romantic comedy / 2021</category>
+    <image>https://cdn.mitvstatic.com/programs/br_quem-vai-ficar-com-mario-2021_l_m.jpg</image>
+  </programme>
+  <programme start="20261208024000 +0000" stop="20261208044500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">Juntos e Misturados</title>
+    <desc lang="pt">Após um primeiro encontro desastroso, Jim e Lauren viajam, por coincidência, para o mesmo hotel durante as férias, com seus filhos de casamentos anteriores. Eles são obrigados a conviver e uma atração começa a surgir entre os dois.</desc>
+    <category lang="pt">Romantic comedy / 2014 / 6.5</category>
+    <image>https://cdn.mitvstatic.com/programs/br_juntos-e-misturados-2014_l_m.jpg</image>
+  </programme>
+  <programme start="20261208044500 +0000" stop="20261208051500 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Jay quer ir com Michael a um piquenique, mas Michael recebe um convite de seus amigos para jogar golfe e ele tem 10 minutos para arrumar a mala e dizer a Jay que vai viajar, mas antes de ir ele vai ter que resolver alguns problemas.</desc>
+    <category lang="pt">Temporada 5 Episódio 22 - Michael's Sandwich</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e22-michael-s-sandwich_l_m.jpg</image>
+  </programme>
+  <programme start="20261208051500 +0000" stop="20261208054000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">É o dia da formatura de Jay e Michael quer tudo perfeito, mas o que poderia dar errado acontece, e o dia parece fadado ao desastre. Para piorar, Jay acha que Michael, que não queria que ela voltasse a estudar, está tentando estragar o seu dia.</desc>
+    <category lang="pt">Temporada 5 Episódio 23 - Graduation Day</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e23-graduation-day_l_m.jpg</image>
+  </programme>
+  <programme start="20261208054000 +0000" stop="20261208064000 +0000" channel="SonyChannel.br@SD">
+    <title lang="pt">My Wife and Kids</title>
+    <desc lang="pt">Com uma lucrativa oferta para comprar a Kyle Trucking, Michael convence Jay que, se eles venderem a empresa, poderão passar mais tempo com o neto e vê-lo crescer. O negócio não dá certo, e o inimigo de Michael, Bobby Shaw, aparece com uma proposta.</desc>
+    <category lang="pt">Temporada 5 Episódio 24 - Michael Sells the Business</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-wife-and-kids-s05e24-michael-sells-the-business_l_m.jpg</image>
   </programme>
   <programme start="20261206050500 +0000" stop="20261206075000 +0000" channel="TelecineCult.br@SD">
     <title lang="pt">Dr. Mabuse, o Jogador</title>

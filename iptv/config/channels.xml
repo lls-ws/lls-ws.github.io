@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>  
-  <!-- 10 Canais via Mi TV (mi.tv) -->
+  <!-- 9 Canais via Mi TV (mi.tv) -->
   <channel site="mi.tv" site_id="br#a-e" lang="pt" xmltv_id="AELatinAmerica.us@Brazil">A&amp;E</channel>
   <channel site="mi.tv" site_id="br#amc-brasil" lang="pt" xmltv_id="AMCLatinAmerica.us@Brazil">AMC Brasil</channel>
-  <channel site="mi.tv" site_id="br#studio-universal" lang="pt" xmltv_id="StudioUniversalLatinAmerica.us@Brazil">Studio Universal</channel>
   <channel site="mi.tv" site_id="br#sony" lang="pt" xmltv_id="SonyChannel.br@SD">Sony</channel>
   <channel site="mi.tv" site_id="br#telecine-cult" lang="pt" xmltv_id="TelecineCult.br@SD">Telecine Cult</channel>
   <channel site="mi.tv" site_id="br#telecine-fun" lang="pt" xmltv_id="TelecineFun.br@SD">Telecine Fun</channel>

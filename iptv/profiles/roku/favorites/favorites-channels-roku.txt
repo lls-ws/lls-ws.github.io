@@ -8,7 +8,7 @@
 #IPTV-org#AgroMais (720p)
 #IPTV-org#Alpha Channel (720p)
 #IPTV-org#Amazon Sat (1080p)
-#IPTV-org#AMC Latin America Brazil (720p)
+IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#Angel TV Portuguese (720p)
 #IPTV-org#Araruna TV
 #IPTV-org#Araruna TV (614p)
