@@ -1,7 +1,3 @@
-IPTV-org#AXN (Brazil) (720p)#OFF
-IPTV-org#CSI: Miami BR#NOGROUP
-IPTV-org#NCIS (United States)#NOGROUP
-IPTV-org#Pluto TV Aliens#NOGROUP
 IPTV-org#Pluto TV Cine Crime#Suspense
 IPTV-org#Pluto TV Cine Inspiracao#Drama
 IPTV-org#Pluto TV Filmes Aventura#Família
@@ -12,7 +8,6 @@ IPTV-org#Telecine Cult#Clássicos
 IPTV-org#Telecine Fun#Comédia
 IPTV-org#Telecine Premium#Premium
 IPTV-org#Telecine Touch#Drama
-LG#162 FilmRise Séries Gratuitas#NOGROUP
 LG#900 Dark Matter TV Brazil#EPG OFF
 LG#901 Pluto TV Cine Sucessos#Top
 LG#902 Pluto TV Filmes Ação#Ação

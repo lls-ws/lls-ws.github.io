@@ -85,15 +85,7 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ad9587541ca
 https://030a58d4abe245219e65752f7f51ad25.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-br_SonyOneCinema/playlist.m3u8
 #EXTINF:-1 tvg-id="CSINY.us@BR" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF-QF9AQJTxZYUTQIfi8RYaT1-9eSeZwHukjQ4lgCl4g&s=10" group-title="NOGROUP",CSI New York
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6aaff44baba16f4fd4fd83b1/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-id="CSIMiami.us@BR" tvg-logo="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" group-title="NOGROUP",CSI: Miami
-https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
-#EXTINF:-1 tvg-id="FilmRiseSeriesGratuitas.br@BR" tvg-logo="https://image.xumo.com/v1/channels/channel/99992531/400x200.png?type=white_cropped" group-title="NOGROUP",FilmRise Séries
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992531&ads.xumo_streamId=99992531&ads.channelId=99992531&ads.ad_tag_id=147499&ads.csid=lgchannels_br_filmriseseriesgratuitas_ssai&ads.channelName=FilmRiseTrueCrimeBrazil&ads.xumo_contentName=FilmRiseTrueCrimeBrazil&ads.xumo_contentId=2647&ads.xumo_providerName=FilmRiseTrueCrimeBrazil&ads.xumo_providerId=2647&ads.content_category=IAB1-7&ads.content_genre=Entertainment,Drama,GD&ads.content_language=pt&ads.content_rating=tv-14&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGay7mqY6LQSqwVNzii1aORvT7auOJBYEWpQ&s" group-title="NOGROUP",Medo
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa9ee9e90f4e11dd42ea/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-id="NCIS.us@BR" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" group-title="NOGROUP",NCIS
-https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
-#EXTINF:-1 tvg-id="PlutoTVAliens.us@BR" tvg-logo="https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png" group-title="NOGROUP",Pluto Aliens
-https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://s3minio.webativa.com.br/redeitv/top-mix-tv-canal-4-filmes.png" group-title="NOGROUP",Top Mix
 https://video01.logicahost.com.br/topmixtvfilmes/topmixtvfilmes/playlist.m3u8

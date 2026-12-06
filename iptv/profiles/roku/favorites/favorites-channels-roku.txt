@@ -1706,10 +1706,10 @@
 #WhaleTVPlus#World Poker Tour
 #WhaleTVPlus#Xtrem Sports
 #WhaleTVPlus#ZenLife
-IPTV-org#AXN (Brazil) (720p)
-IPTV-org#CSI: Miami BR
-IPTV-org#NCIS (United States)
-IPTV-org#Pluto TV Aliens
+#IPTV-org#AXN (Brazil) (720p)
+#IPTV-org#CSI: Miami BR
+#IPTV-org#NCIS (United States)
+#IPTV-org#Pluto TV Aliens
 IPTV-org#Pluto TV Cine Crime
 IPTV-org#Pluto TV Cine Inspiracao
 IPTV-org#Pluto TV Filmes Aventura
@@ -1726,7 +1726,7 @@ IPTV-org#Telecine Fun
 IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
 #LG#161 Sony One Emoções
-LG#162 FilmRise Séries Gratuitas
+#LG#162 FilmRise Séries Gratuitas
 LG#900 Dark Matter TV Brazil
 LG#901 Pluto TV Cine Sucessos
 LG#902 Pluto TV Filmes Ação

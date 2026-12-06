@@ -1,7 +1,3 @@
-IPTV-org#AXN (Brazil) (720p)#AXN.br@SD
-IPTV-org#CSI: Miami BR#CSIMiami.us@BR
-IPTV-org#NCIS (United States)#NCIS.us@BR
-IPTV-org#Pluto TV Aliens#PlutoTVAliens.us@BR
 IPTV-org#Pluto TV Cine Crime#PlutoTVCineCrime.us@BR
 IPTV-org#Pluto TV Cine Inspiracao#PlutoTVCineInspiracao.us@BR
 IPTV-org#Pluto TV Filmes Aventura#PlutoTVFilmesAventura.us@BR
@@ -12,7 +8,6 @@ IPTV-org#Telecine Cult#TelecineCult.br@SD
 IPTV-org#Telecine Fun#TelecineFun.br@SD
 IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
-LG#162 FilmRise Séries Gratuitas#FilmRiseSeriesGratuitas.br@BR
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
 LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR
 LG#902 Pluto TV Filmes Ação#PlutoTVFilmesAcao.us@BR

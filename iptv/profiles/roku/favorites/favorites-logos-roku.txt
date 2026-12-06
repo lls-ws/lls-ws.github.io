@@ -1,7 +1,3 @@
-IPTV-org#AXN (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
-IPTV-org#CSI: Miami BR#https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png
-IPTV-org#NCIS (United States)#https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png
-IPTV-org#Pluto TV Aliens#https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png
 IPTV-org#Pluto TV Cine Crime#https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png
 IPTV-org#Pluto TV Cine Inspiracao#https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png
 IPTV-org#Pluto TV Filmes Aventura#https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png
@@ -12,7 +8,6 @@ IPTV-org#Telecine Cult#https://i.imgur.com/6GuHXnr.png
 IPTV-org#Telecine Fun#https://i.imgur.com/MO2Ynki.png
 IPTV-org#Telecine Premium#https://i.imgur.com/uVFgIr8.png
 IPTV-org#Telecine Touch#https://i.imgur.com/Nky0hRo.png
-LG#162 FilmRise Séries Gratuitas#https://image.xumo.com/v1/channels/channel/99992531/400x200.png?type=white_cropped
 LG#900 Dark Matter TV Brazil#https://image.xumo.com/v1/channels/channel/99992147/400x200.png?type=white_cropped
 LG#901 Pluto TV Cine Sucessos#https://images.pluto.tv/channels/5f120e94a5714d00074576a1/logoAlt_1785430166268.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png
 LG#902 Pluto TV Filmes Ação#https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/logoAlt_1770996295190.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png
