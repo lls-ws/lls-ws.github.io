@@ -1,6 +1,6 @@
 **⚙️ Manutenção** [Painel de Controle](https://github.com/lls-ws/lls-ws.github.io/tree/main/iptv/README.md#painel)
 
-Total: 40 canais
+Total: 43 canais
 
 # [Fontes de EPG Utilizadas](https://github.com/lls-ws/epg/tree/master/sites)
 
@@ -10,7 +10,7 @@ Total: 40 canais
 * **Plex TV (12 Canais)**
   * [plex.tv_br.channels.xml](https://github.com/lls-ws/epg/blob/master/sites/plex.tv/plex.tv_br.channels.xml)
 
-* **Mi.tv (9 Canais)**
+* **Mi.tv (12 Canais)**
   * [mi.tv_br.channels.xml](https://github.com/lls-ws/epg/blob/master/sites/mi.tv/mi.tv_br.channels.xml)
 
 * **Whale TV Plus (0 Canais)**

@@ -1,5 +1,8 @@
 IPTV-org#A&E Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png
 IPTV-org#AMC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
+IPTV-org#History (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png
+IPTV-org#History 2 Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png
+IPTV-org#Lifetime Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://i.imgur.com/aiGQtzI.png
 IPTV-org#Pluto TV Cine Comedia Romantica#https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png
 IPTV-org#Pluto TV Cine Crime#https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png

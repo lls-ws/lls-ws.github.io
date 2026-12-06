@@ -1,5 +1,8 @@
 IPTV-org#A&E Latin America Brazil (720p)#AELatinAmerica.us@Brazil
 IPTV-org#AMC Latin America Brazil (720p)#AMCLatinAmerica.us@Brazil
+IPTV-org#History (Brazil) (720p)#History.br@SD
+IPTV-org#History 2 Latin America Brazil (720p)#History2LatinAmerica.us@Brazil
+IPTV-org#Lifetime Latin America Brazil (720p)#LifetimeLatinAmerica.us@Brazil
 IPTV-org#MyTime Movie Network (Brazil) (720p)#MyTimeMovieNetwork.br@SD
 IPTV-org#Pluto TV Cine Comedia Romantica#PlutoTVCineComediaRomantica.us@BR
 IPTV-org#Pluto TV Cine Crime#PlutoTVCineCrime.us@BR

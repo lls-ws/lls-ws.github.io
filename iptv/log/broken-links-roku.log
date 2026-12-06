@@ -1,5 +1,6 @@
 ==========================================================
-Perfil: roku | Verificação em: 06/12/2026 às 14:31:09
-Total testado: 45 | Com problema: 0
+Perfil: roku | Verificação em: 06/12/2026 às 15:13:49
+Total testado: 46 | Com problema: 1
 ==========================================================
-Nenhum problema encontrado!
+IPTV-org#AMC Latin America Brazil (720p)  |  Grupo: [Top]  |  Erro: TIMEOUT / SEM RESPOSTA
+    URL: http://170.83.49.66:8083/AMCHD/index.m3u8
