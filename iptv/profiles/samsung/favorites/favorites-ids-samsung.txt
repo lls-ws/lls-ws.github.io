@@ -14,7 +14,7 @@ IPTV-org#Telecine Cult#TelecineCult.br@SD
 IPTV-org#Telecine Fun#TelecineFun.br@SD
 IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
-IPTV-org#TLC Latin America Brazil (720p)#
+IPTV-org#TLC Latin America Brazil (720p)#TLCLatinAmerica.us@Brazil
 LG#161 Sony One Emoções#SonyOneEmocoes.br@BR
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
 LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR

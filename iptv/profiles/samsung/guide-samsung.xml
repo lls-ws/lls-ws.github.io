@@ -32,6 +32,10 @@
     <display-name>Telecine Action</display-name>
     <icon src="https://i.imgur.com/BHYWG0h.png" />
   </channel>
+  <channel id="TLCLatinAmerica.us@Brazil">
+    <display-name>TLC</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" />
+  </channel>
   <channel id="CindieTV.br@BR">
     <display-name>Cindie TV</display-name>
   </channel>
@@ -68,6 +72,10 @@
   </channel>
   <channel id="SparkTVLuzyAmor.es@SD">
     <display-name>Spark TV Luz y Amor</display-name>
+  </channel>
+  <channel id="MyTimeMovieNetwork.br@SD">
+    <display-name>MyTime Movie Network</display-name>
+    <icon src="https://i.imgur.com/aiGQtzI.png" />
   </channel>
   <channel id="AdrenalinaPuraTV.us@Brazil">
     <display-name>Adrenalina Pura TV</display-name>
@@ -2280,6 +2288,296 @@
       <value>16</value>
     </rating>
     <image>https://provider-static.plex.tv/epg/cms/production/10520629-d689-4857-8e12-8ef6ac06d45a/MoviesphereChannel_2000x3000jpg_-_Chris_Connors.jpg</image>
+  </programme>
+  <programme start="20261205233516 +0000" stop="20261206011558 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Forever Love</title>
+    <desc lang="pt">A couple's lost love goes full circle between the 50's and the present.</desc>
+    <date>20200401</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206011558 +0000" stop="20261206030025 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">His Deadly Affair</title>
+    <desc lang="pt">Violinist Danielle's dream boyfriend, James the Conductor of the Orchestra, has a dangerous and obsessive wife, who is waiting to extract her vengeance on Danielle.</desc>
+    <date>20191208</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-16</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206030025 +0000" stop="20261206044559 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">My Mother's Stalker</title>
+    <desc lang="pt">A single mother decides to meet up with an old high school fling but she gets more than she bargained for when he stalks both her and her daughter.</desc>
+    <date>20190502</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206044559 +0000" stop="20261206063008 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Badge of Betrayal</title>
+    <desc lang="pt">Zoey, a cyber crime specialist doesn't seem to connect with her detective husband Dave anymore, but they try to make it work for their 6-year-old son Timmy. While in the middle of a complicated stalker case, Zoey realizes that those long nights at work were actually an excuse for Dave to be messing around, and Zoey ends up kicking Dave out. She gets sole custody of Timmy until the divorce. At the same time, her cyberstalker case moves further but she has to get involved more personnally to try and catch the culprit.</desc>
+    <date>20140816</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206063008 +0000" stop="20261206081533 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Anatomy of Deception</title>
+    <desc lang="pt">A district attorney who, tapped to replace the outgoing mayor, is stalked by a man who engineers her fall from grace, leading her to push back and beat him at his own game.</desc>
+    <date>20141001</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206081533 +0000" stop="20261206100019 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Fbi: Negotiator</title>
+    <desc lang="pt">An FBI agent must negotiate with a woman holding a hospital hostage in order to get her hands on an experimental drug.</desc>
+    <date>20050824</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206100019 +0000" stop="20261206114515 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Taken Back: Finding Haley</title>
+    <desc lang="pt">Unable to get over the abduction of her daughter, a mother is convinced she has finally found her, but is she simply a mother obsessed?</desc>
+    <date>20120811</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206114515 +0000" stop="20261206133522 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Defending Santa</title>
+    <desc lang="pt">A small-town sheriff finds a man asleep in the woods who claims to be Santa Claus.</desc>
+    <date>20131124</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206133522 +0000" stop="20261206151534 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Forever Love</title>
+    <desc lang="pt">A couple's lost love goes full circle between the 50's and the present.</desc>
+    <date>20200401</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206151534 +0000" stop="20261206170001 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">His Deadly Affair</title>
+    <desc lang="pt">Violinist Danielle's dream boyfriend, James the Conductor of the Orchestra, has a dangerous and obsessive wife, who is waiting to extract her vengeance on Danielle.</desc>
+    <date>20191208</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-16</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206170001 +0000" stop="20261206184534 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">My Mother's Stalker</title>
+    <desc lang="pt">A single mother decides to meet up with an old high school fling but she gets more than she bargained for when he stalks both her and her daughter.</desc>
+    <date>20190502</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206184534 +0000" stop="20261206202557 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Garage Sale Mystery 02 - All That Glitters</title>
+    <desc lang="pt">The owner of a storage place is found by Jen's deduction, murdered. Jen saw an upset ex customer there earlier and the owner mentioned divorce. Is the break-in at Jen and Dany's store related? Dany meets a new guy.</desc>
+    <date>20141026</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206202557 +0000" stop="20261206220508 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Secret Millionaire</title>
+    <desc lang="pt">A very rich father wants to build on a local park. His only son fall in love with cute protester, but she doesn't know who his father is.</desc>
+    <date>20180106</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206220508 +0000" stop="20261206234554 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The Christmas Apprentice</title>
+    <desc lang="pt">Riley Thomas (Abigail Hawk) is a rising star at one of the world's most noted holding companies. With Christmas fast approaching, she is sent to the small town of Chestnut, Vermont to evaluate the assets of one of their companies, an outerwear clothing manufacturer. As she begins making plans for liquidation, she hires the company's founder, Nick (Howard Hesseman)-now retired-as her apprentice to help. Of course, everyone assumes she's there to save the company and she keeps her true motives a secret. In the process, she comes to appreciate what the company means to the small town; and she falls in love with its youthful CEO, Wyatt (David O'Donnell). She slowly comes to embrace the small town's values and even helps create a new product line just in time for Christmas. As her priorities change and her love grows, will Riley be able to stand up to her boss, Preston Bullock (Chevy Chase) and save the company she was supposed to destroy?</desc>
+    <date>20161127</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206234554 +0000" stop="20261207013512 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Mistletoe over Manhattan</title>
+    <desc lang="pt">After sensing her husband is losing his Christmas spirit, Mrs. Claus travels to a place where she knows the spirit of Christmas still exists: New York City.</desc>
+    <date>20061111</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261206234554 +0000" stop="20261207013512 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Mistletoe over Manhattan</title>
+    <desc lang="pt">After sensing her husband is losing his Christmas spirit, Mrs. Claus travels to a place where she knows the spirit of Christmas still exists: New York City.</desc>
+    <date>20061111</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207013512 +0000" stop="20261207033012 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Killer Ending</title>
+    <desc lang="pt">Agatha Sayers best-selling novel becomes her worst nightmare when her daughter is abducted in a copycat scenario.</desc>
+    <date>20180526</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207033012 +0000" stop="20261207051257 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The Nurse</title>
+    <desc lang="pt">A young woman takes in her estranged father after he suffers a stroke, but his home-care nurse's attentive dedication may be masking a dark and dangerous secret.</desc>
+    <date>20141219</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207051257 +0000" stop="20261207065553 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Amber Alert</title>
+    <desc lang="pt">A woman goes on the run with her children to escape an abusive husband, who is the District Attorney. He puts out an Amber Alert for them.</desc>
+    <date>20170521</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207065553 +0000" stop="20261207084005 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Another Man's Wife</title>
+    <desc lang="pt">After a tragic car accident, a family gets away to a remote mountain cabin to recover and rebuild their lives. During their vacation, a handsome man befriends them only to get revenge and destroy what is left of their fragile lives.</desc>
+    <date>20110522</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207084005 +0000" stop="20261207102013 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Garage Sale Mystery 02 - All That Glitters</title>
+    <desc lang="pt">The owner of a storage place is found by Jen's deduction, murdered. Jen saw an upset ex customer there earlier and the owner mentioned divorce. Is the break-in at Jen and Dany's store related? Dany meets a new guy.</desc>
+    <date>20141026</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207102013 +0000" stop="20261207120008 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Secret Millionaire</title>
+    <desc lang="pt">A very rich father wants to build on a local park. His only son fall in love with cute protester, but she doesn't know who his father is.</desc>
+    <date>20180106</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207120008 +0000" stop="20261207134035 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The Christmas Apprentice</title>
+    <desc lang="pt">Riley Thomas (Abigail Hawk) is a rising star at one of the world's most noted holding companies. With Christmas fast approaching, she is sent to the small town of Chestnut, Vermont to evaluate the assets of one of their companies, an outerwear clothing manufacturer. As she begins making plans for liquidation, she hires the company's founder, Nick (Howard Hesseman)-now retired-as her apprentice to help. Of course, everyone assumes she's there to save the company and she keeps her true motives a secret. In the process, she comes to appreciate what the company means to the small town; and she falls in love with its youthful CEO, Wyatt (David O'Donnell). She slowly comes to embrace the small town's values and even helps create a new product line just in time for Christmas. As her priorities change and her love grows, will Riley be able to stand up to her boss, Preston Bullock (Chevy Chase) and save the company she was supposed to destroy?</desc>
+    <date>20161127</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207134035 +0000" stop="20261207152552 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Mistletoe over Manhattan</title>
+    <desc lang="pt">After sensing her husband is losing his Christmas spirit, Mrs. Claus travels to a place where she knows the spirit of Christmas still exists: New York City.</desc>
+    <date>20061111</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207152552 +0000" stop="20261207172007 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Killer Ending</title>
+    <desc lang="pt">Agatha Sayers best-selling novel becomes her worst nightmare when her daughter is abducted in a copycat scenario.</desc>
+    <date>20180526</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207172007 +0000" stop="20261207190530 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The Nurse</title>
+    <desc lang="pt">A young woman takes in her estranged father after he suffers a stroke, but his home-care nurse's attentive dedication may be masking a dark and dangerous secret.</desc>
+    <date>20141219</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207190530 +0000" stop="20261207205513 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Anatomy of Deception</title>
+    <desc lang="pt">A district attorney who, tapped to replace the outgoing mayor, is stalked by a man who engineers her fall from grace, leading her to push back and beat him at his own game.</desc>
+    <date>20141001</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207205513 +0000" stop="20261207223512 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Target My Daughter</title>
+    <desc lang="pt">A mother and daughter in a witness protection program are hunted by a ruthless gun for hire.</desc>
+    <date>20161231</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261207223512 +0000" stop="20261208001501 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Battle of the Bulbs</title>
+    <desc lang="pt">Bob Wallace makes sure to go all out every year on Christmas decorations so that he can have the brightest and most festive house in his neighborhood. This year, he notices that his new neighbor has put up an even brighter and more lavish display. The fight is on when they declare war for the best Christmas decoration display in the neighborhood.</desc>
+    <date>20101218</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
   </programme>
   <programme start="20261206000000 +0000" stop="20261208233000 +0000" channel="PlutoTVCineClassicos.us@BR">
     <title lang="pt">Pluto TV Cine Clássicos</title>
@@ -10424,5 +10722,473 @@
     <desc lang="pt">William Thacker é dono de uma livraria em Londres. A monotonia de sua existência é tumultuada romanticamente quando a famosa atriz estadunidense Anna Scott aparece em sua loja. Um encontro fortuito sobre um suco de laranja derramado leva a um beijo que dá início a um caso de amor. Conforme ele e a glamorosa estrela de cinema se aproximam cada vez mais, eles lutam para conciliar seus estilos de vida radicalmente diferentes em nome do amor.</desc>
     <category lang="pt">Romantic comedy / 1999 / 7.0</category>
     <image>https://cdn.mitvstatic.com/programs/br_um-lugar-chamado-notting-hill-1999_l_m.jpg</image>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206060200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades</title>
+    <desc lang="pt">Monique e Derek se envolvem em uma perseguição de carro; Nathan sente ciúme durante um jantar romântico com Skylar; Cameron choca as irmãs com uma revelação; Chris descobre o segredo de Gabby.</desc>
+    <category lang="pt">Temporada 4 Episódio 36 - Perseguição Infernal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-s04e36_l_m.jpg</image>
+  </programme>
+  <programme start="20261206060200 +0000" stop="20261206070300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Love After Lockup</title>
+    <desc lang="pt">Derek tenta encontrar uma antiga paixão em segredo; o mundo de Ashley vira de cabeça para baixo; Aris e Cameron ficam nervosos antes do casamento; Justine suspeita que pode estar grávida; a mãe de Skylar se preocupa com seu relacionamento com Nathan.</desc>
+    <category lang="pt">Temporada 4 Episódio 37 - Red Flag After Red Flag</category>
+    <image>https://cdn.mitvstatic.com/programs/br_love-after-lockup-s04e37-red-flag-after-red-flag_l_m.jpg</image>
+  </programme>
+  <programme start="20261206070300 +0000" stop="20261206072500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">Jordan gasta apenas 1.400 dólares por mês com sua família de cinco pessoas racionando tudo e pedindo sobras aos vizinhos. Já Michael reutiliza a água em que toma banho para lavar louça.</desc>
+    <category lang="pt">Temporada 2 Episódio 7 - Jordan; Michael</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s02e07-jordan-michael_l_m.jpg</image>
+  </programme>
+  <programme start="20261206072500 +0000" stop="20261206074700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">Shelley economiza dinheiro em Mesa, no Arizona, há mais de 20 anos. Mas seu maior desafio será fazer uma festa de casamento para sua filha Ashley com um orçamento de mil dólares.</desc>
+    <category lang="pt">Temporada 2 Episódio 2 - Shelly</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s02e02-shelley_l_m.jpg</image>
+  </programme>
+  <programme start="20261206074700 +0000" stop="20261206083100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Enquanto Traci e David se preparam para um grande casamento cigano, a mãe de Traci ameaça estragar os planos do casal; Lee Ann discute com o marido quando ela decide dar uma festa para Mary assumir sua homossexualidade.</desc>
+    <category lang="pt">Temporada 6 Episódio 6 - Saindo do Armário</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s06e06-saindo-do-armario_l_m.jpg</image>
+  </programme>
+  <programme start="20261206083100 +0000" stop="20261206090000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Cake Boss</title>
+    <desc lang="pt">Buddy tem uma inspiração divina quando o padre Bob encomenda um bolo para homenagear um membro da igreja; em seu aniversário de 50 anos, a equipe prepara uma festa surpresa para Danny com alguns convidados especiais.</desc>
+    <category lang="pt">Temporada 7 Episódio 3 - Surpresa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_cake-boss-s07e03-big-beast-brownie-blunders-back-to-baking_l_m.jpg</image>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206093400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Dois jovens recém-casados estão fazendo a sua mudança de um lado do país para o outro quando a esposa, que não fazia a menor ideia de que estava grávida, de repente percebe que está entrando em trabalho de parto.</desc>
+    <category lang="pt">Temporada 4 Episódio 3 - Bebê na Parada</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e03-bebe-na-parada-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261206093400 +0000" stop="20261206095600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Dois jovens recém-casados estão fazendo a sua mudança de um lado do país para o outro quando a esposa, que não fazia a menor ideia de que estava grávida, de repente percebe que está entrando em trabalho de parto.</desc>
+    <category lang="pt">Temporada 4 Episódio 3 - Bebê na Parada</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e03-bebe-na-parada-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261206095600 +0000" stop="20261206104000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Ai, Ai, Ai do Sexo</title>
+    <desc lang="pt">Um médico precisa lidar com bonecos para salvar o pênis de um paciente; homem sofre uma perda súbita de memória após fazer sexo; uma noite romântica em casa acaba mal para um casal.</desc>
+    <category lang="pt">Temporada 3 Episódio 12 - Perda de Memória</category>
+    <image>https://cdn.mitvstatic.com/programs/br_ai-ai-ai-do-sexo-s03e12-perda-de-memoria_l_m.jpg</image>
+  </programme>
+  <programme start="20261206104000 +0000" stop="20261206112400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Chantel e Pedro em Família</title>
+    <desc lang="pt">River vai encontrar sua nova namorada; Nicole está pronta para exibir seu novo corpo; a noite de Jah e Winter sofre uma reviravolta; Pedro chega a Nova York e curte com Alejandro, namorado de Nicole.</desc>
+    <category lang="pt">Temporada 3 Episódio 3 - Procurando Problema</category>
+    <image>https://cdn.mitvstatic.com/programs/br_chantel-e-pedro-em-familia-s03e03-procurando-problema_l_m.jpg</image>
+  </programme>
+  <programme start="20261206112400 +0000" stop="20261206120500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">90 Dias na Cama - Chantel e Pedro em Família</title>
+    <desc lang="pt">Os participantes preferidos de "90 Dias para Casar" comentam um episódio de "Chantel e Pedro em Família". David e Annie, Rebecca e Zied, Robert e Anny e Tim e Veronica não poupam opiniões.</desc>
+    <category lang="pt">Temporada 3 Episódio 3 - Procurando Problema</category>
+    <image>https://cdn.mitvstatic.com/programs/br_90-dias-na-cama-chantel-e-pedro-em-familia-s03e03-procurando-problema_l_m.jpg</image>
+  </programme>
+  <programme start="20261206120500 +0000" stop="20261206124800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Chantel e Pedro em Família</title>
+    <desc lang="pt">A família vai até a Carolina do Sul para saber mais sobre seus ancestrais e Winter causa tensão ao levar Jah sem avisar; Pedro entra em contato com seu primo distante; Nicole conta para Coraima sobre a infidelidade de Alejandro.</desc>
+    <category lang="pt">Temporada 3 Episódio 4 - Em Busca das Raízes</category>
+    <image>https://cdn.mitvstatic.com/programs/br_chantel-e-pedro-em-familia-s03e04-em-busca-das-raizes_l_m.jpg</image>
+  </programme>
+  <programme start="20261206124800 +0000" stop="20261206132800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">90 Dias na Cama - Chantel e Pedro em Família</title>
+    <desc lang="pt">Os participantes preferidos de "90 Dias para Casar" comentam um episódio de "Chantel e Pedro em Família". David e Annie, Rebecca e Zied, Robert e Anny e Tim e Veronica não poupam opiniões.</desc>
+    <category lang="pt">Temporada 3 Episódio 4 - Em Busca das Raízes</category>
+    <image>https://cdn.mitvstatic.com/programs/br_90-dias-na-cama-chantel-e-pedro-em-familia-s03e04-em-busca-das-raizes_l_m.jpg</image>
+  </programme>
+  <programme start="20261206132800 +0000" stop="20261206141100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Jeremy e Audrey surpreendem a família com uma grande notícia; Zach e Tori saem da cidade para escapar da reforma; Amy e Chris enfrentam um problema no relacionamento; Matt e Caryn equilibram namoro e trabalho.</desc>
+    <category lang="pt">Temporada 17 Episódio 2 - Amor e Trabalho</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s17e02-amor-e-trabalho_l_m.jpg</image>
+  </programme>
+  <programme start="20261206141100 +0000" stop="20261206145500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Amy tenta definir seu relacionamento com Chris depois de seis meses; Zach percebe que precisa de um novo emprego para sustentar a família; Jeremy e Audrey precisam tomar uma decisão importante rapidamente.</desc>
+    <category lang="pt">Temporada 17 Episódio 3 - Novos Desafios</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s17e03-novos-desafios_l_m.jpg</image>
+  </programme>
+  <programme start="20261206145500 +0000" stop="20261206151700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Segredos do Meu Corpo</title>
+    <desc lang="pt">Há sete anos, Josh tem "Foliculite Decalvante", irritações capilares que resultam em queda de cabelos.</desc>
+    <category lang="pt">Temporada 1 Episódio 3 - Josh</category>
+    <image>https://cdn.mitvstatic.com/programs/br_segredos-do-meu-corpo-s01e03-josh_l_m.jpg</image>
+  </programme>
+  <programme start="20261206151700 +0000" stop="20261206153900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Segredos do Meu Corpo</title>
+    <desc lang="pt">Emily sofre de um sério problema dental que resulta na perda de seus dentes.</desc>
+    <category lang="pt">Temporada 1 Episódio 4 - Emily</category>
+    <image>https://cdn.mitvstatic.com/programs/br_segredos-do-meu-corpo-s01e04-emily_l_m.jpg</image>
+  </programme>
+  <programme start="20261206153900 +0000" stop="20261206162300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Filhinho da Mamãe</title>
+    <desc lang="pt">Matt e Kim revelam finalmente a proposta de emprego a Kelly; Shekeb presenteia Emily com um dia de spa, mas ela encontra a futura sogra no local; Tracy e Bryan esperam que Jayne não interfira na lua de mel.</desc>
+    <category lang="pt">Temporada 2 Episódio 5 - Presente de Grego</category>
+    <image>https://cdn.mitvstatic.com/programs/br_filhinho-da-mam-e-s02e05-presente-de-grego_l_m.jpg</image>
+  </programme>
+  <programme start="20261206162300 +0000" stop="20261206170600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Filhinho da Mamãe</title>
+    <desc lang="pt">Kim descobre como Kelly agirá se a família se mudar para Austin; Carolyn não quer que Tia a acompanhe na viagem para Las Vegas; Tracy fica furiosa quando Jayne aparece em sua lua de mel; Emily e Laila discutem no spa.</desc>
+    <category lang="pt">Temporada 2 Episódio 6 - Ela Também Vai?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_filhinho-da-mam-e-s02e06-ela-tambem-vai_l_m.jpg</image>
+  </programme>
+  <programme start="20261206170600 +0000" stop="20261206175000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Filhinho da Mamãe</title>
+    <desc lang="pt">Las Vegas é um desastre para Tia, pois Theous só quer saber de ficar com Carolyn; Shekeb e Laila saem para escolher a aliança; Steph viaja para Los Angeles sem Mike; a tensão aumenta quando Matt presenteia Kim e a mãe dele.</desc>
+    <category lang="pt">Temporada 2 Episódio 7 - Ela Finalmente Venceu</category>
+    <image>https://cdn.mitvstatic.com/programs/br_filhinho-da-mam-e-s02e07-ela-finalmente-venceu_l_m.jpg</image>
+  </programme>
+  <programme start="20261206175000 +0000" stop="20261206183300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Filhinho da Mamãe</title>
+    <desc lang="pt">Kelly diz a Kim para aceitar o emprego em Austin; Steph acaba se confidenciando com Liz depois de uma conversa tensa com Mike; Tracy pensa em um novo plano para afastar Jayne; Tia confronta Theous sobre a viagem a Las Vegas.</desc>
+    <category lang="pt">Temporada 2 Episódio 8 - Uma Vela no Meu Casamento</category>
+    <image>https://cdn.mitvstatic.com/programs/br_filhinho-da-mam-e-s02e08-uma-vela-no-meu-casamento_l_m.jpg</image>
+  </programme>
+  <programme start="20261206183300 +0000" stop="20261206191600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Caribe - Rumo aos 90 Dias?</title>
+    <desc lang="pt">April ofende Valentine durante uma festa de família. Scott enfrenta a ira da filha de Lidia, Nicole. Valentine e Carlos sofrem após a separação. Uma amiga de Jessica, Megin, confronta Juan sobre a traição.</desc>
+    <category lang="pt">Temporada 3 Episódio 8 - A Fúria de Nicole</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-caribe-rumo-aos-90-dias-s03e08-a-furia-de-nicole_l_m.jpg</image>
+  </programme>
+  <programme start="20261206191600 +0000" stop="20261206195600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">90 Dias na Cama - Amor no Caribe</title>
+    <desc lang="pt">April ofende Valentin em uma festa de família. Scott enfrenta a ira da filha de Lidia, Nicole. Valentine e Carlos lutam com suas emoções após o término. A amiga de Jessica, Megan, confronta Juan sobre traição.</desc>
+    <category lang="pt">Temporada 3 Episódio 8 - Você Está Fora</category>
+    <image>https://cdn.mitvstatic.com/programs/br_90-dias-na-cama-amor-no-caribe-s03e08-voce-esta-fora_l_m.jpg</image>
+  </programme>
+  <programme start="20261206195600 +0000" stop="20261206203900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor na Gringa</title>
+    <desc lang="pt">Harold pensa em um pedido de casamento; Sarah vive um encontro que guarda surpresas; Bruno prepara jantar romântico para Mônica; Amber e Victoria conversam sobre seus parceiros; Amber se prepara para viagem com Keavan.</desc>
+    <category lang="pt">Temporada 2 Episódio 9 - Lenha na Fogueira</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-na-gringa-s02e09-lenha-na-fogueira_l_m.jpg</image>
+  </programme>
+  <programme start="20261206203900 +0000" stop="20261206212200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Bem-Vindo à Família Plath</title>
+    <desc lang="pt">Lydia e Zac visitam Micah e Verônica em casa na esperança de fortalecer os laços antes do casamento; Ethan e Isaac curtem um divertido encontro duplo com amigas; Verônica surpreende Micah na terapia com uma acusação chocante sobre Teegan.</desc>
+    <category lang="pt">Temporada 7 Episódio 7 - Os Hóspedes</category>
+    <image>https://cdn.mitvstatic.com/programs/br_bem-vindo-a-familia-plath-s07e07-os-hospedes_l_m.jpg</image>
+  </programme>
+  <programme start="20261206212200 +0000" stop="20261206220600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Bem-Vindo à Família Plath</title>
+    <desc lang="pt">Com o casamento de Lydia e Zac se aproximando, cresce o descontentamento entre os Plath; Kim e Isaac tentam ignorar os sinais de alerta sobre Zac; a chegada inesperada de Verônica deixa todos tensos, e Ethan protagoniza uma saída dramática.</desc>
+    <category lang="pt">Temporada 7 Episódio 8 - Na Véspera do "Sim"</category>
+    <image>https://cdn.mitvstatic.com/programs/br_bem-vindo-a-familia-plath-s07e08-na-vespera-do-sim_l_m.jpg</image>
+  </programme>
+  <programme start="20261206220600 +0000" stop="20261206224900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Poliamor - A Próxima Esposa</title>
+    <desc lang="pt">A realidade se impõe para os recém-casados da família Merrifield. O ciúme toma conta de Billie ao ver Reise paquerar sua acompanhante bem na frente dela.</desc>
+    <category lang="pt">Temporada 6 Episódio 9 - Conversa Inevitável</category>
+    <image>https://cdn.mitvstatic.com/programs/br_poliamor-a-proxima-esposa-s06e09-conversa-inevitavel_l_m.jpg</image>
+  </programme>
+  <programme start="20261206224900 +0000" stop="20261206233300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Poliamor - A Próxima Esposa</title>
+    <desc lang="pt">A situação com Teresa chega ao limite para os Davis. Anjelica Johnson busca apoio na família. Billie Jean e Randi discutem verdades difíceis. Yessel confronta Dani sobre Jackie.</desc>
+    <category lang="pt">Temporada 6 Episódio 10 - A Outra Casada?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_poliamor-a-proxima-esposa-s06e10-a-outra-casada_l_m.jpg</image>
+  </programme>
+  <programme start="20261206233300 +0000" stop="20261207001500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal América</title>
+    <desc lang="pt">Randy viaja para longe para surpreender Sammi Jo e descobre que ela está muito nervosa por escolher seu vestido sem a mãe; Raeshanda precisa de um vestido de rainha por menos de 2 mil dólares.</desc>
+    <category lang="pt">Temporada 1 Episódio 3 - Achei o Vestido Ideal, Galera!</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-america-s01e03-achei-o-vestido-ideal-galera_l_m.jpg</image>
+  </programme>
+  <programme start="20261207001500 +0000" stop="20261207005900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal América</title>
+    <desc lang="pt">Randy coloca suas botas de cowboy para laçar a próxima noiva. Além disso, Jessica quer um vestido elegante e sexy, mas a turma dela prefere um vestido de princesa.</desc>
+    <category lang="pt">Temporada 1 Episódio 4 - Faça Isso Usando Botas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-america-s01e04-faca-isso-usando-botas_l_m.jpg</image>
+  </programme>
+  <programme start="20261207005900 +0000" stop="20261207012700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Mapa do Pop</title>
+    <desc lang="pt">O programa sai à procura da batida perfeita, conversando e batucando com grandes especialistas nos ritmos brasileiros para entender o que faz o nosso país dançar.</desc>
+    <category lang="pt">Temporada 5 Episódio 8 - À Procura da Batida Perfeita</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mapa-do-pop-s05e08-a-procura-da-batida-perfeita_l_m.jpg</image>
+  </programme>
+  <programme start="20261207012700 +0000" stop="20261207015500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Mapa do Pop</title>
+    <desc lang="pt">É difícil de entender, mas muita gente adora filmes para tomar susto e morrer de medo. Nos Estados Unidos, Carol Ribeiro visita as locações de clássicos do terror, como "O Bebê de Rosemary", "O Exorcista" e "Os Caça-Fantasmas".</desc>
+    <category lang="pt">Temporada 5 Episódio 9 - Filmes de Terror</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mapa-do-pop-s05e09-s-de-terror_l_m.jpg</image>
+  </programme>
+  <programme start="20261207015500 +0000" stop="20261207022300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Passeio Completo</title>
+    <desc lang="pt">Ana começa sua jornada em Lisboa, explorando os pontos históricos, sabores locais e tradições da capital portuguesa com um olhar curioso e afetivo.</desc>
+    <category lang="pt">Temporada 1 Episódio 1 - Queluz</category>
+    <image>https://cdn.mitvstatic.com/programs/br_passeio-completo-s01e01_l_m.jpg</image>
+  </programme>
+  <programme start="20261207022300 +0000" stop="20261207030700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Alex procura um vestido sexy e brilhante; Jaqueline quer algo único e exclusivo; Emily precisa que seu vestido seja lavado.</desc>
+    <category lang="pt">Temporada 19 Episódio 10 - Merece a Coroa?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s19e10-merece-a-coroa_l_m.jpg</image>
+  </programme>
+  <programme start="20261207030700 +0000" stop="20261207035000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Brittany planeja um funeral cigano na esperança de reverter uma maldição que começou depois da cremação de seu pai; Maryann só permitirá que Lexi se case com Kenny se ele renunciar a sua família não cigana.</desc>
+    <category lang="pt">Temporada 6 Episódio 7 - A Reversão da Maldição Cigana</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s06e07_l_m.jpg</image>
+  </programme>
+  <programme start="20261207035000 +0000" stop="20261207043300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Matt atualiza a família sobre as questões da fazenda. Ao não obter resposta, fica com receio de sua relação com Zach estar novamente em risco. Amy questiona Matt sobre os conflitos que ele provocou na família.</desc>
+    <category lang="pt">Temporada 23 Episódio 10 - O Legado da Fazenda</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s23e10-o-legado-da-fazenda_l_m.jpg</image>
+  </programme>
+  <programme start="20261207043300 +0000" stop="20261207051700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">A decisão de Matt de vender a fazenda continua gerando conflito na família; Zach e Tori correm para o hospital quando o bebê decide nascer antes da hora; Tori não sabe como as crianças vão reagir à chegada do novo bebê.</desc>
+    <category lang="pt">Temporada 24 Episódio 1 - Três É Demais!</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s24e01-tres-e-demais_l_m.jpg</image>
+  </programme>
+  <programme start="20261207051700 +0000" stop="20261207061700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Zach, Tori e as crianças se adaptam à chegada do recém-nascido; Chris percebe algo sobre suas antigas decisões; Matt e Caryn abrem o jogo sobre a relação conturbada com Zach e Tori.</desc>
+    <category lang="pt">Temporada 24 Episódio 2 - A um Passo de Dizer a Coisa Certa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s24e02-a-um-passo-de-dizer-a-coisa-certa_l_m.jpg</image>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207064400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Uma interação infeliz com Chris força Amy a pensar em seu passado; segredos terríveis são revelados quando Matt faz um churrasco para velhos amigos; Zach e Tori se veem em uma situação difícil em relação a Matt e Caryn.</desc>
+    <category lang="pt">Temporada 24 Episódio 3 - Estamos em Desvantagem!</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s24e03-estamos-em-desvantagem_l_m.jpg</image>
+  </programme>
+  <programme start="20261207064400 +0000" stop="20261207070600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">De Olho nos Vizinhos</title>
+    <desc lang="pt">Planos dão errado, boas intenções saem pela culatra e a vida prova que pode ser muito mais divertida quando nada acontece como esperado.</desc>
+    <category lang="pt">Temporada 1 Episódio 1 - Bem, Não Saiu Como Planejado</category>
+    <image>https://cdn.mitvstatic.com/programs/br_de-olho-nos-vizinhos-s01e01-bem-n-o-saiu-como-planejado_l_m.jpg</image>
+  </programme>
+  <programme start="20261207070600 +0000" stop="20261207072700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">De Olho nos Vizinhos</title>
+    <desc lang="pt">A vida é cheia de situações embaraçosas, constrangedoras e de dar vergonha alheia. Infelizmente, estas câmeras fizeram questão de imortalizar todos eles.</desc>
+    <category lang="pt">Temporada 1 Episódio 2 - Vergonha Alheia Total</category>
+    <image>https://cdn.mitvstatic.com/programs/br_de-olho-nos-vizinhos-s01e02-vergonha-alheia-total_l_m.jpg</image>
+  </programme>
+  <programme start="20261207072700 +0000" stop="20261207074900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">Uma mãe gasta apenas mil dólares por mês com sua família de quatro pessoas forçando todos a dormir na mesma cama e compartilhar a água do banho; o bombeiro Marlin encara seu maior desafio orçamentário ao organizar a festa de 16 anos da filha.</desc>
+    <category lang="pt">Temporada 2 Episódio 4 - Melody; Marlin</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s02e04-melody-marlin_l_m.jpg</image>
+  </programme>
+  <programme start="20261207074900 +0000" stop="20261207083200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Brittany planeja um funeral cigano na esperança de reverter uma maldição que começou depois da cremação de seu pai; Maryann só permitirá que Lexi se case com Kenny se ele renunciar a sua família não cigana.</desc>
+    <category lang="pt">Temporada 6 Episódio 7 - A Reversão da Maldição Cigana</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s06e07_l_m.jpg</image>
+  </programme>
+  <programme start="20261207083200 +0000" stop="20261207090000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Cake Boss</title>
+    <desc lang="pt">Buddy faz um bolo em formato de caminhão de lixo; um bolo especial para a fundadora de uma equipe de nado sincronizado; Buddy tem que intervir quando Mary é acusada de ser rude com a equipe de trabalho.</desc>
+    <category lang="pt">Temporada 7 Episódio 2 - Bronca Necessária</category>
+    <image>https://cdn.mitvstatic.com/programs/br_cake-boss-s07e02-bridges-beaches-bad-news_l_m.jpg</image>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207092200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Matt e Amy Roloff estão prontos para comemorar os feriados de fim de ano com seus filhos. Eles tentam acostumar-se com o fato de que Jeremy quer passar cada vez mais tempo com a namorada.</desc>
+    <category lang="pt">Temporada 1 Episódio 11 - Natal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e11-natal_l_m.jpg</image>
+  </programme>
+  <programme start="20261207092200 +0000" stop="20261207094400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Um novo ano aproxima-se e Matt mostra seus planos para reformar a casa e criar uma cozinha especial.</desc>
+    <category lang="pt">Temporada 1 Episódio 12 - Ano Novo, Plano Novo</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e12-ano-novo-plano-novo_l_m.jpg</image>
+  </programme>
+  <programme start="20261207094400 +0000" stop="20261207100600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Após provar cem vestidos, Lisa ainda não achou o modelo de seus sonhos; Brittany está determinada a usar rosa no grande dia; Lauren procura o ateliê em busca do vestido ideal.</desc>
+    <category lang="pt">Temporada 11 Episódio 8 - Noivas Exigentes</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e08-noivas-exigentes_l_m.jpg</image>
+  </programme>
+  <programme start="20261207100600 +0000" stop="20261207102900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Liz viaja mais de 6000 km para encontrar seu vestido; após rodar a Europa, Amanda espera encontrar o vestido no salão; Depois de perder oito quilos, Danielle teme que o vestido não mostre suas curvas.</desc>
+    <category lang="pt">Temporada 11 Episódio 2 - O Vestido Vale a Pena</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e02-o-vestido-vale-a-pena-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261207102900 +0000" stop="20261207105200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Lara venceu uma doença cerebral, mas o peso que ganhou depois da recuperação transforma a compra do vestido de casamento numa provação. A noiva Katie procura um modelo jovial e divertido.</desc>
+    <category lang="pt">Temporada 1 Episódio 15 - Atreva-se a Ser Eu</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e15_l_m.jpg</image>
+  </programme>
+  <programme start="20261207105200 +0000" stop="20261207111400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Steph quer um vestido de sereia para uma cerimônia na praia, mas sua mãe prefere um vestido de gala, estilo princesa. Na primeira prova do vestido, Christina espera a aprovação da mãe.</desc>
+    <category lang="pt">Temporada 1 Episódio 16 - Mamãe Sabe Tudo</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e16_l_m.jpg</image>
+  </programme>
+  <programme start="20261207111400 +0000" stop="20261207115800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Enquanto Traci e David se preparam para um grande casamento cigano, a mãe de Traci ameaça estragar os planos do casal; Lee Ann discute com o marido quando ela decide dar uma festa para Mary assumir sua homossexualidade.</desc>
+    <category lang="pt">Temporada 6 Episódio 6 - Saindo do Armário</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s06e06-saindo-do-armario_l_m.jpg</image>
+  </programme>
+  <programme start="20261207115800 +0000" stop="20261207124200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Irmãs Ciganas</title>
+    <desc lang="pt">Depois de meses de reconciliação, Kayla e Nettie voltam a se estranhar. Kayla organiza para Sissy e Richard uma festa de aniversário inspirada na dança do ventre.</desc>
+    <category lang="pt">Temporada 2 Episódio 1 - Festa de Aniversário</category>
+    <image>https://cdn.mitvstatic.com/programs/br_irm-s-ciganas-s02e01-festa-de-aniversario_l_m.jpg</image>
+  </programme>
+  <programme start="20261207124200 +0000" stop="20261207130400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Casas Exuberantes</title>
+    <desc lang="pt">Um casal ganha 1 milhão de dólares em uma raspadinha e pode finalmente se mudar do apartamento de um quarto onde mora. Mesmo sem conseguir pronunciar o nome da cidade, David ajudará a família a encontrar uma casa em Binghamton.</desc>
+    <category lang="pt">Temporada 10 Episódio 7 - Lar Milionário</category>
+    <image>https://cdn.mitvstatic.com/programs/br_casas-exuberantes-s10e07-lar-milionario_l_m.jpg</image>
+  </programme>
+  <programme start="20261207130400 +0000" stop="20261207132700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">My Lottery Dream Home</title>
+    <desc lang="pt">Ao criar sozinha três meninas em um pequeno apartamento em Miami, uma mulher decide comprar a casa de seus sonhos com um prêmio de um milhão de dólares. David tenta convencê-la a comprar uma bela casa geminada.</desc>
+    <category lang="pt">Temporada 12 Episódio 1 - Mamãe Milionária</category>
+    <image>https://cdn.mitvstatic.com/programs/br_my-lottery-dream-home-s12e01_l_m.jpg</image>
+  </programme>
+  <programme start="20261207132700 +0000" stop="20261207141100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Casa Assombrada Nunca Mais!</title>
+    <desc lang="pt">A viagem termina quando Retta anuncia a vencedora da casa mais assustadora dos Estados Unidos.</desc>
+    <category lang="pt">Temporada 1 Episódio 4 - Do Assustador ao Deslumbrante</category>
+    <image>https://cdn.mitvstatic.com/programs/br_casa-assombrada-nunca-mais-s01e04-do-assustador-ao-deslumbrante_l_m.jpg</image>
+  </programme>
+  <programme start="20261207141100 +0000" stop="20261207143300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Casas Muito Loucas</title>
+    <desc lang="pt">Jack visita uma casa em Dallas inspirada em filmes de ficção científica e segue para Taos, no Novo México: o Castelo de Adobe, que também é um museu de arte.</desc>
+    <category lang="pt">Temporada 2 Episódio 10 - Arquitetura de Outro Mundo</category>
+    <image>https://cdn.mitvstatic.com/programs/br_casas-muito-loucas-s02e10-arquitetura-de-outro-mundo_l_m.jpg</image>
+  </programme>
+  <programme start="20261207143300 +0000" stop="20261207145600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Casas Muito Loucas</title>
+    <desc lang="pt">Em busca das casas mais originais, Jack viaja para Nebraska, onde explora um silo de mísseis. Em seguida, ele visita uma casa de conto de fadas ligada à história de Hollywood e uma maravilha automotiva em Las Vegas.</desc>
+    <category lang="pt">Temporada 1 Episódio 1 - É Hora de Loucura</category>
+    <image>https://cdn.mitvstatic.com/programs/br_casas-muito-loucas-s01e01-e-hora-de-loucura_l_m.jpg</image>
+  </programme>
+  <programme start="20261207145600 +0000" stop="20261207154000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Strippers à Obra</title>
+    <desc lang="pt">A equipe de reformas mais moderna de Las Vegas está trabalhando para reformar a casa de um casal que quer cuidar do orçamento. Junto com o designer Kelly, a equipe vai além para criar um ambiente luxuoso que maximiza o design acessível.</desc>
+    <category lang="pt">Temporada 1 Episódio 3 - Nova em Folha</category>
+    <image>https://cdn.mitvstatic.com/programs/br_strippers-a-obra-s01e03-nova-em-folha_l_m.jpg</image>
+  </programme>
+  <programme start="20261207154000 +0000" stop="20261207162400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Chase surpreende Whitney ao convidá-la para morar com ele; algumas notícias assustadoras sobre a Covid-19 fazem com que Whitney tema pela segurança de seus pais.</desc>
+    <category lang="pt">Temporada 8 Episódio 3 - Escorregando pelos Dedos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e03-escorregando-pelos-dedos_l_m.jpg</image>
+  </programme>
+  <programme start="20261207162400 +0000" stop="20261207170800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Isolada em casa devido à Covid-19, Whitney luta com seu ressentimento crescente em relação à Chase; eles precisam chegar a um acordo sobre sua situação.</desc>
+    <category lang="pt">Temporada 8 Episódio 4 - Seguros em Casa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e04-seguros-em-casa_l_m.jpg</image>
+  </programme>
+  <programme start="20261207170800 +0000" stop="20261207175200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">As férias começam mal quando Tammy se recusa a entrar no chalé; Chris espera ter perdido peso suficiente para realizar um sonho; a última tentativa de salvar as férias acaba em briga; os irmãos descobrem o segredo de Tammy.</desc>
+    <category lang="pt">Temporada 3 Episódio 9 - Crise na Montanha</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s03e09-crise-na-montanha_l_m.jpg</image>
+  </programme>
+  <programme start="20261207175200 +0000" stop="20261207183600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">Depois de uma racha nas férias em família, Amy volta para casa e solta uma bomba no colo de Tammy; enquanto Amy foca na nova vida, Tammy toma uma decisão que a distancia ainda mais da meta de perder peso.</desc>
+    <category lang="pt">Temporada 3 Episódio 10 - Subindo na Vida e Caindo na Farra</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s03e10-subindo-na-vida-e-caindo-na-farra_l_m.jpg</image>
+  </programme>
+  <programme start="20261207183600 +0000" stop="20261207192000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">Hazel é submetida à cirurgia ocular, e Adam e Danielle esperam ansiosamente para descobrir se o procedimento foi bem-sucedido; a mãe de Danielle, Mimi, se muda para a casa da família.</desc>
+    <category lang="pt">Temporada 2 Episódio 3 - Uma Mudança</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e03_l_m.jpg</image>
+  </programme>
+  <programme start="20261207192000 +0000" stop="20261207200400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">Danielle pega gripe e Mimi precisa cuidar das cinco meninas sozinha; Adam planeja uma surpresa para Danielle pelo aniversário de dez anos de casamento; Danielle recorda seus partos prematuros.</desc>
+    <category lang="pt">Temporada 2 Episódio 4 - Planejando a Festa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e04_l_m.jpg</image>
+  </programme>
+  <programme start="20261207200400 +0000" stop="20261207204600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">Trent e Amber levam Alex e Emma para a Finlândia para visitar o intercambista Joose e a família dele; em casa, Liz e Brice encaixotam tudo para a mudança e Jonah começa o novo emprego.</desc>
+    <category lang="pt">Temporada 13 Episódio 5 - Jogos com Renas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s13e05-visita-para-o-baile_l_m.jpg</image>
+  </programme>
+  <programme start="20261207204600 +0000" stop="20261207213000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">Na Finlândia, Trent, Amber, Emma e Alex passam no teste da Escola de Elfos e conhecem o Papai Noel; em casa, Jonah e Ashley conversam e Elizabeth planeja o aniversário de 21 anos.</desc>
+    <category lang="pt">Temporada 13 Episódio 6 - Procura-se o Papai Noel</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s13e06-jogos-com-renas_l_m.jpg</image>
+  </programme>
+  <programme start="20261207213000 +0000" stop="20261207215200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Após provar cem vestidos, Lisa ainda não achou o modelo de seus sonhos; Brittany está determinada a usar rosa no grande dia; Lauren procura o ateliê em busca do vestido ideal.</desc>
+    <category lang="pt">Temporada 11 Episódio 8 - Noivas Exigentes</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e08-noivas-exigentes_l_m.jpg</image>
+  </programme>
+  <programme start="20261207215200 +0000" stop="20261207221500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Liz viaja mais de 6000 km para encontrar seu vestido; após rodar a Europa, Amanda espera encontrar o vestido no salão; Depois de perder oito quilos, Danielle teme que o vestido não mostre suas curvas.</desc>
+    <category lang="pt">Temporada 11 Episódio 2 - O Vestido Vale a Pena</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e02-o-vestido-vale-a-pena-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261207221500 +0000" stop="20261207223700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Madrinhas</title>
+    <desc lang="pt">Uma madrinha chamada Angel não tem nada de angelical, já que tenta dominar a prova de vestidos.</desc>
+    <category lang="pt">Temporada 2 Episódio 15 - Madrinhas Não São Anjos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-madrinhas-s02e15_l_m.jpg</image>
+  </programme>
+  <programme start="20261207223700 +0000" stop="20261207225900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Planejadora de casamentos, Claire traz uma longa lista de exigências, que a equipe se esforça para atender; Lillian procura um vestido justo, mas sua irmã prefere um modelo estilo princesa.</desc>
+    <category lang="pt">Temporada 1 Episódio 31 - Todos São Especialistas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e31_l_m.jpg</image>
+  </programme>
+  <programme start="20261207225900 +0000" stop="20261207234300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">90 Dias para Casar - Reino Unido</title>
+    <desc lang="pt">Planos malignos, discussões sobre ex-namorados e redes sociais sensuais. Zena confronta Ebrima sobre suas amigas online com pouca roupa.</desc>
+    <category lang="pt">Temporada 4 Episódio 8 - Se Arriscando no Amor</category>
+    <image>https://cdn.mitvstatic.com/programs/br_90-dias-para-casar-reino-unido-s04e08-se-arriscando-no-amor_l_m.jpg</image>
+  </programme>
+  <programme start="20261207234300 +0000" stop="20261208011600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Whitney procura uma casa permanente em Charlotte; Babs passa mal e leva Whitney a tomar medidas drásticas; o primeiro encontro de Whitney e Chase é um sucesso.</desc>
+    <category lang="pt">Temporada 7 Episódio 2 - O Primeiro Encontro</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s07e02-o-primeiro-encontro_l_m.jpg</image>
+  </programme>
+  <programme start="20261208011600 +0000" stop="20261208015700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Mama June - Vida Nova</title>
+    <desc lang="pt">A frustração de Alana com o cancelamento do concurso de beleza é compensada com uma surpresa agradável: enquanto June enfrenta dificuldades como ganho de peso, Jennifer se submete a uma cirurgia de bypass gástrico.</desc>
+    <category lang="pt">Temporada 2 Episódio 12 - A Surpresa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mama-june-vida-nova-s02e12_l_m.jpg</image>
+  </programme>
+  <programme start="20261208015700 +0000" stop="20261208023600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Mama June - Vida Nova</title>
+    <desc lang="pt">Honey Boo Boo e Mama June participam de um novo concurso; Sugar Bear é flagrado paquerando outras mulheres gordinhas; June tira a roupa para uma sessão de fotos de lingerie e prepara uma surpresa sexy para Geno.</desc>
+    <category lang="pt">Temporada 2 Episódio 13</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mama-june-vida-nova-s02e13_l_m.jpg</image>
+  </programme>
+  <programme start="20261208023600 +0000" stop="20261208032000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Jennifer quer sair do seu uniforme de taekwondo e tenta convencer a mãe; Madison é obrigada a escolher um lado quando as opiniões de suas mães conflitam; Rebecca monta num tubarão mecânico até o altar.</desc>
+    <category lang="pt">Temporada 19 Episódio 6 - Watteau É a Palavra do Dia</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s19e06-watteau-e-a-palavra-do-dia_l_m.jpg</image>
+  </programme>
+  <programme start="20261208032000 +0000" stop="20261208042100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades - Como Eles Estão Agora?</title>
+    <desc lang="pt">Shawn enfrenta o ex de Sara; a noite de Monique e Derek acaba mal; Tayler localiza Chance em um bar; Justine questiona Michael por ter tirado a aliança; Lindsey e Blaine chegam a um impasse; Amber tem um ataque de fúria.</desc>
+    <category lang="pt">Temporada 4 Episódio 48 - O Amor Não Basta</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-como-eles-est-o-agora-s04e48-o-amor-n-o-basta_l_m.jpg</image>
+  </programme>
+  <programme start="20261208042100 +0000" stop="20261208052300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades - Como Eles Estão Agora?</title>
+    <desc lang="pt">Tayler confronta Chance quando o flagra com outra mulher. Derek é interrogado pela família de Monique. Aris revela um segredo a seu pai. A filha de Sara descobre quem é seu pai. Amber precisa da ajuda de Puppy para deixar T.C.</desc>
+    <category lang="pt">Temporada 4 Episódio 49 - Flagrados e Inconformados</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-como-eles-est-o-agora-s04e49-flagrados-e-inconformados_l_m.jpg</image>
+  </programme>
+  <programme start="20261208052300 +0000" stop="20261208062300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Chase surpreende Whitney ao convidá-la para morar com ele; algumas notícias assustadoras sobre a Covid-19 fazem com que Whitney tema pela segurança de seus pais.</desc>
+    <category lang="pt">Temporada 8 Episódio 3 - Escorregando pelos Dedos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e03-escorregando-pelos-dedos_l_m.jpg</image>
   </programme>
 </tv>

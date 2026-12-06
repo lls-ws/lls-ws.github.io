@@ -17,6 +17,7 @@
 #IPTV-org#Auge TV (720p)
 #IPTV-org#Avatar: A lenda de Aang
 #IPTV-org#AWTV (1080p) [Geo-blocked]
+#IPTV-org#AXN (Brazil) (720p)
 #IPTV-org#BabyFirst Brazil
 #IPTV-org#Band (720p)
 #IPTV-org#Band Sports (1080p)
@@ -69,6 +70,7 @@
 #IPTV-org#Conecta Mais TV (720p)
 #IPTV-org#ConecTV Brasil (720p)
 #IPTV-org#Conexao TV (720p)
+#IPTV-org#CSI: Miami BR
 #IPTV-org#Cultura Fast (720p)
 #IPTV-org#Cultura Para (720p)
 #IPTV-org#Demais TV (720p)
@@ -150,6 +152,7 @@
 #IPTV-org#N Sports (1080p)
 #IPTV-org#Naruto Brazil
 #IPTV-org#NCIS
+#IPTV-org#NCIS (United States)
 #IPTV-org#Nick Jr. Club (United States) BR (720p)
 #IPTV-org#Nickelodeon (Brazil) (480p)
 #IPTV-org#Nickelodeon Classico (720p)
@@ -173,6 +176,7 @@
 #IPTV-org#Plena TV (720p)
 #IPTV-org#Plenitude TV
 #IPTV-org#Plenitude TV (1080p)
+#IPTV-org#Pluto TV Aliens
 #IPTV-org#Pluto TV Animais
 #IPTV-org#Pluto TV Anime Acao
 #IPTV-org#Pluto TV Anime BR
@@ -208,7 +212,12 @@
 #IPTV-org#Pluto TV Policial
 #IPTV-org#Pluto TV Record News (720p)
 #IPTV-org#Pluto TV Retro
+#IPTV-org#Pluto TV Series Acao
+#IPTV-org#Pluto TV Series Comedia
+#IPTV-org#Pluto TV Series Criminais
+#IPTV-org#Pluto TV Series Drama
 #IPTV-org#Pluto TV Series Novelescas
+#IPTV-org#Pluto TV Series Sci-Fi
 #IPTV-org#Pluto TV Shows por Stingray (720p)
 #IPTV-org#Pluto TV Turbo
 #IPTV-org#Pluto TV Viagens
@@ -428,6 +437,7 @@
 #LG#158 The Chosen
 #LG#159 Malhacao
 #LG#160 The Walking Dead by AMC
+#LG#162 FilmRise Séries Gratuitas
 #LG#163 Z Nation Brazil
 #LG#164 Misty
 #LG#165 ROMCOM K-Drama
@@ -632,6 +642,7 @@
 #Movieark#CinEspanto
 #Movieark#CNN Brasil
 #Movieark#CNN Brasil Money
+#Movieark#CSI New York
 #Movieark#Cultne.tv
 #Movieark#Curta! Humanidades
 #Movieark#Curta! Música & Artes
@@ -1711,19 +1722,10 @@
 #WhaleTVPlus#World Poker Tour
 #WhaleTVPlus#Xtrem Sports
 #WhaleTVPlus#ZenLife
-#IPTV-org#AXN (Brazil) (720p)
-#IPTV-org#CSI: Miami BR
-#IPTV-org#NCIS (United States)
-#IPTV-org#Pluto TV Aliens
 IPTV-org#Pluto TV Cine Crime
 IPTV-org#Pluto TV Cine Inspiracao
 IPTV-org#Pluto TV Filmes Aventura
 IPTV-org#Pluto TV Filmes de Luta
-#IPTV-org#Pluto TV Series Acao
-#IPTV-org#Pluto TV Series Comedia
-#IPTV-org#Pluto TV Series Criminais
-#IPTV-org#Pluto TV Series Drama
-#IPTV-org#Pluto TV Series Sci-Fi
 IPTV-org#Pluto TV Terror Trash
 IPTV-org#Sony Channel (Brazil) (720p)
 IPTV-org#Telecine Cult
@@ -1731,7 +1733,6 @@ IPTV-org#Telecine Fun
 IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
 LG#161 Sony One Emoções
-#LG#162 FilmRise Séries Gratuitas
 LG#900 Dark Matter TV Brazil
 LG#901 Pluto TV Cine Sucessos
 LG#902 Pluto TV Filmes Ação
@@ -1754,7 +1755,6 @@ LG#940 Sony One Cinema
 Movieark#Ação Total TV
 Movieark#Booh!
 Movieark#Cine Familia
-#Movieark#CSI New York
 Movieark#Film Plus
 Movieark#Film Plus Action
 Movieark#Film Plus Emotion
