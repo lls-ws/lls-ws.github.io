@@ -15,6 +15,8 @@ fi
 echo "=== 1. Limpando arquivos temporários ==="
 rm -rf "${BASE_DIR}/temp"
 
-echo "=== 2. Enviando alterações de ${REPOSITORY_NAME} para o GitHub ==="
+echo "=== 2. Sincronizando e enviando alterações de ${REPOSITORY_NAME} para o GitHub ==="
+git -C "${BASE_DIR}/.." pull --no-edit -X ours origin main
 sudo bash "/usr/bin/git_remote.sh" "${REPOSITORY_NAME}"
+
 echo "Upload concluído com sucesso!"

@@ -1,4 +1,4 @@
-OFF#AMC Latin America Brazil
+OFF#AMC Latin America Brazil|History|History 2 Latin America Brazil
 Telecine#Telecine
 Sony#Sony
 Filmelier#Filmelier
@@ -6,7 +6,7 @@ Adrenalina#Adrenalina
 Film Plus#Film Plus
 Runtime#Runtime|CinEspanto
 Pluto#Pluto|Filmes Suspense
-Premium#Cindie|Moviesphere|Netmovies|Ação Total|Cine Familia|TOP MIX|AMC|
+Premium#Cindie|Moviesphere|Netmovies|Ação Total|Cine Familia|TOP MIX|AMC
 Suspense#Booh!|Medo|Dark Matter|Sessao Trash
 Romance#Romance|Spark|MyTime
 Diversos#A&E|TLC|Lifetime|History

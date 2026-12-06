@@ -32,6 +32,10 @@
     <display-name>TLC</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" />
   </channel>
+  <channel id="LifetimeLatinAmerica.us@Brazil">
+    <display-name>Lifetime Brazil</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" />
+  </channel>
   <channel id="CindieTV.br@BR">
     <display-name>Cindie TV</display-name>
   </channel>
@@ -2160,6 +2164,222 @@
     <rating>
       <value>no rating</value>
     </rating>
+  </programme>
+  <programme start="20261206055000 +0000" stop="20261206072500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Reviravolta de Natal</title>
+    <desc lang="pt">Enquanto faziam compras em uma loja de departamentos lotada antes do Natal, uma mãe e um pai solteiros misturam acidentalmente os brinquedos de seus filhos. Para salvar seus planos, vão ter que se ajudar mutuamente, mesmo que não se suportem. Sem perceber, eles começam a se apaixonar no processo.</desc>
+    <category lang="pt">Holiday / 2018</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-reviravolta-de-natal-2018_l_m.jpg</image>
+  </programme>
+  <programme start="20261206072500 +0000" stop="20261206090000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Escola de Papai Noel</title>
+    <desc lang="pt">Kate North é dona de uma escola de Papai Noel que enfrenta sua maior crise até então. Junto ao seu instrutor, Dan, eles precisam ajudar um Papai Noel com amnésia a recuperar sua memória e salvar o Natal. Ao longo do caminho, eles também devem impedir que a escola desapareça para sempre.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_escola-de-papai-noel-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206092500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Legends of the Fork com Buddy Valastro</title>
+    <desc lang="pt">Na Filadélfia, Buddy visita o Victor Café, um lugar famoso por sua aparição nos filmes "Rocky" e "Creed". Lá, experimenta nhoque e saltimbocca de vitela. Em Los Angeles, visita El Coyote e prova enchiladas, chiles rellenos e lendárias margaritas.</desc>
+    <category lang="pt">Temporada 1 Episódio 13 - Comida e Entretenimento</category>
+    <image>https://cdn.mitvstatic.com/programs/br_legends-of-the-fork-com-buddy-valastro-s01e13-comida-e-entretenimento_l_m.jpg</image>
+  </programme>
+  <programme start="20261206092500 +0000" stop="20261206110000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Papai Noel Vigarista</title>
+    <desc lang="pt">Um vigarista que trabalha como Papai Noel em uma loja de departamento promete realizar o desejo de um menino que quer ver seus pais juntos novamente.</desc>
+    <category lang="pt">Holiday / 2014</category>
+    <image>https://cdn.mitvstatic.com/programs/br_papai-noel-vigarista-2014-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206123500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">As Doze Árvores de Natal</title>
+    <desc lang="pt">Cheri reúne os moradores e organiza um concurso de árvores de Natal para salvar a biblioteca do bairro. Ao enfrentar o ambicioso construtor, ela percebe que ele não é apenas um homem sem coração.</desc>
+    <category lang="pt">Holiday / 2013</category>
+    <image>https://cdn.mitvstatic.com/programs/br_as-doze-arvores-de-natal-2013-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261206123500 +0000" stop="20261206141000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Natal com Meu Ex</title>
+    <desc lang="pt">Holly volta à sua cidade para o show de luzes de Natal e se oferece para ajudar. Porém, ela logo se arrepende ao saber que o diretor do espetáculo é o seu ex-namorado do ensino médio, Mike. Agora, ela precisa evitar não se apaixonar de novo por ele.</desc>
+    <category lang="pt">Holiday / 2017</category>
+    <image>https://cdn.mitvstatic.com/programs/br_natal-com-meu-ex-2017_l_m.jpg</image>
+  </programme>
+  <programme start="20261206141000 +0000" stop="20261206154500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Hotel de Natal</title>
+    <desc lang="pt">Para obter uma promoção, a encarregada de um luxuoso hotel deve voltar à sua cidade natal e transformar a pousada local onde começou sua carreira. Lá, ela descobre que o pessoal da região não gosta muito de mudanças.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-hotel-de-natal-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261206154500 +0000" stop="20261206164500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Natal</title>
+    <desc lang="pt">Eduardo pede para Gloria, sua ex-esposa, deixá-lo passar o Natal com os filhos deles. Embora ela não queira se distanciar dos herdeiros, acaba cedendo, e as circunstâncias fazem com que Gloria também passe as festas com os três.</desc>
+    <category lang="pt">Temporada 1 Episódio 1 - O Melhor Natal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-natal-s01e01-o-melhor-natal_l_m.jpg</image>
+  </programme>
+  <programme start="20261206164500 +0000" stop="20261206182500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Reviravolta de Natal</title>
+    <desc lang="pt">Enquanto faziam compras em uma loja de departamentos lotada antes do Natal, uma mãe e um pai solteiros misturam acidentalmente os brinquedos de seus filhos. Para salvar seus planos, vão ter que se ajudar mutuamente, mesmo que não se suportem. Sem perceber, eles começam a se apaixonar no processo.</desc>
+    <category lang="pt">Holiday / 2018</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-reviravolta-de-natal-2018_l_m.jpg</image>
+  </programme>
+  <programme start="20261206182500 +0000" stop="20261206200000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">As Estações do Amor</title>
+    <desc lang="pt">O pai de Amir morre de repente e o ex-namorado de Kyla volta à cena colocando o romance deles em perigo. Os dois lutam para determinar o que é realmente importante nessa história de vida, amor e família.</desc>
+    <category lang="pt">Romance / 2014</category>
+    <image>https://cdn.mitvstatic.com/programs/br_as-estac-es-do-amor-2014_l_m.jpg</image>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206214000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Match de Natal</title>
+    <desc lang="pt">Após perder a esposa no Natal, um diretor de escola sente que perdeu o espírito natalino. Mas suas filhas estão dispostas a ajudá-lo. Recorrendo aos aplicativos de encontros online e contando com um pouco de sorte, elas fazem com que ele recupere a fé no Natal.</desc>
+    <category lang="pt">Holiday / 2020</category>
+    <image>https://cdn.mitvstatic.com/programs/br_match-de-natal-2020_l_m.jpg</image>
+  </programme>
+  <programme start="20261206214000 +0000" stop="20261206232000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Natal dos Líddle</title>
+    <desc lang="pt">Nesta história de Natal divertida e comovente, uma mulher fará de tudo para que a sua família disfuncional pareça a mais normal possível durante as festas de fim de ano.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-natal-dos-liddle-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261206232000 +0000" stop="20261207010000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Escola de Papai Noel</title>
+    <desc lang="pt">Kate North é dona de uma escola de Papai Noel que enfrenta sua maior crise até então. Junto ao seu instrutor, Dan, eles precisam ajudar um Papai Noel com amnésia a recuperar sua memória e salvar o Natal. Ao longo do caminho, eles também devem impedir que a escola desapareça para sempre.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_escola-de-papai-noel-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207023500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Presente Inesperado</title>
+    <desc lang="pt">Na véspera de Natal, Noelle, uma garçonete, tenta dar estabilidade ao seu filho pré-adolescente logo após um divórcio conturbado. No entanto, as tensões com o ex-marido sobre a guarda na véspera de Natal e o bem-estar da criança revelam problemas mais profundos e persistentes dentro dessa família.</desc>
+    <category lang="pt">Holiday / 2022</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-presente-inesperado-2022_l_m.jpg</image>
+  </programme>
+  <programme start="20261207023500 +0000" stop="20261207041000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Gesto Simples de Natal</title>
+    <desc lang="pt">Um jornalista em busca de notícias se inspira ao descobrir várias pessoas que realizaram boas ações de forma aleatória por conta do Natal. Mas ao fazer o trabalho de campo, ele se reencontra com um antigo amor da juventude.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-gesto-simples-de-natal-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261207041000 +0000" stop="20261207055000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Surpresa de Amor no Natal</title>
+    <desc lang="pt">Holly é coordenadora de eventos de um resort familiar e está organizando uma festa de Natal para deixar todos os seus hóspedes satisfeitos. Mas quando seu antigo namorado da juventude, hoje viúvo e com dois filhos pequenos, se hospeda lá, ela descobre que as suas reservas para o amor podem estar esgotadas.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_surpresa-de-amor-no-natal-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261207055000 +0000" stop="20261207065000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Natal dos Líddle</title>
+    <desc lang="pt">Nesta história de Natal divertida e comovente, uma mulher fará de tudo para que a sua família disfuncional pareça a mais normal possível durante as festas de fim de ano.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-natal-dos-liddle-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261207055000 +0000" stop="20261207072500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Natal dos Líddle</title>
+    <desc lang="pt">Nesta história de Natal divertida e comovente, uma mulher fará de tudo para que a sua família disfuncional pareça a mais normal possível durante as festas de fim de ano.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-natal-dos-liddle-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261207072500 +0000" stop="20261207090000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Presente Inesperado</title>
+    <desc lang="pt">Na véspera de Natal, Noelle, uma garçonete, tenta dar estabilidade ao seu filho pré-adolescente logo após um divórcio conturbado. No entanto, as tensões com o ex-marido sobre a guarda na véspera de Natal e o bem-estar da criança revelam problemas mais profundos e persistentes dentro dessa família.</desc>
+    <category lang="pt">Holiday / 2022</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-presente-inesperado-2022_l_m.jpg</image>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207092100 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Legends of the Fork com Buddy Valastro</title>
+    <desc lang="pt">Buddy visita dois restaurantes com mais de 100 anos de história: McGillin's, na Filadélfia, e Katz's Deli, em Nova Iorque. Lá, aprende a fazer o famoso bolo de carne e depois descobre como preparar o lendário pastrami no pão de centeio do Katz's.</desc>
+    <category lang="pt">Temporada 1 Episódio 6 - Mais de 100 Anos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_legends-of-the-fork-com-buddy-valastro-s01e06-mais-de-100-anos_l_m.jpg</image>
+  </programme>
+  <programme start="20261207092100 +0000" stop="20261207101600 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Natal</title>
+    <desc lang="pt">Eduardo pede para Gloria, sua ex-esposa, deixá-lo passar o Natal com os filhos deles. Embora ela não queira se distanciar dos herdeiros, acaba cedendo, e as circunstâncias fazem com que Gloria também passe as festas com os três.</desc>
+    <category lang="pt">Temporada 1 Episódio 1 - O Melhor Natal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-natal-s01e01-o-melhor-natal_l_m.jpg</image>
+  </programme>
+  <programme start="20261207101600 +0000" stop="20261207111100 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Natal</title>
+    <desc lang="pt">Sebastián divorciou-se recentemente e este será o primeiro Natal que passará sem seus filhos - eles eram sua única razão para celebrar as festas. Na casa onde nasceu, moram sua irmã Isabel e sua mãe Ángela, que sofre de Alzheimer.</desc>
+    <category lang="pt">Temporada 1 Episódio 2 - Um Natal para Relembrar</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-natal-s01e02-um-natal-para-relembrar_l_m.jpg</image>
+  </programme>
+  <programme start="20261207111100 +0000" stop="20261207124100 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Presente de Natal</title>
+    <desc lang="pt">Megan quer encontrar a pessoa que mudou sua vida quando tinha 10 anos, época na qual recebeu um presente de Natal anônimo.</desc>
+    <category lang="pt">Holiday / 2015</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-presente-de-natal-2015_l_m.jpg</image>
+  </programme>
+  <programme start="20261207124100 +0000" stop="20261207141400 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Surpresa de Amor no Natal</title>
+    <desc lang="pt">Holly é coordenadora de eventos de um resort familiar e está organizando uma festa de Natal para deixar todos os seus hóspedes satisfeitos. Mas quando seu antigo namorado da juventude, hoje viúvo e com dois filhos pequenos, se hospeda lá, ela descobre que as suas reservas para o amor podem estar esgotadas.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_surpresa-de-amor-no-natal-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261207141400 +0000" stop="20261207150400 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Natal</title>
+    <desc lang="pt">Máximo, um prestigiado chef colombiano, herda um restaurante típico que seu pai lhe deixou no México e embarca em uma jornada de reconciliação com seu passado, suas raízes e suas feridas em pleno Natal.</desc>
+    <category lang="pt">Temporada 1 Episódio 3 - Um Delicioso Natal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-natal-s01e03-um-delicioso-natal_l_m.jpg</image>
+  </programme>
+  <programme start="20261207150400 +0000" stop="20261207163900 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Match de Natal</title>
+    <desc lang="pt">Após perder a esposa no Natal, um diretor de escola sente que perdeu o espírito natalino. Mas suas filhas estão dispostas a ajudá-lo. Recorrendo aos aplicativos de encontros online e contando com um pouco de sorte, elas fazem com que ele recupere a fé no Natal.</desc>
+    <category lang="pt">Holiday / 2020</category>
+    <image>https://cdn.mitvstatic.com/programs/br_match-de-natal-2020_l_m.jpg</image>
+  </programme>
+  <programme start="20261207163900 +0000" stop="20261207181400 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Natal dos Líddle</title>
+    <desc lang="pt">Nesta história de Natal divertida e comovente, uma mulher fará de tudo para que a sua família disfuncional pareça a mais normal possível durante as festas de fim de ano.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-natal-dos-liddle-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261207181400 +0000" stop="20261207194900 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Gesto Simples de Natal</title>
+    <desc lang="pt">Um jornalista em busca de notícias se inspira ao descobrir várias pessoas que realizaram boas ações de forma aleatória por conta do Natal. Mas ao fazer o trabalho de campo, ele se reencontra com um antigo amor da juventude.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-gesto-simples-de-natal-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261207194900 +0000" stop="20261207212400 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Surpresa de Amor no Natal</title>
+    <desc lang="pt">Holly é coordenadora de eventos de um resort familiar e está organizando uma festa de Natal para deixar todos os seus hóspedes satisfeitos. Mas quando seu antigo namorado da juventude, hoje viúvo e com dois filhos pequenos, se hospeda lá, ela descobre que as suas reservas para o amor podem estar esgotadas.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_surpresa-de-amor-no-natal-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261207212400 +0000" stop="20261207215000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Mapa das Estrelas</title>
+    <desc lang="pt">Márcia vai à casa do humorista Maurício Meirelles. Ao confrontá-lo com o depoimento da sua mãe, segura que o coice é certo. Márcia limpa as energias da casa e ensina a simpatia ideal para sagitarianos com espada de São Jorge.</desc>
+    <category lang="pt">Temporada 1 Episódio 12 - Sagitário - Maurício Meirelles</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mapa-das-estrelas-s01e12-sagitario-mauricio-meirelles_l_m.jpg</image>
+  </programme>
+  <programme start="20261207215000 +0000" stop="20261207232500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Encontro Perfeito de Natal</title>
+    <desc lang="pt">Marie troca, por engano, o diário com o de um desconhecido durante um evento de encontros rápidos. Com a aproximação do Natal, a magia da época a ajuda a encontrar o diário certo, além do homem certo, para tornar a temporada natalina um tanto quanto inesquecível.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-encontro-perfeito-de-natal-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261207232500 +0000" stop="20261208010000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Presente Inesperado</title>
+    <desc lang="pt">Na véspera de Natal, Noelle, uma garçonete, tenta dar estabilidade ao seu filho pré-adolescente logo após um divórcio conturbado. No entanto, as tensões com o ex-marido sobre a guarda na véspera de Natal e o bem-estar da criança revelam problemas mais profundos e persistentes dentro dessa família.</desc>
+    <category lang="pt">Holiday / 2022</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-presente-inesperado-2022_l_m.jpg</image>
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208023500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">As Estações do Amor</title>
+    <desc lang="pt">O pai de Amir morre de repente e o ex-namorado de Kyla volta à cena colocando o romance deles em perigo. Os dois lutam para determinar o que é realmente importante nessa história de vida, amor e família.</desc>
+    <category lang="pt">Romance / 2014</category>
+    <image>https://cdn.mitvstatic.com/programs/br_as-estac-es-do-amor-2014_l_m.jpg</image>
+  </programme>
+  <programme start="20261208023500 +0000" stop="20261208041500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">As Doze Árvores de Natal</title>
+    <desc lang="pt">Cheri reúne os moradores e organiza um concurso de árvores de Natal para salvar a biblioteca do bairro. Ao enfrentar o ambicioso construtor, ela percebe que ele não é apenas um homem sem coração.</desc>
+    <category lang="pt">Holiday / 2013</category>
+    <image>https://cdn.mitvstatic.com/programs/br_as-doze-arvores-de-natal-2013-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261208041500 +0000" stop="20261208055500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Natal em Santa Fé</title>
+    <desc lang="pt">Casa de Milagro é uma empresa familiar que fabrica objetos de decoração inspirados nas tradições natalinas mexicanas. Quando sua fundadora falece, os netos dela lutam para proteger o negócio, cobiçado pelo executivo de uma grande rede.</desc>
+    <category lang="pt">Holiday / 2021</category>
+    <image>https://cdn.mitvstatic.com/programs/br_natal-em-santa-fe-2021_l_m.jpg</image>
+  </programme>
+  <programme start="20261208055500 +0000" stop="20261208065500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Encontro Perfeito de Natal</title>
+    <desc lang="pt">Marie troca, por engano, o diário com o de um desconhecido durante um evento de encontros rápidos. Com a aproximação do Natal, a magia da época a ajuda a encontrar o diário certo, além do homem certo, para tornar a temporada natalina um tanto quanto inesquecível.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-encontro-perfeito-de-natal-2024_l_m.jpg</image>
   </programme>
   <programme start="20261205234639 +0000" stop="20261206013109 +0000" channel="MovieSphere.us@BR">
     <title lang="pt">Os Condenados 2</title>

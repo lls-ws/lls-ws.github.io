@@ -1,9 +1,9 @@
-IPTV-org#A&E Latin America Brazil (720p)#Premium
+IPTV-org#A&E Latin America Brazil (720p)#Diversos
 IPTV-org#AMC Latin America Brazil (720p)#OFF
-IPTV-org#History (Brazil) (720p)#Premium
-IPTV-org#History 2 Latin America Brazil (720p)#Premium
-IPTV-org#Lifetime Latin America Brazil (720p)#Premium
-IPTV-org#MyTime Movie Network (Brazil) (720p)#Premium
+IPTV-org#History (Brazil) (720p)#OFF
+IPTV-org#History 2 Latin America Brazil (720p)#OFF
+IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
+IPTV-org#MyTime Movie Network (Brazil) (720p)#Romance
 IPTV-org#Pluto TV Cine Comedia Romantica#Pluto
 IPTV-org#Pluto TV Cine Crime#Pluto
 IPTV-org#Pluto TV Cine Inspiracao#Pluto
@@ -17,9 +17,9 @@ IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
-IPTV-org#TLC Latin America Brazil (720p)#Premium
+IPTV-org#TLC Latin America Brazil (720p)#Diversos
 LG#161 Sony One Emoções#Sony
-LG#900 Dark Matter TV Brazil#Premium
+LG#900 Dark Matter TV Brazil#Suspense
 LG#901 Pluto TV Cine Sucessos#Pluto
 LG#902 Pluto TV Filmes Ação#Pluto
 LG#903 Pluto TV Cine Comédia#Pluto
@@ -36,11 +36,11 @@ LG#918 Runtime Romance#Runtime
 LG#919 Runtime Familia#Runtime
 LG#920 Runtime Comédia#Runtime
 LG#921 Runtime Ação#Runtime
-LG#923 Sessao Trash#Premium
+LG#923 Sessao Trash#Suspense
 LG#924 Cindie TV#Premium
 LG#940 Sony One Cinema#Sony
 Movieark#Ação Total TV#Premium
-Movieark#Booh!#Premium
+Movieark#Booh!#Suspense
 Movieark#Cine Familia#Premium
 Movieark#Film Plus#Film Plus
 Movieark#Film Plus Action#Film Plus
@@ -50,10 +50,10 @@ Movieark#Filmelier TV#Filmelier
 Movieark#Filmelier TV Esperança#Filmelier
 Movieark#Filmelier TV Paixão#Filmelier
 Movieark#Filmelier TV Vida Real#Filmelier
-Movieark#Medo TV#Premium
+Movieark#Medo TV#Suspense
 Movieark#Netmovies#Premium
-Movieark#Romance Channel#Premium
-Movieark#Spark TV Luz E Amor#Premium
+Movieark#Romance Channel#Romance
+Movieark#Spark TV Luz E Amor#Romance
 Redeitv#TOP MIX TV CANAL 4 FILMES#Premium
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
