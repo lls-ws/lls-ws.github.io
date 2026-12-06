@@ -1,125 +1,56 @@
 === Verificando canais ativos (incluindo OFF) [roku] ===
 [001/046] Testando: IPTV-org#AMC Latin America Brazil (720p) -> [FALHA: TIMEOUT / SEM RESPOSTA]
-[002/046] Testando: IPTV-org#Pluto TV Cine Crime        -> tr: write error: Broken pipe
-[OK]
-[003/046] Testando: IPTV-org#Pluto TV Cine Inspiracao   -> tr: write error: Broken pipe
-[OK]
-[004/046] Testando: IPTV-org#Pluto TV Filmes Aventura   -> tr: write error: Broken pipe
-[OK]
+[002/046] Testando: IPTV-org#Pluto TV Cine Crime        -> [OK]
+[003/046] Testando: IPTV-org#Pluto TV Cine Inspiracao   -> [OK]
+[004/046] Testando: IPTV-org#Pluto TV Filmes Aventura   -> [OK]
 [005/046] Testando: IPTV-org#Pluto TV Filmes de Luta    -> [OK]
-[006/046] Testando: IPTV-org#Pluto TV Terror Trash      -> tr: write error: Broken pipe
-[OK]
+[006/046] Testando: IPTV-org#Pluto TV Terror Trash      -> [OK]
 [007/046] Testando: IPTV-org#Sony Channel (Brazil) (720p) -> [OK]
 [008/046] Testando: IPTV-org#Telecine Cult              -> [OK]
 [009/046] Testando: IPTV-org#Telecine Fun               -> [OK]
 [010/046] Testando: IPTV-org#Telecine Premium           -> [OK]
 [011/046] Testando: IPTV-org#Telecine Touch             -> [OK]
-[012/046] Testando: LG#900 Dark Matter TV Brazil        -> tr: write error: Broken pipe
-[OK]
+[012/046] Testando: LG#900 Dark Matter TV Brazil        -> [OK]
 [013/046] Testando: LG#901 Pluto TV Cine Sucessos       -> [OK]
-[014/046] Testando: LG#902 Pluto TV Filmes Ação       -> tr: write error: Broken pipe
-[OK]
-[015/046] Testando: LG#903 Pluto TV Cine Comédia       -> tr: write error: Broken pipe
-[OK]
+[014/046] Testando: LG#902 Pluto TV Filmes Ação       -> [OK]
+[015/046] Testando: LG#903 Pluto TV Cine Comédia       -> [OK]
 [016/046] Testando: LG#904 Pluto TV Cine Drama          -> [OK]
 [017/046] Testando: LG#905 Pluto TV Cine Terror         -> [OK]
 [018/046] Testando: LG#906 Filmes Suspense              -> [OK]
 [019/046] Testando: LG#908 Pluto TV Cine Clássicos     -> [OK]
-[020/046] Testando: LG#912 Pluto TV Ficção Científica -> tr: write error: Broken pipe
-[OK]
+[020/046] Testando: LG#912 Pluto TV Ficção Científica -> [OK]
 [021/046] Testando: LG#913 Pluto TV Cine Família       -> [OK]
-[022/046] Testando: LG#915 Runtime                      -> tr: write error: Broken pipe
-[OK]
-[023/046] Testando: LG#916 CinEspanto                   -> tr: write error: Broken pipe
-[OK]
+[022/046] Testando: LG#915 Runtime                      -> [OK]
+[023/046] Testando: LG#916 CinEspanto                   -> [OK]
 [024/046] Testando: LG#917 Runtime Crime                -> [OK]
-[025/046] Testando: LG#919 Runtime Familia              -> tr: write error: Broken pipe
-[OK]
+[025/046] Testando: LG#919 Runtime Familia              -> [OK]
 [026/046] Testando: LG#920 Runtime Comédia             -> [OK]
-[027/046] Testando: LG#921 Runtime Ação               -> tr: write error: Broken pipe
-[OK]
+[027/046] Testando: LG#921 Runtime Ação               -> [OK]
 [028/046] Testando: LG#923 Sessao Trash                 -> [OK]
 [029/046] Testando: LG#924 Cindie TV                    -> [OK]
 [030/046] Testando: LG#940 Sony One Cinema              -> [OK]
-[031/046] Testando: Movieark#Ação Total TV            -> tr: write error: Broken pipe
-[OK]
-[032/046] Testando: Movieark#Booh!                      -> tr: write error: Broken pipe
-[OK]
-[033/046] Testando: Movieark#Cine Familia               -> tr: write error: Broken pipe
-[OK]
+[031/046] Testando: Movieark#Ação Total TV            -> [OK]
+[032/046] Testando: Movieark#Booh!                      -> [OK]
+[033/046] Testando: Movieark#Cine Familia               -> [OK]
 [034/046] Testando: Movieark#Film Plus                  -> [OK]
 [035/046] Testando: Movieark#Film Plus Action           -> [OK]
 [036/046] Testando: Movieark#Film Plus Emotion          -> [OK]
-[037/046] Testando: Movieark#Film Plus Family           -> tr: write error: Broken pipe
-[OK]
+[037/046] Testando: Movieark#Film Plus Family           -> [OK]
 [038/046] Testando: Movieark#Filmelier TV               -> [OK]
 [039/046] Testando: Movieark#Filmelier TV Esperança    -> [OK]
 [040/046] Testando: Movieark#Filmelier TV Vida Real     -> [OK]
 [041/046] Testando: Movieark#Medo TV                    -> [OK]
 [042/046] Testando: Movieark#Netmovies                  -> [OK]
-[043/046] Testando: Redeitv#TOP MIX TV CANAL 4 FILMES   -> tr: write error: Broken pipe
-[OK]
-[044/046] Testando: SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL) -> tr: write error: Broken pipe
-[OK]
+[043/046] Testando: Redeitv#TOP MIX TV CANAL 4 FILMES   -> [OK]
+[044/046] Testando: SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL) -> [OK]
 [045/046] Testando: SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL) -> [OK]
 [046/046] Testando: SamsungTVPlus#2732 Moviesphere (BR) -> [OK]
 Resumo [roku]: 46 testados | 1 com problema
-=== 1. Detectando novos canais para news-channels.log ===
-Nenhum canal inédito encontrado nesta verificação.
-=== 2. Atualizando arquivos de favoritos [default] ===
-=== 3. Herdando logos de canais semelhantes [default] ===
-Total de logos preenchidos por semelhança: 0
-Arquivos sincronizados [default]:
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-urls.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-groups.txt
-  184 total
-=== 2. Atualizando arquivos de favoritos [roku] ===
-=== 3. Herdando logos de canais semelhantes [roku] ===
-Total de logos preenchidos por semelhança: 0
-Arquivos sincronizados [roku]:
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-ids-roku.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-logos-roku.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-urls-roku.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-groups-roku.txt
-  184 total
-=== 2. Atualizando arquivos de favoritos [samsung] ===
-=== 3. Herdando logos de canais semelhantes [samsung] ===
-Total de logos preenchidos por semelhança: 0
-Arquivos sincronizados [samsung]:
-   60 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-ids-samsung.txt
-   60 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-logos-samsung.txt
-   60 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-urls-samsung.txt
-   60 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-groups-samsung.txt
-  240 total
-=== Gerando playlist final [default]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/LLS_TV.m3u ===
-Playlist gerada com sucesso! Total de canais: 36
-Limpando tags, números e palavras configuradas em clean-words.txt [default]...
-Formatando nomes configurados em format-names.txt [default]...
-Ordenando playlist por prioridade de grupos (groups-map-order.txt) [default]...
-Playlist ordenada com sucesso! (36 canais organizados)
-=== Gerando playlist final [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/LLS_TV-roku.m3u ===
-Playlist gerada com sucesso! Total de canais: 45
-Limpando tags, números e palavras configuradas em clean-words.txt [roku]...
-Formatando nomes configurados em format-names.txt [roku]...
-Ordenando playlist por prioridade de grupos (groups-map-order-roku.txt) [roku]...
-Playlist ordenada com sucesso! (45 canais organizados)
-=== Gerando playlist final [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/LLS_TV-samsung.m3u ===
-Playlist gerada com sucesso! Total de canais: 57
-Limpando tags, números e palavras configuradas em clean-words.txt [samsung]...
-Formatando nomes configurados em format-names.txt [samsung]...
-Ordenando playlist por prioridade de grupos (groups-map-order-samsung.txt) [samsung]...
-Playlist ordenada com sucesso! (57 canais organizados)
-Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
-Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 43)
-Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (36 total | 22 com EPG | 14 sem EPG)
-EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (33 canais | 808 programas)
-EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (43 canais | 1158 programas)
 Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/broken-links-roku.log
 
 === Verificando canais ativos (incluindo OFF) [samsung] ===
-[001/060] Testando: IPTV-org#A&E Latin America Brazil (720p) -> [OK]
+[001/060] Testando: IPTV-org#A&E Latin America Brazil (720p) -> tr: write error: Broken pipe
+[OK]
 [002/060] Testando: IPTV-org#AMC Latin America Brazil (720p) -> [FALHA: TIMEOUT / SEM RESPOSTA]
 [003/060] Testando: IPTV-org#History (Brazil) (720p)    -> [FALHA: TIMEOUT / SEM RESPOSTA]
 [004/060] Testando: IPTV-org#History 2 Latin America Brazil (720p) -> [FALHA: TIMEOUT / SEM RESPOSTA]
@@ -127,31 +58,27 @@ Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/lo
 [006/060] Testando: IPTV-org#MyTime Movie Network (Brazil) (720p) -> [OK]
 [007/060] Testando: IPTV-org#Pluto TV Cine Comedia Romantica -> [OK]
 [008/060] Testando: IPTV-org#Pluto TV Cine Romance      -> [OK]
-[009/060] Testando: IPTV-org#Telecine Action (1080p)    -> [OK]
-[010/060] Testando: IPTV-org#TLC Latin America Brazil (720p) -> [OK]
-[011/060] Testando: LG#918 Runtime Romance              -> [OK]
-[012/060] Testando: Movieark#Filmelier TV Paixão       -> tr: write error: Broken pipe
+[009/060] Testando: IPTV-org#Telecine Action (1080p)    -> tr: write error: Broken pipe
 [OK]
+[010/060] Testando: IPTV-org#TLC Latin America Brazil (720p) -> tr: write error: Broken pipe
+[OK]
+[011/060] Testando: LG#918 Runtime Romance              -> [OK]
+[012/060] Testando: Movieark#Filmelier TV Paixão       -> [OK]
 [013/060] Testando: Movieark#Romance Channel            -> [OK]
 [014/060] Testando: Movieark#Spark TV Luz E Amor        -> [FALHA: HTTP 400]
-[015/060] Testando: IPTV-org#Pluto TV Cine Crime        -> tr: write error: Broken pipe
-[OK]
+[015/060] Testando: IPTV-org#Pluto TV Cine Crime        -> [OK]
 [016/060] Testando: IPTV-org#Pluto TV Cine Inspiracao   -> [OK]
-[017/060] Testando: IPTV-org#Pluto TV Filmes Aventura   -> tr: write error: Broken pipe
-[OK]
+[017/060] Testando: IPTV-org#Pluto TV Filmes Aventura   -> [OK]
 [018/060] Testando: IPTV-org#Pluto TV Filmes de Luta    -> [OK]
 [019/060] Testando: IPTV-org#Pluto TV Terror Trash      -> [OK]
 [020/060] Testando: IPTV-org#Sony Channel (Brazil) (720p) -> [OK]
 [021/060] Testando: IPTV-org#Telecine Cult              -> [OK]
-[022/060] Testando: IPTV-org#Telecine Fun               -> tr: write error: Broken pipe
-[OK]
-[023/060] Testando: IPTV-org#Telecine Premium           -> tr: write error: Broken pipe
-[OK]
+[022/060] Testando: IPTV-org#Telecine Fun               -> [OK]
+[023/060] Testando: IPTV-org#Telecine Premium           -> [OK]
 [024/060] Testando: IPTV-org#Telecine Touch             -> [OK]
 [025/060] Testando: LG#161 Sony One Emoções           -> [OK]
 [026/060] Testando: LG#900 Dark Matter TV Brazil        -> [OK]
-[027/060] Testando: LG#901 Pluto TV Cine Sucessos       -> tr: write error: Broken pipe
-[OK]
+[027/060] Testando: LG#901 Pluto TV Cine Sucessos       -> [OK]
 [028/060] Testando: LG#902 Pluto TV Filmes Ação       -> [OK]
 [029/060] Testando: LG#903 Pluto TV Cine Comédia       -> [OK]
 [030/060] Testando: LG#904 Pluto TV Cine Drama          -> [OK]
@@ -163,11 +90,9 @@ Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/lo
 [036/060] Testando: LG#915 Runtime                      -> [OK]
 [037/060] Testando: LG#916 CinEspanto                   -> [OK]
 [038/060] Testando: LG#917 Runtime Crime                -> [OK]
-[039/060] Testando: LG#919 Runtime Familia              -> tr: write error: Broken pipe
-[OK]
+[039/060] Testando: LG#919 Runtime Familia              -> [OK]
 [040/060] Testando: LG#920 Runtime Comédia             -> [OK]
-[041/060] Testando: LG#921 Runtime Ação               -> tr: write error: Broken pipe
-[OK]
+[041/060] Testando: LG#921 Runtime Ação               -> [OK]
 [042/060] Testando: LG#923 Sessao Trash                 -> [OK]
 [043/060] Testando: LG#924 Cindie TV                    -> [OK]
 [044/060] Testando: LG#940 Sony One Cinema              -> [OK]
@@ -176,23 +101,20 @@ Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/lo
 [047/060] Testando: Movieark#Cine Familia               -> [OK]
 [048/060] Testando: Movieark#Film Plus                  -> [OK]
 [049/060] Testando: Movieark#Film Plus Action           -> [OK]
-[050/060] Testando: Movieark#Film Plus Emotion          -> tr: write error: Broken pipe
-[OK]
-[051/060] Testando: Movieark#Film Plus Family           -> tr: write error: Broken pipe
-[OK]
+[050/060] Testando: Movieark#Film Plus Emotion          -> [OK]
+[051/060] Testando: Movieark#Film Plus Family           -> [OK]
 [052/060] Testando: Movieark#Filmelier TV               -> [OK]
 [053/060] Testando: Movieark#Filmelier TV Esperança    -> [OK]
 [054/060] Testando: Movieark#Filmelier TV Vida Real     -> [OK]
-[055/060] Testando: Movieark#Medo TV                    -> tr: write error: Broken pipe
-[OK]
+[055/060] Testando: Movieark#Medo TV                    -> [OK]
 [056/060] Testando: Movieark#Netmovies                  -> [OK]
 [057/060] Testando: Redeitv#TOP MIX TV CANAL 4 FILMES   -> [OK]
-[058/060] Testando: SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL) -> tr: write error: Broken pipe
-[OK]
+[058/060] Testando: SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL) -> [OK]
 [059/060] Testando: SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL) -> [OK]
-[060/060] Testando: SamsungTVPlus#2732 Moviesphere (BR) -> tr: write error: Broken pipe
-[OK]
+[060/060] Testando: SamsungTVPlus#2732 Moviesphere (BR) -> [OK]
 Resumo [samsung]: 60 testados | 4 com problema
+Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/broken-links-samsung.log
+
 === 1. Detectando novos canais para news-channels.log ===
 Nenhum canal inédito encontrado nesta verificação.
 === 2. Atualizando arquivos de favoritos [default] ===
@@ -245,5 +167,3 @@ Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io
 Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (36 total | 22 com EPG | 14 sem EPG)
 EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (33 canais | 808 programas)
 EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (43 canais | 1158 programas)
-Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/broken-links-samsung.log
-
