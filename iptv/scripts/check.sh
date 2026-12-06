@@ -58,7 +58,7 @@ verificar_perfil() {
         printf "[%03d/%03d] Testando: %-35s -> " "${TOTAL}" "${TOTAL_CANAIS}" "${CHAVE_ORIGEM}"
 
         local RESP_TMP=$(mktemp)
-        local INFO=$(curl -s -L --connect-timeout 10 --max-time 18 -A "${USER_AGENT}" -w "%{http_code}|%{content_type}" -o "${RESP_TMP}" "${URL}" 2>/dev/null)
+        local INFO=$(curl -g -s -L --connect-timeout 10 --max-time 18 -A "${USER_AGENT}" -w "%{http_code}|%{content_type}" -o "${RESP_TMP}" "${URL}" 2>/dev/null)
         local HTTP_CODE="${INFO%%|*}"
         local CONTENT_TYPE="${INFO#*|}"
         local PRIMEIRA_LINHA=$(head -c 64 "${RESP_TMP}" | tr -d '\0\r' | head -n 1)
@@ -118,6 +118,12 @@ verificar_perfil() {
 
     [ -f "${MOVE_OFF_PY}" ] && python3 "${MOVE_OFF_PY}" "${NOME_PERFIL}" "${BROKEN_LOG}" "${OK_TMP}" "${GROUPS_MAP_FILE}"
     rm -f "${QUEBRADOS_TMP}" "${OK_TMP}"
+    
+    if [ "${NOME_PERFIL}" != "default" ] && [ -f "${BASE_DIR}/scripts/favorites.sh" ] && [ -f "${BASE_DIR}/scripts/playlist.sh" ]; then
+        bash "${BASE_DIR}/scripts/favorites.sh"
+        bash "${BASE_DIR}/scripts/playlist.sh"
+    fi
+    
     echo "Relatório salvo em: ${BROKEN_LOG}"
     echo ""
 }
