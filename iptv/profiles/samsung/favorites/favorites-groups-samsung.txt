@@ -1,5 +1,6 @@
 IPTV-org#A&E Latin America Brazil (720p)#Premium
 IPTV-org#AMC Latin America Brazil (720p)#Premium
+IPTV-org#MyTime Movie Network (Brazil) (720p)#Romance
 IPTV-org#Pluto TV Cine Comedia Romantica#Pluto
 IPTV-org#Pluto TV Cine Crime#Pluto
 IPTV-org#Pluto TV Cine Inspiracao#Pluto
@@ -8,12 +9,12 @@ IPTV-org#Pluto TV Filmes Aventura#Pluto
 IPTV-org#Pluto TV Filmes de Luta#Pluto
 IPTV-org#Pluto TV Terror Trash#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
-IPTV-org#Studio Universal Latin America Brazil (720p)#Premium
 IPTV-org#Telecine Action (1080p)#Telecine
 IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
+IPTV-org#TLC Latin America Brazil (720p)#Premium
 LG#161 Sony One Emoções#Sony
 LG#900 Dark Matter TV Brazil#Suspense
 LG#901 Pluto TV Cine Sucessos#Pluto

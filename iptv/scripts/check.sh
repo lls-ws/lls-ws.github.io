@@ -1,7 +1,6 @@
 #!/bin/bash
 # Etapa Extra: Verificação de links quebrados e codecs (Roku H.264 + AAC)
-# Testa todos os canais ativos em favorites-channels (incluindo os do grupo OFF)
-# Uso: bash scripts/check.sh [profile_name]
+# Uso: bash scripts/check.sh [profile_name | provider_name | providers]
 
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE}")/.." && pwd)"
 CONFIG_DIR="${BASE_DIR}/config"
@@ -9,9 +8,11 @@ FAV_DIR="${BASE_DIR}/favorites"
 LOG_DIR="${BASE_DIR}/log"
 PROFILES_DIR="${BASE_DIR}/profiles"
 PROFILES_TXT="${PROFILES_DIR}/profiles.txt"
+PROVIDER_CHECK_TXT="${CONFIG_DIR}/provider-check.txt"
 MOVE_OFF_PY="${BASE_DIR}/scripts/move-off.py"
+CHECK_PROV_PY="${BASE_DIR}/scripts/check-provider.py"
 
-TARGET_PROFILE="${1:-}"
+TARGET_ARG="${1:-}"
 HAS_FFPROBE=0
 command -v ffprobe >/dev/null 2>&1 && HAS_FFPROBE=1
 
@@ -32,34 +33,17 @@ verificar_perfil() {
     fi
 
     echo "=== Verificando canais ativos (incluindo OFF) [${NOME_PERFIL}] ==="
-
     local QUEBRADOS_TMP=$(mktemp)
     local OK_TMP=$(mktemp)
     local LISTA_TMP=$(mktemp)
     local TOTAL=0
     local FALHAS=0
 
-    # Cruza favorites-channels (ativos sem #) com favorites-urls e favorites-groups
     awk -F'#' '
-        idx == 1 {
-            gsub(/\r/, "", $0)
-            if ($0 == "" || $0 ~ /^[[:space:]]*#/) next
-            chave = $1 "#" $2
-            url = substr($0, length(chave "#") + 1)
-            urls[chave] = url
-            next
-        }
-        idx == 2 {
-            gsub(/\r/, "", $0)
-            if ($0 == "" || $0 ~ /^[[:space:]]*#/) next
-            chave = $1 "#" $2
-            grupos[chave] = $3
-            next
-        }
+        idx == 1 { gsub(/\r/, "", $0); if ($0 == "" || $0 ~ /^[[:space:]]*#/) next; chave = $1 "#" $2; urls[chave] = substr($0, length(chave "#") + 1); next }
+        idx == 2 { gsub(/\r/, "", $0); if ($0 == "" || $0 ~ /^[[:space:]]*#/) next; grupos[$1 "#" $2] = $3; next }
         idx == 3 {
-            gsub(/\r/, "", $0)
-            if ($0 == "" || $0 ~ /^[[:space:]]*#/) next
-            chave = $1 "#" $2
+            gsub(/\r/, "", $0); if ($0 == "" || $0 ~ /^[[:space:]]*#/) next; chave = $1 "#" $2
             if (chave in urls && urls[chave] ~ /^http/) {
                 grp = (chave in grupos && grupos[chave] != "") ? grupos[chave] : "SEM_GRUPO"
                 print chave "|" grp "|" urls[chave]
@@ -101,7 +85,6 @@ verificar_perfil() {
                 local OTHER_VIDEO=$(echo "${STREAMS_INFO}" | awk '$2=="video" && $1!="h264" {print $1; exit}')
                 local HAS_AAC=$(echo "${STREAMS_INFO}" | awk '$2=="audio" && $1=="aac" {print 1; exit}')
                 local OTHER_AUDIO=$(echo "${STREAMS_INFO}" | awk '$2=="audio" && $1!="aac" {print $1; exit}')
-
                 if [ -z "${HAS_H264}" ]; then
                     IS_VALID=0; MOTIVO="VÍDEO INCOMPATÍVEL ROKU (${OTHER_VIDEO:-sem vídeo})"
                 elif [ -z "${HAS_AAC}" ]; then
@@ -133,46 +116,38 @@ verificar_perfil() {
         [ "${FALHAS}" -gt 0 ] && cat "${QUEBRADOS_TMP}" || echo "Nenhum problema encontrado!"
     } > "${BROKEN_LOG}"
 
-    if [ -f "${MOVE_OFF_PY}" ]; then
-        python3 "${MOVE_OFF_PY}" "${NOME_PERFIL}" "${BROKEN_LOG}" "${OK_TMP}" "${GROUPS_MAP_FILE}"
-    fi
-
+    [ -f "${MOVE_OFF_PY}" ] && python3 "${MOVE_OFF_PY}" "${NOME_PERFIL}" "${BROKEN_LOG}" "${OK_TMP}" "${GROUPS_MAP_FILE}"
     rm -f "${QUEBRADOS_TMP}" "${OK_TMP}"
     echo "Relatório salvo em: ${BROKEN_LOG}"
     echo ""
 }
 
-executar_para() {
+executar_perfil() {
     local P="$1"
     if [ "${P}" == "default" ]; then
-        verificar_perfil "default" \
-            "${FAV_DIR}/favorites-channels.txt" \
-            "${FAV_DIR}/favorites-urls.txt" \
-            "${FAV_DIR}/favorites-groups.txt" \
-            "${LOG_DIR}/broken-links.log" \
-            "${CONFIG_DIR}/groups-map.txt"
+        verificar_perfil "default" "${FAV_DIR}/favorites-channels.txt" "${FAV_DIR}/favorites-urls.txt" "${FAV_DIR}/favorites-groups.txt" "${LOG_DIR}/broken-links.log" "${CONFIG_DIR}/groups-map.txt"
     else
         local GMAP="${CONFIG_DIR}/groups-map.txt"
         [ -f "${PROFILES_DIR}/${P}/config/groups-map-${P}.txt" ] && GMAP="${PROFILES_DIR}/${P}/config/groups-map-${P}.txt"
-        verificar_perfil "${P}" \
-            "${PROFILES_DIR}/${P}/favorites/favorites-channels-${P}.txt" \
-            "${PROFILES_DIR}/${P}/favorites/favorites-urls-${P}.txt" \
-            "${PROFILES_DIR}/${P}/favorites/favorites-groups-${P}.txt" \
-            "${LOG_DIR}/broken-links-${P}.log" \
-            "${GMAP}"
+        verificar_perfil "${P}" "${PROFILES_DIR}/${P}/favorites/favorites-channels-${P}.txt" "${PROFILES_DIR}/${P}/favorites/favorites-urls-${P}.txt" "${PROFILES_DIR}/${P}/favorites/favorites-groups-${P}.txt" "${LOG_DIR}/broken-links-${P}.log" "${GMAP}"
     fi
 }
 
-if [ -n "${TARGET_PROFILE}" ]; then
-    executar_para "${TARGET_PROFILE}"
+if [ -n "${TARGET_ARG}" ]; then
+    if [ "${TARGET_ARG}" == "providers" ] || grep -qxF "${TARGET_ARG}" "${PROVIDER_CHECK_TXT}" 2>/dev/null; then
+        python3 "${CHECK_PROV_PY}" "${TARGET_ARG}"
+    else
+        executar_perfil "${TARGET_ARG}"
+    fi
     exit 0
 fi
 
-executar_para "default"
+executar_perfil "default"
 if [ -f "${PROFILES_TXT}" ]; then
     while IFS= read -r line || [ -n "$line" ]; do
         prof=$(echo "${line}" | tr -d '\r' | xargs)
         [ -z "${prof}" ] || [[ "${prof}" == \#* ]] && continue
-        executar_para "${prof}"
+        executar_perfil "${prof}"
     done < "${PROFILES_TXT}"
 fi
+[ -f "${CHECK_PROV_PY}" ] && python3 "${CHECK_PROV_PY}"

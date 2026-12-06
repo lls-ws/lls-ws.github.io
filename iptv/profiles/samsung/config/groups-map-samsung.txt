@@ -5,6 +5,6 @@ Adrenalina#Adrenalina
 Film Plus#Film Plus
 Runtime#Runtime|CinEspanto
 Pluto#Pluto|Filmes Suspense
-Premium#Cindie|Moviesphere|Netmovies|Ação Total|Cine Familia|TOP MIX|AMC|Studio Universal|A&E
+Premium#Cindie|Moviesphere|Netmovies|Ação Total|Cine Familia|TOP MIX|AMC|TLC|A&E
 Suspense#Booh!|Medo|Dark Matter|Sessao Trash
-Romance#Romance|Spark
+Romance#Romance|Spark|MyTime

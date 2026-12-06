@@ -1,0 +1,294 @@
+==========================================================
+Provedor: IPTV-org | Verificação em: 06/12/2026 às 02:24:13
+Total testado: 388 | ON (salvos): 243 | OFF (omitidos): 145
+==========================================================
+IPTV-org#AgroBrasil TV (720p) [Not 24/7]  |  Grupo: [OFF] (orig: Outdoor)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
+IPTV-org#AgroCanal (720p)  |  Grupo: [OFF] (orig: Education;Outdoor)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/AGROCANALHD/index.m3u8
+IPTV-org#AgroMais (720p)  |  Grupo: [OFF] (orig: News)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/agromais/index.m3u8
+IPTV-org#Alpha Channel (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
+IPTV-org#AMC Latin America Brazil (720p)  |  Grupo: [OFF] (orig: Movies)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/AMCHD/index.m3u8
+IPTV-org#Arte 1 (720p)  |  Grupo: [OFF] (orig: Culture)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/ARTE1/index.m3u8
+IPTV-org#AXN (Brazil) (720p)  |  Grupo: [OFF] (orig: Movies)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/AXN/index.m3u8
+IPTV-org#Band (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://170.84.165.204/BAND_HD/index.m3u8
+IPTV-org#Band Sports (1080p)  |  Grupo: [OFF] (orig: Sports)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
+IPTV-org#BandNews (1080p)  |  Grupo: [OFF] (orig: News)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
+IPTV-org#Boas Novas (1080p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
+IPTV-org#Box Kids TV (720p)  |  Grupo: [OFF] (orig: Kids)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/BOXKIDSHD/index.m3u8
+IPTV-org#BR8 TV  |  Grupo: [OFF] (orig: News)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8
+IPTV-org#Cabo Frio TV (720p)  |  Grupo: [OFF] (orig: Entertainment)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
+IPTV-org#Canal do Boi (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/CANAL_DO_BOI/index.m3u8
+IPTV-org#Canal do Criador (1080p)  |  Grupo: [OFF] (orig: Outdoor)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
+IPTV-org#Canal do Inter (720p) [Not 24/7]  |  Grupo: [OFF] (orig: Sports)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://video01.soultv.com.br/internacional/internacional/playlist.m3u8
+IPTV-org#Canal Educacao (720p)  |  Grupo: [OFF] (orig: Education)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/CANAL_EDUCACAO/index.m3u8
+IPTV-org#Canal Futura (720p)  |  Grupo: [OFF] (orig: Education)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/FUTURA/index.m3u8
+IPTV-org#Canal Gov (720p)  |  Grupo: [OFF] (orig: Legislative)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/TV_BRASIL_2/index.m3u8
+IPTV-org#Canal Libras (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
+IPTV-org#Canal Ricos (480p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
+IPTV-org#Canal Rural (720p)  |  Grupo: [OFF] (orig: Outdoor)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/CANALRURALHD/index.m3u8
+IPTV-org#Canal Saude  |  Grupo: [OFF] (orig: Education;Lifestyle)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
+IPTV-org#CNN Brasil (1080p)  |  Grupo: [OFF] (orig: News)  |  Erro: VÍDEO INCOMPATÍVEL ROKU (['hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc'])
+    URL: https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
+IPTV-org#COM Brasil (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: VÍDEO INCOMPATÍVEL ROKU (['hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc'])
+    URL: https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
+IPTV-org#Combate (720p)  |  Grupo: [OFF] (orig: Sports)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://143.14.134.107/167/index.m3u8
+IPTV-org#Cultura Para (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://170.84.165.204/CANAL_21_HD/index.m3u8
+IPTV-org#Discovery Kids Latin America Brazil (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: Kids)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
+IPTV-org#Discovery World Brazil (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: Entertainment)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
+IPTV-org#Elemental Channel (1080p)  |  Grupo: [OFF] (orig: Entertainment)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8
+IPTV-org#ESPN 3 (1080p)  |  Grupo: [OFF] (orig: Sports)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://190.83.2.182:8090/ESPN3/index.m3u8
+IPTV-org#Fish TV (1080p)  |  Grupo: [OFF] (orig: Outdoor)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://190.128.214.97:64333/play/a006/index.m3u8
+IPTV-org#Fora Tedio TV (720p)  |  Grupo: [OFF] (orig: Comedy)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
+IPTV-org#Futura (720p)  |  Grupo: [OFF] (orig: Education)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/FUTURAHD/index.m3u8
+IPTV-org#Geekdot (720p)  |  Grupo: [OFF] (orig: Animation)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://stream.ichibantv.com:3764/hybrid/play.m3u8
+IPTV-org#Ghost TV (712p) [Not 24/7]  |  Grupo: [OFF] (orig: Movies)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
+IPTV-org#Gloob (576p)  |  Grupo: [OFF] (orig: Kids)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.235.0.78/Gloob/playlist.m3u8
+IPTV-org#Gloob Web [Not 24/7]  |  Grupo: [OFF] (orig: Kids)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8
+IPTV-org#GNT (1080p)  |  Grupo: [OFF] (orig: News)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.82.202.31/GNT/index.m3u8
+IPTV-org#History 2 Latin America Brazil (720p)  |  Grupo: [OFF] (orig: Documentary)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.114/HISTORY_2/index.m3u8
+IPTV-org#History (Brazil) (720p)  |  Grupo: [OFF] (orig: Documentary)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.114/HISTORY/index.m3u8
+IPTV-org#Jovem Pan News (720p)  |  Grupo: [OFF] (orig: News)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8
+IPTV-org#L!ke (1080p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: VÍDEO INCOMPATÍVEL ROKU (['hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc'])
+    URL: https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
+IPTV-org#Laboral TV (360p)  |  Grupo: [OFF] (orig: Business)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://tv.laboralsst.com.br/hls/stream.m3u8
+IPTV-org#Lifetime Latin America Brazil (720p)  |  Grupo: [OFF] (orig: Entertainment)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/LIFETIME/index.m3u8
+IPTV-org#MCM Pop  |  Grupo: [OFF] (orig: Music)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://176.65.153.78:8201/play/a070/index.m3u8
+IPTV-org#MCM Top (France)  |  Grupo: [OFF] (orig: Music)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://185.228.163.146:8000/play/a00g/index.m3u8
+IPTV-org#MKK Web TV (720p) [Not 24/7]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
+IPTV-org#Music Box Brazil (720p)  |  Grupo: [OFF] (orig: Music)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8
+IPTV-org#N Sports (1080p)  |  Grupo: [OFF] (orig: Sports)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8
+IPTV-org#NickOnline Bob Esponja [Not 24/7]  |  Grupo: [OFF] (orig: Animation;Kids)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://bob.x1colegal.com/hls/stream.m3u8
+IPTV-org#O Dia TV (450p)  |  Grupo: [OFF] (orig: General)  |  Erro: ÁUDIO INCOMPATÍVEL ROKU (['mp3', 'mp3'])
+    URL: https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+IPTV-org#Play TV (Brazil) (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/PLAY_TV/index.m3u8
+IPTV-org#RCTV Brasil  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
+IPTV-org#Record (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://170.84.165.204/Record_HD/index.m3u8
+IPTV-org#Record News (720p)  |  Grupo: [OFF] (orig: News)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/RECORD_NEWS/index.m3u8
+IPTV-org#Record RS (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://playpluspoa-lh.akamaihd.net/i/pp_poa@377864/index_720_av-p.m3u8
+IPTV-org#RecordTV Belem (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://playpluspa-lh.akamaihd.net/i/pp_pa@377468/index_720_av-p.m3u8
+IPTV-org#RecordTV Brasilia (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://playplusbsa-lh.akamaihd.net/i/pp_bsa@377860/index_720_av-p.m3u8
+IPTV-org#RecordTV Goias (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://playplusgoya-lh.akamaihd.net/i/pp_gna@377833/index_720_av-p.m3u8
+IPTV-org#RecordTV Interior SP  |  Grupo: [OFF] (orig: General)  |  Erro: ÁUDIO INCOMPATÍVEL ROKU (['aac_latm', 'aac_latm', 'aac_latm', 'aac_latm', 'aac_latm', 'aac_latm'])
+    URL: http://200.77.176.130:8000/udp/224.0.0.4:49152
+IPTV-org#RecordTV Itapoan (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8
+IPTV-org#RecordTV Rio (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8
+IPTV-org#RecordTV Sao Paulo (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8
+IPTV-org#Red Bull TV BR (1080p)  |  Grupo: [OFF] (orig: Outdoor;Sports)  |  Erro: VÍDEO INCOMPATÍVEL ROKU (['hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc', 'hevc'])
+    URL: https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
+IPTV-org#Rede CNT Rio de Janeiro (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/REDECNTHD/index.m3u8
+IPTV-org#Rede CNT Salvador (576i)  |  Grupo: [OFF] (orig: General)  |  Erro: HTTP 200 (CONTEÚDO INVÁLIDO: text/html; charset=utf-8)
+    URL: http://168.205.87.198:8555/live/1368/123456/150.m3u8
+IPTV-org#Rede Globo (1080p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+IPTV-org#Rede RC (720p) [Not 24/7]  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
+IPTV-org#Rede TV! SD (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/REDE_TV/index.m3u8
+IPTV-org#Rede TV! Mais (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+IPTV-org#Retro Cartoon (720p)  |  Grupo: [OFF] (orig: Classic)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8
+IPTV-org#Santa Cecilia TV (1080p)  |  Grupo: [OFF] (orig: Education)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8
+IPTV-org#SBT Cuiaba (818p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8
+IPTV-org#SBT Interior (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
+IPTV-org#SBT Kids (1080p) [Geo-blocked]  |  Grupo: [OFF] (orig: Kids)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8
+IPTV-org#SBT Nacional (1080p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+IPTV-org#SBT Rondonopolis (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8
+IPTV-org#Sertao TV (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (RemoteDisconnected)
+    URL: http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8
+IPTV-org#SESC TV (1080p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8
+IPTV-org#Show do Milhao (1080p) [Geo-blocked]  |  Grupo: [OFF] (orig: Entertainment)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
+IPTV-org#Sony Channel (Brazil) (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/SONY_CHANNEL/index.m3u8
+IPTV-org#Sony Movies (Brazil) (720p)  |  Grupo: [OFF] (orig: Movies)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/SONY_MOVIES/index.m3u8
+IPTV-org#SporTV 2 (1080p)  |  Grupo: [OFF] (orig: Sports)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://195.178.110.110/sportv2/index.m3u8
+IPTV-org#SporTV 3 (1080p)  |  Grupo: [OFF] (orig: Sports)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://195.178.110.110/sportv3/index.m3u8
+IPTV-org#Studio Universal Latin America Brazil (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ÁUDIO INCOMPATÍVEL ROKU (['mp2', 'ac3', 'mp2', 'mp2', 'ac3', 'mp2'])
+    URL: http://187.102.210.46/universo/index.m3u8
+IPTV-org#Terra Viva (720p)  |  Grupo: [OFF] (orig: Outdoor)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/TERRAVIVA/index.m3u8
+IPTV-org#TikTok Radio Brasil (1080p)  |  Grupo: [OFF] (orig: Music)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
+IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://15.204.246.24:8080/TNTHD/index.m3u8
+IPTV-org#Tooncast Brazil (720p)  |  Grupo: [OFF] (orig: Animation;Kids)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/TOONCAST/index.m3u8
+IPTV-org#Travel Box Brazil (720p)  |  Grupo: [OFF] (orig: Travel)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
+IPTV-org#TV 3 Curitiba (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
+IPTV-org#TV A Folha (720p)  |  Grupo: [OFF] (orig: News)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
+IPTV-org#TV Aparecida (720p)  |  Grupo: [OFF] (orig: Religious)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/TV_APARECIDA_HD/index.m3u8
+IPTV-org#TV Arapuan (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+IPTV-org#TV Assembleia Ceara (720p)  |  Grupo: [OFF] (orig: Legislative)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
+IPTV-org#TV Assembleia Piaui  |  Grupo: [OFF] (orig: Legislative)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
+IPTV-org#like Gecko) Chrome/129.0.0.0 Safari/537.36" group-title="Undefined",TV Bahia (1080i)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
+IPTV-org#TV Birigui (640p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
+IPTV-org#TV Brasil (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/TV_BRASIL/index.m3u8
+IPTV-org#TV CAJUI WEB (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
+IPTV-org#TV Camara 2 (1080p) [Not 24/7]  |  Grupo: [OFF] (orig: Legislative)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stream3.camara.gov.br/tv2/manifest.m3u8
+IPTV-org#TV Camara Salvador (288p) [Not 24/7]  |  Grupo: [OFF] (orig: Legislative)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
+IPTV-org#TV Cancao Nova (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/CANCAO_NOVA/index.m3u8
+IPTV-org#TV Cidade de Petropolis (1080p) [Not 24/7]  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8
+IPTV-org#TV Cultura (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/TV_CULTURA/index.m3u8
+IPTV-org#TV das Artes (360p)  |  Grupo: [OFF] (orig: Culture)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
+IPTV-org#TV Destak (360p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8
+IPTV-org#TV Diario Macapa (1080p) [Not 24/7]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8
+IPTV-org#TV Difusora Leste (1080p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8
+IPTV-org#TV Digital Birigui (640p)  |  Grupo: [OFF] (orig: Entertainment)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
+IPTV-org#TV Empire (720p)  |  Grupo: [OFF] (orig: Entertainment)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
+IPTV-org#TV Encontro das Aguas  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
+IPTV-org#TV Evangelizar (720p)  |  Grupo: [OFF] (orig: Religious)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
+IPTV-org#TV Fronteira (480i)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
+IPTV-org#TV Futuro (1080p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
+IPTV-org#TV Gideoes (1080p) [Not 24/7]  |  Grupo: [OFF] (orig: Religious)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
+IPTV-org#TV Globo Sao Paulo (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://170.84.165.204/Globo_HD/index.m3u8
+IPTV-org#TV Grao Para (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8
+IPTV-org#TV Interlagos (360p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8
+IPTV-org#TV Justica (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/TV_JUSTICA/index.m3u8
+IPTV-org#TV Liberdade (720p) [Not 24/7]  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8
+IPTV-org#TV Mackenzie (480p)  |  Grupo: [OFF] (orig: Education)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
+IPTV-org#TV Natal (1080p)  |  Grupo: [OFF] (orig: Entertainment;General;News)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://185.228.163.146:8000/play/a01y/index.m3u8
+IPTV-org#TV Pantanal MS (360p) [Not 24/7]  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
+IPTV-org#TV Paraense (720p)  |  Grupo: [OFF] (orig: Entertainment;Family;General;News)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u
+IPTV-org#TV Profissao  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8
+IPTV-org#TV Ra Tim Bum (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8
+IPTV-org#TV Senado (Brazil) (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/TV_SENADO/index.m3u8
+IPTV-org#TV Sol Comunidade (480p) [Not 24/7]  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8
+IPTV-org#TV Sul Bahia (320p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
+IPTV-org#TV Sul de Minas (720p)  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8
+IPTV-org#TV Thathi (720p) [Not 24/7]  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8
+IPTV-org#TV UFG (720p) [Not 24/7]  |  Grupo: [OFF] (orig: Education)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
+IPTV-org#TVC-Rio  |  Grupo: [OFF] (orig: General)  |  Erro: ERRO CONEXÃO (HTTPError)
+    URL: https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
+IPTV-org#TVMatic Comedy (720p)  |  Grupo: [OFF] (orig: Comedy)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://cdn.tvmatic.net/comedy.m3u8
+IPTV-org#TVMatic Crafts (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://cdn.tvmatic.net/crafts.m3u8
+IPTV-org#TVMatic Facebook (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://cdn.tvmatic.net/facebook.m3u8
+IPTV-org#TVMatic Fight (720p)  |  Grupo: [OFF] (orig: Sports)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://cdn.tvmatic.net/fight.m3u8
+IPTV-org#TVMatic Funny (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://cdn.tvmatic.net/funny.m3u8
+IPTV-org#TVMatic TikTok (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://cdn.tvmatic.net/tiktok.m3u8
+IPTV-org#UniTV Porto Alegre (480p)  |  Grupo: [OFF] (orig: Education)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://unitvaovivo.ufrgs.br:8080/live.ogg
+IPTV-org#VRT Channel (720p)  |  Grupo: [OFF] (orig: Entertainment)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
+IPTV-org#WooHoo (720p)  |  Grupo: [OFF] (orig: Undefined)  |  Erro: ERRO CONEXÃO (URLError)
+    URL: http://170.83.16.50/WOOHOO/index.m3u8
