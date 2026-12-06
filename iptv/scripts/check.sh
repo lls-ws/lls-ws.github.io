@@ -1,6 +1,6 @@
 #!/bin/bash
 # Etapa Extra: Verificação de links quebrados e codecs (Roku H.264 + AAC)
-# Uso: bash scripts/check.sh [profile_name | provider_name | providers]
+# Uso: bash scripts/check.sh [profile_name | profiles | provider_name | providers]
 
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE}")/.." && pwd)"
 CONFIG_DIR="${BASE_DIR}/config"
@@ -18,6 +18,13 @@ command -v ffprobe >/dev/null 2>&1 && HAS_FFPROBE=1
 
 mkdir -p "${FAV_DIR}" "${LOG_DIR}"
 USER_AGENT="Mozilla/5.0 (SmartHub; SMART-TV; U; Linux/SmartTV) AppleWebKit/537.36"
+
+atualizar_playlists() {
+    if [ -f "${BASE_DIR}/scripts/favorites.sh" ] && [ -f "${BASE_DIR}/scripts/playlist.sh" ]; then
+        bash "${BASE_DIR}/scripts/favorites.sh"
+        bash "${BASE_DIR}/scripts/playlist.sh"
+    fi
+}
 
 verificar_perfil() {
     local NOME_PERFIL="$1"
@@ -61,7 +68,7 @@ verificar_perfil() {
         local INFO=$(curl -g -s -L --connect-timeout 10 --max-time 18 -A "${USER_AGENT}" -w "%{http_code}|%{content_type}" -o "${RESP_TMP}" "${URL}" 2>/dev/null)
         local HTTP_CODE="${INFO%%|*}"
         local CONTENT_TYPE="${INFO#*|}"
-        local PRIMEIRA_LINHA=$(head -c 64 "${RESP_TMP}" | tr -d '\0\r' | head -n 1)
+        local PRIMEIRA_LINHA=$(tr -d '\0\r' < "${RESP_TMP}" | head -c 64 | head -n 1)
         rm -f "${RESP_TMP}"
 
         local IS_VALID=0
@@ -78,7 +85,7 @@ verificar_perfil() {
             [ "${HTTP_CODE}" == "000" ] && MOTIVO="TIMEOUT / SEM RESPOSTA"
         fi
 
-        if [ "${IS_VALID}" -eq 1 ] && [ "${HAS_FFPROBE}" -eq 1 ]; then
+        if [ "${IS_VALID}" -eq 1 ] && [ "${HAS_FFPROBE}" -eq 1 ] && [ "${NOME_PERFIL}" == "roku" ]; then
             local STREAMS_INFO=$(timeout 15 ffprobe -v error -user_agent "${USER_AGENT}" -show_entries stream=codec_name,codec_type -of default=noprint_wrappers=1:nokey=1 "${URL}" 2>/dev/null | paste - - 2>/dev/null)
             if [ -n "${STREAMS_INFO}" ]; then
                 local HAS_H264=$(echo "${STREAMS_INFO}" | awk '$2=="video" && $1=="h264" {print 1; exit}')
@@ -118,12 +125,7 @@ verificar_perfil() {
 
     [ -f "${MOVE_OFF_PY}" ] && python3 "${MOVE_OFF_PY}" "${NOME_PERFIL}" "${BROKEN_LOG}" "${OK_TMP}" "${GROUPS_MAP_FILE}"
     rm -f "${QUEBRADOS_TMP}" "${OK_TMP}"
-    
-    if [ "${NOME_PERFIL}" != "default" ] && [ -f "${BASE_DIR}/scripts/favorites.sh" ] && [ -f "${BASE_DIR}/scripts/playlist.sh" ]; then
-        bash "${BASE_DIR}/scripts/favorites.sh"
-        bash "${BASE_DIR}/scripts/playlist.sh"
-    fi
-    
+
     echo "Relatório salvo em: ${BROKEN_LOG}"
     echo ""
 }
@@ -139,21 +141,30 @@ executar_perfil() {
     fi
 }
 
+executar_todos_perfis() {
+    if [ -f "${PROFILES_TXT}" ]; then
+        while IFS= read -r line || [ -n "$line" ]; do
+            prof=$(echo "${line}" | tr -d '\r' | xargs)
+            [ -z "${prof}" ] || [[ "${prof}" == \#* ]] && continue
+            executar_perfil "${prof}"
+        done < "${PROFILES_TXT}"
+    fi
+}
+
 if [ -n "${TARGET_ARG}" ]; then
     if [ "${TARGET_ARG}" == "providers" ] || grep -qxF "${TARGET_ARG}" "${PROVIDER_CHECK_TXT}" 2>/dev/null; then
         python3 "${CHECK_PROV_PY}" "${TARGET_ARG}"
+    elif [ "${TARGET_ARG}" == "profiles" ]; then
+        executar_todos_perfis
+        atualizar_playlists
     else
         executar_perfil "${TARGET_ARG}"
+        [ "${TARGET_ARG}" != "default" ] && atualizar_playlists
     fi
     exit 0
 fi
 
 executar_perfil "default"
-if [ -f "${PROFILES_TXT}" ]; then
-    while IFS= read -r line || [ -n "$line" ]; do
-        prof=$(echo "${line}" | tr -d '\r' | xargs)
-        [ -z "${prof}" ] || [[ "${prof}" == \#* ]] && continue
-        executar_perfil "${prof}"
-    done < "${PROFILES_TXT}"
-fi
+executar_todos_perfis
+atualizar_playlists
 [ -f "${CHECK_PROV_PY}" ] && python3 "${CHECK_PROV_PY}"
