@@ -1,16 +1,7 @@
-IPTV-org#AXN (Brazil) (720p)#Séries
-IPTV-org#CSI: Miami BR#Séries
-IPTV-org#NCIS (United States)#Séries
-IPTV-org#Pluto TV Aliens#Séries
 IPTV-org#Pluto TV Cine Crime#Suspense
 IPTV-org#Pluto TV Cine Inspiracao#Drama
 IPTV-org#Pluto TV Filmes Aventura#Família
 IPTV-org#Pluto TV Filmes de Luta#Ação
-IPTV-org#Pluto TV Series Acao#Sony
-IPTV-org#Pluto TV Series Comedia#Séries
-IPTV-org#Pluto TV Series Criminais#Séries
-IPTV-org#Pluto TV Series Drama#Séries
-IPTV-org#Pluto TV Series Sci-Fi#Séries
 IPTV-org#Pluto TV Terror Trash#Terror
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Telecine Cult#Clássicos
@@ -18,7 +9,6 @@ IPTV-org#Telecine Fun#Comédia
 IPTV-org#Telecine Premium#Premium
 IPTV-org#Telecine Touch#Drama
 LG#161 Sony One Emoções#Sem EPG
-LG#162 FilmRise Séries Gratuitas#Séries
 LG#900 Dark Matter TV Brazil#Sem EPG
 LG#901 Pluto TV Cine Sucessos#Top
 LG#902 Pluto TV Filmes Ação#Ação
@@ -41,7 +31,6 @@ LG#940 Sony One Cinema#Sem EPG
 Movieark#Ação Total TV#Sem EPG
 Movieark#Booh!#Sem EPG
 Movieark#Cine Familia#Sem EPG
-Movieark#CSI New York#Séries
 Movieark#Film Plus#Sem EPG
 Movieark#Film Plus Action#Sem EPG
 Movieark#Film Plus Emotion#Sem EPG
