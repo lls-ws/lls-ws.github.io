@@ -1714,18 +1714,18 @@ IPTV-org#Pluto TV Cine Crime
 IPTV-org#Pluto TV Cine Inspiracao
 IPTV-org#Pluto TV Filmes Aventura
 IPTV-org#Pluto TV Filmes de Luta
-IPTV-org#Pluto TV Series Acao
-IPTV-org#Pluto TV Series Comedia
-IPTV-org#Pluto TV Series Criminais
-IPTV-org#Pluto TV Series Drama
-IPTV-org#Pluto TV Series Sci-Fi
+#IPTV-org#Pluto TV Series Acao
+#IPTV-org#Pluto TV Series Comedia
+#IPTV-org#Pluto TV Series Criminais
+#IPTV-org#Pluto TV Series Drama
+#IPTV-org#Pluto TV Series Sci-Fi
 IPTV-org#Pluto TV Terror Trash
 IPTV-org#Sony Channel (Brazil) (720p)
 IPTV-org#Telecine Cult
 IPTV-org#Telecine Fun
 IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
-LG#161 Sony One Emoções
+#LG#161 Sony One Emoções
 LG#162 FilmRise Séries Gratuitas
 LG#900 Dark Matter TV Brazil
 LG#901 Pluto TV Cine Sucessos

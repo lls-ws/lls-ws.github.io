@@ -6,18 +6,12 @@ IPTV-org#Pluto TV Cine Crime#https://images.pluto.tv/channels/6479ff764f5ba50008
 IPTV-org#Pluto TV Cine Inspiracao#https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png
 IPTV-org#Pluto TV Filmes Aventura#https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png
 IPTV-org#Pluto TV Filmes de Luta#https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png
-IPTV-org#Pluto TV Series Acao#https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoPNG.png
-IPTV-org#Pluto TV Series Comedia#https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png
-IPTV-org#Pluto TV Series Criminais#https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png
-IPTV-org#Pluto TV Series Drama#https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoPNG.png
-IPTV-org#Pluto TV Series Sci-Fi#https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoPNG.png
 IPTV-org#Pluto TV Terror Trash#https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png
 IPTV-org#Sony Channel (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png
 IPTV-org#Telecine Cult#https://i.imgur.com/6GuHXnr.png
 IPTV-org#Telecine Fun#https://i.imgur.com/MO2Ynki.png
 IPTV-org#Telecine Premium#https://i.imgur.com/uVFgIr8.png
 IPTV-org#Telecine Touch#https://i.imgur.com/Nky0hRo.png
-LG#161 Sony One Emoções#http://img.platform.wurl.dev/channel/1422/lg/01620a/LG-Logo-PNG-100x100_v2.png
 LG#162 FilmRise Séries Gratuitas#https://image.xumo.com/v1/channels/channel/99992531/400x200.png?type=white_cropped
 LG#900 Dark Matter TV Brazil#https://image.xumo.com/v1/channels/channel/99992147/400x200.png?type=white_cropped
 LG#901 Pluto TV Cine Sucessos#https://images.pluto.tv/channels/5f120e94a5714d00074576a1/logoAlt_1785430166268.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png

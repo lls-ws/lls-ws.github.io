@@ -1,5 +1,4 @@
 Premium
-Sony
 Top
 Ação
 Suspense
@@ -9,6 +8,5 @@ Drama
 Família
 Comédia
 Clássicos
-Séries
-Sem EPG
+EPG OFF
 OFF

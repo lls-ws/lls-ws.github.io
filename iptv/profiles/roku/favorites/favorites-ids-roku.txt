@@ -6,18 +6,12 @@ IPTV-org#Pluto TV Cine Crime#PlutoTVCineCrime.us@BR
 IPTV-org#Pluto TV Cine Inspiracao#PlutoTVCineInspiracao.us@BR
 IPTV-org#Pluto TV Filmes Aventura#PlutoTVFilmesAventura.us@BR
 IPTV-org#Pluto TV Filmes de Luta#PlutoTVFilmesdeLuta.us@BR
-IPTV-org#Pluto TV Series Acao#PlutoTVSeriesAcao.us@BR
-IPTV-org#Pluto TV Series Comedia#PlutoTVSeriesComedia.us@BR
-IPTV-org#Pluto TV Series Criminais#PlutoTVSeriesCriminais.us@BR
-IPTV-org#Pluto TV Series Drama#PlutoTVSeriesDrama.us@BR
-IPTV-org#Pluto TV Series Sci-Fi#PlutoTVSeriesSciFi.us@BR
 IPTV-org#Pluto TV Terror Trash#PlutoTVTerrorTrash.us@BR
 IPTV-org#Sony Channel (Brazil) (720p)#SonyChannel.br@SD
 IPTV-org#Telecine Cult#TelecineCult.br@SD
 IPTV-org#Telecine Fun#TelecineFun.br@SD
 IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
-LG#161 Sony One Emoções#SonyOneEmocoes.br@BR
 LG#162 FilmRise Séries Gratuitas#FilmRiseSeriesGratuitas.br@BR
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
 LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR
