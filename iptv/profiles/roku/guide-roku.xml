@@ -113,7 +113,7 @@
     <display-name>Pluto TV Terror Trash</display-name>
     <icon src="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" />
   </channel>
-  <programme start="20261206000000 +0000" stop="20261206025345 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+  <programme start="20261206000000 +0000" stop="20261206090438 +0000" channel="AdrenalinaPuraTV.us@Brazil">
     <title lang="pt">Adrenalina Pura TV</title>
     <sub-title lang="pt">Adrenalina Pura TV</sub-title>
     <desc lang="pt">no info available</desc>
@@ -123,39 +123,6 @@
     <icon src="https://images.pluto.tv/channels/61b790b985706b00072cb797/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206025345 +0000" stop="20261206050737 +0000" channel="AdrenalinaPuraTV.us@Brazil">
-    <title lang="pt">A Última Jornada</title>
-    <sub-title lang="pt">A Última Jornada</sub-title>
-    <desc lang="pt">Uma mãe solteira tenta reconstruir seu vínculo com o filho.</desc>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Adventures</category>
-    <icon src="https://images.pluto.tv/series/6a64865af8b727c1f2bef272/tile_1784972891269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261206050737 +0000" stop="20261206071835 +0000" channel="AdrenalinaPuraTV.us@Brazil">
-    <title lang="pt">Teia de Corrupção</title>
-    <sub-title lang="pt">Teia de Corrupção</sub-title>
-    <desc lang="pt">Liam é um ex-condenado tentando reconquistar o amor e a confiança de sua família.</desc>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Adventures</category>
-    <icon src="https://images.pluto.tv/series/6b0ada72e18db1c7a176416c/tile_1795873395586.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>A14</value>
-    </rating>
-  </programme>
-  <programme start="20261206071835 +0000" stop="20261206090438 +0000" channel="AdrenalinaPuraTV.us@Brazil">
-    <title lang="pt">Resgate em Alta Velocidade</title>
-    <sub-title lang="pt">Resgate em Alta Velocidade</sub-title>
-    <desc lang="pt">Um soldado protege uma jovem com provas contra um cartel em uma missão cheia de ação.</desc>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Adventures</category>
-    <icon src="https://images.pluto.tv/series/6b0ada7680b0f280eed3e8ec/tile_1795873399435.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>A14</value>
     </rating>
   </programme>
   <programme start="20261206090438 +0000" stop="20261206105809 +0000" channel="AdrenalinaPuraTV.us@Brazil">
@@ -307,7 +274,95 @@
       <value>A14</value>
     </rating>
   </programme>
-  <programme start="20261207051019 +0000" stop="20261209233000 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+  <programme start="20261207051019 +0000" stop="20261207071530 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+    <title lang="pt">A Conquista da Sibéria</title>
+    <sub-title lang="pt">A Conquista da Sibéria</sub-title>
+    <desc lang="pt">Um jovem oficial na Sibéria enfrenta amor e perigo em uma conspiração pelo ouro de Yarkand.</desc>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6abb8215e670272c32ee77a2/tile_1790673429990.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207051019 +0000" stop="20261207071530 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+    <title lang="pt">A Conquista da Sibéria</title>
+    <sub-title lang="pt">A Conquista da Sibéria</sub-title>
+    <desc lang="pt">Um jovem oficial na Sibéria enfrenta amor e perigo em uma conspiração pelo ouro de Yarkand.</desc>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6abb8215e670272c32ee77a2/tile_1790673429990.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207071530 +0000" stop="20261207090224 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+    <title lang="pt">Ataque Solar</title>
+    <sub-title lang="pt">Ataque Solar</sub-title>
+    <desc lang="pt">Cientistas lutam para impedir catástrofe causada por explosões solares.</desc>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6ac0ad43ff94431f8b6b644d/tile_1791012243813.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261207071530 +0000" stop="20261207090224 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+    <title lang="pt">Ataque Solar</title>
+    <sub-title lang="pt">Ataque Solar</sub-title>
+    <desc lang="pt">Cientistas lutam para impedir catástrofe causada por explosões solares.</desc>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6ac0ad43ff94431f8b6b644d/tile_1791012243813.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261207090224 +0000" stop="20261207104458 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+    <title lang="pt">O Garoto Formiga 2: A Vingança da Fúria Vermelha</title>
+    <sub-title lang="pt">O Garoto Formiga 2: A Vingança da Fúria Vermelha</sub-title>
+    <desc lang="pt">Antboy desfruta de uma onda de popularidade após derrotar a Pulga, até que um novo inimigo surge.</desc>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6b0e5fb528e76fad5a020531/tile_1796104118475.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261207090224 +0000" stop="20261207104458 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+    <title lang="pt">O Garoto Formiga 2: A Vingança da Fúria Vermelha</title>
+    <sub-title lang="pt">O Garoto Formiga 2: A Vingança da Fúria Vermelha</sub-title>
+    <desc lang="pt">Antboy desfruta de uma onda de popularidade após derrotar a Pulga, até que um novo inimigo surge.</desc>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6b0e5fb528e76fad5a020531/tile_1796104118475.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261207104458 +0000" stop="20261207130328 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+    <title lang="pt">Jungle: Protegendo a Selva</title>
+    <sub-title lang="pt">Jungle: Protegendo a Selva</sub-title>
+    <desc lang="pt">Um militar retorna à reserva de elefantes de seu pai e luta contra uma rede de caçadores ilegais.</desc>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6b05ab56ed0903c8f70e6417/tile_1795533654631.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207104458 +0000" stop="20261207130328 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+    <title lang="pt">Jungle: Protegendo a Selva</title>
+    <sub-title lang="pt">Jungle: Protegendo a Selva</sub-title>
+    <desc lang="pt">Um militar retorna à reserva de elefantes de seu pai e luta contra uma rede de caçadores ilegais.</desc>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6b05ab56ed0903c8f70e6417/tile_1795533654631.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207130328 +0000" stop="20261208233000 +0000" channel="AdrenalinaPuraTV.us@Brazil">
     <title lang="pt">Adrenalina Pura TV</title>
     <sub-title lang="pt">Adrenalina Pura TV</sub-title>
     <desc lang="pt">no info available</desc>
@@ -319,7 +374,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207051019 +0000" stop="20261208233000 +0000" channel="AdrenalinaPuraTV.us@Brazil">
+  <programme start="20261207130328 +0000" stop="20261209233000 +0000" channel="AdrenalinaPuraTV.us@Brazil">
     <title lang="pt">Adrenalina Pura TV</title>
     <sub-title lang="pt">Adrenalina Pura TV</sub-title>
     <desc lang="pt">no info available</desc>
@@ -613,7 +668,7 @@
     </rating>
     <image>https://img.static-ottera.com/prod/run/video/thumbnails/poster/2000x2858/stash_house_thumbnail_7x10_poster_las.jpg</image>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206032900 +0000" channel="CineTerror.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206085800 +0000" channel="CineTerror.us@BR">
     <title lang="pt">Pluto TV Cine Terror</title>
     <sub-title lang="pt">Pluto TV Cine Terror</sub-title>
     <desc lang="pt">no info available</desc>
@@ -623,60 +678,6 @@
     <icon src="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/featuredImage_1779199057176.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206032900 +0000" stop="20261206052600 +0000" channel="CineTerror.us@BR">
-    <title lang="pt">Ecos Do Além</title>
-    <sub-title lang="pt">Ecos Do Além</sub-title>
-    <desc lang="pt">Após ser hipnotizado, Tom (Kevin Bacon) é assombrado por visões aterrorizantes que parecem estar lhe enviando uma mensagem do além</desc>
-    <credits>
-      <actor>Zachary David Cope</actor>
-      <actor>Kevin Bacon</actor>
-      <actor>Kathryn Erbe</actor>
-      <actor>Illeana Douglas</actor>
-      <actor>Kevin Dunn</actor>
-      <actor>Conor O'Farrell</actor>
-      <actor>Lusia Strus</actor>
-      <actor>Stephen Eugene Walker</actor>
-      <actor>Mary Kay Cook</actor>
-      <actor>Larry Neumann Jr.</actor>
-    </credits>
-    <date>19990728</date>
-    <category lang="pt">Horror</category>
-    <category lang="pt">Supernatural Horror</category>
-    <icon src="https://images.pluto.tv/series/62f5098051b268001a98b263/tile_1778017683914.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A16</value>
-    </rating>
-  </programme>
-  <programme start="20261206052600 +0000" stop="20261206072000 +0000" channel="CineTerror.us@BR">
-    <title lang="pt">Por um Corredor Escuro</title>
-    <sub-title lang="pt">Por um Corredor Escuro</sub-title>
-    <desc lang="pt">Cinco adolescentes frágeis ingressam na misteriosa escola para meninas superdotadas. Encantadas pela diretora, descobrem um terrível segredo.</desc>
-    <date>00010101</date>
-    <category lang="pt">Horror</category>
-    <category lang="pt">Supernatural Horror</category>
-    <icon src="https://images.pluto.tv/series/655e5829c347d50013789817/tile_1777488482354.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
-    </rating>
-  </programme>
-  <programme start="20261206072000 +0000" stop="20261206085800 +0000" channel="CineTerror.us@BR">
-    <title lang="pt">O Espantalho</title>
-    <sub-title lang="pt">O Espantalho</sub-title>
-    <desc lang="pt">Amigos presos encontram espantalhos sobrenaturais em uma fazenda isolada.</desc>
-    <date>00010101</date>
-    <category lang="pt">Horror</category>
-    <category lang="pt">Supernatural Horror</category>
-    <icon src="https://images.pluto.tv/series/60a6c3c6129709001336330f/tile_1777588201977.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>14</value>
     </rating>
   </programme>
   <programme start="20261206085800 +0000" stop="20261206103700 +0000" channel="CineTerror.us@BR">
@@ -884,7 +885,109 @@
       <value>A18</value>
     </rating>
   </programme>
-  <programme start="20261207053200 +0000" stop="20261208233000 +0000" channel="CineTerror.us@BR">
+  <programme start="20261207053200 +0000" stop="20261207072500 +0000" channel="CineTerror.us@BR">
+    <title lang="pt">[REC] 4 - Apocalipse</title>
+    <sub-title lang="pt">[REC] 4 - Apocalipse</sub-title>
+    <desc lang="pt">Os sobreviventes de uma estranha epidemia que transforma os humanos em demônios encontram-se a bordo de um navio, onde um médico tenta identificar a origem do surto.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/6a0b61b003fc89878f378fbe/tile_1779130801618.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207053200 +0000" stop="20261207072500 +0000" channel="CineTerror.us@BR">
+    <title lang="pt">[REC] 4 - Apocalipse</title>
+    <sub-title lang="pt">[REC] 4 - Apocalipse</sub-title>
+    <desc lang="pt">Os sobreviventes de uma estranha epidemia que transforma os humanos em demônios encontram-se a bordo de um navio, onde um médico tenta identificar a origem do surto.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/6a0b61b003fc89878f378fbe/tile_1779130801618.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207072500 +0000" stop="20261207090900 +0000" channel="CineTerror.us@BR">
+    <title lang="pt">Predadores Assassinos</title>
+    <sub-title lang="pt">Predadores Assassinos</sub-title>
+    <desc lang="pt">Uma jovem, ao tentar salvar seu pai durante um furacão de categoria 5, se vê presa em uma casa inundada e deve lutar por sua vida contra crocodilos.</desc>
+    <credits>
+      <actor>Kaya Scodelario</actor>
+      <actor>Barry Pepper</actor>
+    </credits>
+    <date>20190712</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/6aa2d9a0b60195e27e792b89/tile_1789057546043.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207072500 +0000" stop="20261207090900 +0000" channel="CineTerror.us@BR">
+    <title lang="pt">Predadores Assassinos</title>
+    <sub-title lang="pt">Predadores Assassinos</sub-title>
+    <desc lang="pt">Uma jovem, ao tentar salvar seu pai durante um furacão de categoria 5, se vê presa em uma casa inundada e deve lutar por sua vida contra crocodilos.</desc>
+    <credits>
+      <actor>Kaya Scodelario</actor>
+      <actor>Barry Pepper</actor>
+    </credits>
+    <date>20190712</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/6aa2d9a0b60195e27e792b89/tile_1789057546043.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207090900 +0000" stop="20261207110700 +0000" channel="CineTerror.us@BR">
+    <title lang="pt">Cemitério Maldito</title>
+    <sub-title lang="pt">Cemitério Maldito</sub-title>
+    <desc lang="pt">Baseado no romance aterrorizante de Stephen King... Ao se mudar para o interior do Maine, a família Creed descobre um antigo cemitério com poderes sinistros. Quando ocorre uma tragédia, uma perigosa sequência de eventos liberta um mal insondável.</desc>
+    <credits>
+      <actor>Amy Seimetz</actor>
+      <actor>John Lithgow</actor>
+      <actor>Jason Clarke</actor>
+    </credits>
+    <date>20190405</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/6aa2c8cd873b1da921ff2d14/tile_1789460641194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207090900 +0000" stop="20261207110700 +0000" channel="CineTerror.us@BR">
+    <title lang="pt">Cemitério Maldito</title>
+    <sub-title lang="pt">Cemitério Maldito</sub-title>
+    <desc lang="pt">Baseado no romance aterrorizante de Stephen King... Ao se mudar para o interior do Maine, a família Creed descobre um antigo cemitério com poderes sinistros. Quando ocorre uma tragédia, uma perigosa sequência de eventos liberta um mal insondável.</desc>
+    <credits>
+      <actor>Amy Seimetz</actor>
+      <actor>John Lithgow</actor>
+      <actor>Jason Clarke</actor>
+    </credits>
+    <date>20190405</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/6aa2c8cd873b1da921ff2d14/tile_1789460641194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207110700 +0000" stop="20261209233000 +0000" channel="CineTerror.us@BR">
     <title lang="pt">Pluto TV Cine Terror</title>
     <sub-title lang="pt">Pluto TV Cine Terror</sub-title>
     <desc lang="pt">no info available</desc>
@@ -896,7 +999,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207053200 +0000" stop="20261209233000 +0000" channel="CineTerror.us@BR">
+  <programme start="20261207110700 +0000" stop="20261208233000 +0000" channel="CineTerror.us@BR">
     <title lang="pt">Pluto TV Cine Terror</title>
     <sub-title lang="pt">Pluto TV Cine Terror</sub-title>
     <desc lang="pt">no info available</desc>
@@ -908,7 +1011,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261208233000 +0000" channel="FilmelierTV.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206090005 +0000" channel="FilmelierTV.us@BR">
     <title lang="pt">Filmelier TV</title>
     <sub-title lang="pt">Filmelier TV</sub-title>
     <desc lang="pt">no info available</desc>
@@ -920,6 +1023,87 @@
       <value>no rating</value>
     </rating>
   </programme>
+  <programme start="20261206090005 +0000" stop="20261206110902 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">Faça Um Desejo!</title>
+    <sub-title lang="pt">Faça Um Desejo!</sub-title>
+    <desc lang="pt">Quatro crianças descobrem uma criatura mágica que concede desejos em uma viagem à praia.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6a9122bf6d05845d5961b74a/tile_1787896513728.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20261206110902 +0000" stop="20261206131541 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">Anton: Laços de Amizade</title>
+    <sub-title lang="pt">Anton: Laços de Amizade</sub-title>
+    <desc lang="pt">Drama sobre a amizade de um garoto judeu e um cristão, companheiros inseparáveis.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6b050ca5bd6ef4eaeaabd90e/tile_1795493034531.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261206131541 +0000" stop="20261206151248 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">Papai Noel &amp; Cia</title>
+    <sub-title lang="pt">Papai Noel &amp; Cia</sub-title>
+    <desc lang="pt">Papai Noel precisa correr em busca de remédio para seus duendes antes que chegue o Natal.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6a569ba96df2d836167a020e/tile_1784060841887.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261206151248 +0000" stop="20261206171523 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">Véspera de Natal</title>
+    <sub-title lang="pt">Véspera de Natal</sub-title>
+    <desc lang="pt">Na véspera de Natal, seis diferentes grupos de nova-iorquinos ficam presos dentro de elevadores.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6b050ca64c5e745680b576d3/tile_1795493032748.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20261206171523 +0000" stop="20261206184753 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">Capitão Sharky: O Pequeno Pirata</title>
+    <sub-title lang="pt">Capitão Sharky: O Pequeno Pirata</sub-title>
+    <desc lang="pt">História sobre o capitão Sharky, o terror dos sete mares!</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6ab28f12f2eaa89247669723/tile_1790086931050.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20261206184753 +0000" stop="20261206210338 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">A Cinco Passos de Você</title>
+    <sub-title lang="pt">A Cinco Passos de Você</sub-title>
+    <desc lang="pt">Dois adolescentes com fibrose cística vivem um amor que desafia a distância.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6a919db0815e1932ebfe3b09/tile_1787927986450.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261206210338 +0000" stop="20261206225908 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">Juno</title>
+    <sub-title lang="pt">Juno</sub-title>
+    <desc lang="pt">Com Ellen Page e Michael Cera. Uma adolescente enfrenta uma gravidez inesperada.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6a919db00c9f5239c28ec8a9/tile_1787927987127.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
   <programme start="20261206225908 +0000" stop="20261207004408 +0000" channel="FilmelierTV.us@BR">
     <title lang="pt">Um Amor Inesperado</title>
     <sub-title lang="pt">Um Amor Inesperado</sub-title>
@@ -929,6 +1113,18 @@
     <icon src="https://images.pluto.tv/series/6b1416a56aaae4a39bd1722e/tile_1796478630425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     <rating>
       <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261209233000 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">Filmelier TV</title>
+    <sub-title lang="pt">Filmelier TV</sub-title>
+    <desc lang="pt">no info available</desc>
+    <date>20261206</date>
+    <category lang="pt">no info available</category>
+    <category lang="pt">no info available</category>
+    <icon src="https://images.pluto.tv/channels/633dcebd80386500074a2461/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <rating>
+      <value>no rating</value>
     </rating>
   </programme>
   <programme start="20261207004408 +0000" stop="20261207031813 +0000" channel="FilmelierTV.us@BR">
@@ -953,7 +1149,29 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261207063616 +0000" stop="20261209233000 +0000" channel="FilmelierTV.us@BR">
+  <programme start="20261207063616 +0000" stop="20261207090005 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">Departamento Q: O Efeito Marco</title>
+    <sub-title lang="pt">Departamento Q: O Efeito Marco</sub-title>
+    <desc lang="pt">Um detetive e seu assistente investigam a história de um menino de 12 anos que está desaparecido.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6a569b953c98052bae6af3d4/tile_1784060822126.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207090005 +0000" stop="20261207110215 +0000" channel="FilmelierTV.us@BR">
+    <title lang="pt">O Relógio Encantado</title>
+    <sub-title lang="pt">O Relógio Encantado</sub-title>
+    <desc lang="pt">Angel encontra um relógio mágico que realiza desejos e a torna incrivelmente popular.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Family Drama</category>
+    <icon src="https://images.pluto.tv/series/6ab3bf5667b298a0f0c73980/tile_1790164822693.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>A10</value>
+    </rating>
+  </programme>
+  <programme start="20261207110215 +0000" stop="20261208233000 +0000" channel="FilmelierTV.us@BR">
     <title lang="pt">Filmelier TV</title>
     <sub-title lang="pt">Filmelier TV</sub-title>
     <desc lang="pt">no info available</desc>
@@ -965,7 +1183,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261208233000 +0000" channel="FilmesSuspense.us@Brazil">
+  <programme start="20261206000000 +0000" stop="20261206094900 +0000" channel="FilmesSuspense.us@Brazil">
     <title lang="pt">Filmes Suspense</title>
     <sub-title lang="pt">Filmes Suspense</sub-title>
     <desc lang="pt">no info available</desc>
@@ -975,6 +1193,162 @@
     <icon src="https://images.pluto.tv/channels/5f171d3442a0500007362f22/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
+    </rating>
+  </programme>
+  <programme start="20261206094900 +0000" stop="20261206121500 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">O Pacificador</title>
+    <sub-title lang="pt">O Pacificador</sub-title>
+    <desc lang="pt">Quando um trem com uma ogiva nuclear vai parar na União Soviética, o especialista em energia nuclear Dr. Kelly descobre que tudo faz parte de um plano para ocultar o roubo das armas.</desc>
+    <credits>
+      <actor>George Clooney</actor>
+      <actor>Nicole Kidman</actor>
+      <actor>Armin Mueller-Stahl</actor>
+      <actor>Marcel Iures</actor>
+      <actor>Alexander Baluev</actor>
+      <actor>Rene Medvesek</actor>
+    </credits>
+    <date>19970926</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Thrillers</category>
+    <icon src="https://images.pluto.tv/series/600ad2c274058a001a9bf927/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261206121500 +0000" stop="20261206135400 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">A Arma</title>
+    <sub-title lang="pt">A Arma</sub-title>
+    <desc lang="pt">Dallas é uma máquina de matar. Seus ataques a gangues de motociclistas e laboratórios de metanfetamina irritam o chefe da máfia de Las Vegas, que sequestra sua namorada. Dallas não irá parar até que a justiça seja feita.</desc>
+    <credits>
+      <actor>AnnaLynne McCord</actor>
+      <actor>Sean Patrick Flanery</actor>
+      <actor>Tony Schiena</actor>
+    </credits>
+    <date>20230101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Thrillers</category>
+    <icon src="https://images.pluto.tv/series/673f374ee103890013f64f24/tile_1769803941074.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261206135400 +0000" stop="20261206161000 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Crimes Em Primeiro Grau</title>
+    <sub-title lang="pt">Crimes Em Primeiro Grau</sub-title>
+    <desc lang="pt">Claire é advogada, e vê seu marido Tom ser acusado do assassinato de civis inocentes. Auxiliada por um advogado, ela tenta limpar o nome dele, mas pode desmascarar uma armação do governo.</desc>
+    <date>00010101</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/6ad10d999abe27364c063160/tile_1792085402264.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261206161000 +0000" stop="20261206175100 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Veículo 19</title>
+    <sub-title lang="pt">Veículo 19</sub-title>
+    <desc lang="pt">Um homem em liberdade condicional escolhe o veículo alugado errado e descobre que é alvo de uma força policial. A polícia fará de tudo para evitar o testemunho de corrupção de uma mulher que está no porta-malas do carro</desc>
+    <credits>
+      <actor>Paul Walker</actor>
+      <actor>Naima McLean</actor>
+      <actor>Welile Nzuza</actor>
+      <actor>Elize Van Niekerk</actor>
+      <actor>Mangaliso Ngema</actor>
+      <actor>Ernest Kubayi</actor>
+      <actor>Gys de Villiers</actor>
+      <actor>Leyla Haidarian</actor>
+      <actor>Tshepo Maseko</actor>
+      <actor>Andrian Mazive</actor>
+    </credits>
+    <date>20130411</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/5ff5ff4f53618600131ff106/tile_1784723045587.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261206175100 +0000" stop="20261206194500 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Agentes Duplos</title>
+    <sub-title lang="pt">Agentes Duplos</sub-title>
+    <desc lang="pt">Danny Gallagher, um desacreditado detetive da narcóticos recém saído da prisão, busca vingança da pessoa responsável pela a acusação que o levou a ser preso e que matou seu parceiro.</desc>
+    <credits>
+      <actor>Karl Urban</actor>
+      <actor>Sofía Vergara</actor>
+      <actor>Andy Garcia</actor>
+    </credits>
+    <date>20200101</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/614242d2d982620013b9fbce/tile_1769711042475.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261206194500 +0000" stop="20261206213800 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Entrega de Risco</title>
+    <sub-title lang="pt">Entrega de Risco</sub-title>
+    <desc lang="pt">Um entregador especializado é contratado para entregar uma maleta misteriosa ao assassino mais perigoso do submundo.</desc>
+    <date>00010101</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/6a0b6322163f3253355549bb/tile_1779199921511.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261206213800 +0000" stop="20261206232400 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Breakdown - Implacável Perseguição</title>
+    <sub-title lang="pt">Breakdown - Implacável Perseguição</sub-title>
+    <desc lang="pt">Um homem procura por sua esposa desaparecida depois que seu carro quebra no meio do deserto.</desc>
+    <credits>
+      <actor>Kurt Russell</actor>
+      <actor>Kathleen Quinlan</actor>
+      <actor>J.T. Walsh</actor>
+      <actor>M.C. Gainey</actor>
+      <actor>Jack Noseworthy</actor>
+      <actor>Rex Linn</actor>
+      <actor>Ritch Brinkley</actor>
+    </credits>
+    <date>19970502</date>
+    <category lang="pt">Crime</category>
+    <category lang="pt">Crime</category>
+    <icon src="https://images.pluto.tv/series/68067b0809261e27065bca74/tile_1782125641649.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261206232400 +0000" stop="20261207020700 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">A Negociação</title>
+    <sub-title lang="pt">A Negociação</sub-title>
+    <desc lang="pt">Quando o especialista em negociação com seqüestradores Danny Roman se torna vítima de uma armação policial para incriminá-lo, ele decide virar o jogo.</desc>
+    <credits>
+      <actor>Samuel L. Jackson</actor>
+      <actor>Kevin Spacey</actor>
+      <actor>David Morse</actor>
+    </credits>
+    <date>19980802</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/6ad11bae73415cc4aee91689/tile_1792696217055.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
     </rating>
   </programme>
   <programme start="20261206232400 +0000" stop="20261207020700 +0000" channel="FilmesSuspense.us@Brazil">
@@ -1014,6 +1388,24 @@
       <value>A18</value>
     </rating>
   </programme>
+  <programme start="20261207020700 +0000" stop="20261207040800 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">O Espelho</title>
+    <sub-title lang="pt">O Espelho</sub-title>
+    <desc lang="pt">Depois de experimentar uma perda trágica, um casal adquire um motel deserto onde descobre uma série de eventos perturbadores e inexplicáveis que ocorrem dentro de um dos quartos frequentemente solicitados.</desc>
+    <credits>
+      <actor>Nicolas Cage</actor>
+      <actor>Robin Tunney</actor>
+    </credits>
+    <date>20200730</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/6aac04be291eac08d184c8bf/tile_1789658311190.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
   <programme start="20261207040800 +0000" stop="20261207054900 +0000" channel="FilmesSuspense.us@Brazil">
     <title lang="pt">Voo Noturno</title>
     <sub-title lang="pt">Voo Noturno</sub-title>
@@ -1028,7 +1420,165 @@
       <value>A18</value>
     </rating>
   </programme>
-  <programme start="20261207054900 +0000" stop="20261209233000 +0000" channel="FilmesSuspense.us@Brazil">
+  <programme start="20261207040800 +0000" stop="20261207054900 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Voo Noturno</title>
+    <sub-title lang="pt">Voo Noturno</sub-title>
+    <desc lang="pt">Uma mulher é sequestrada durante um voo e forçada a ajudar seu captor a assassinar um político para salvar seu pai.</desc>
+    <date>00010101</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/6aa2bee9e92f473633fbe46f/tile_1789059621599.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207054900 +0000" stop="20261207073400 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Tempo Esgotado</title>
+    <sub-title lang="pt">Tempo Esgotado</sub-title>
+    <desc lang="pt">À estação de L.A., o contador Gene mergulha num pesadelo. Dois estranhos separam Watson de sua filha, jogam uma arma na mão dele e propõe uma diabólica troca: matar uma importante candidata político ou nunca mais rever sua filha. A contagem começa...</desc>
+    <credits>
+      <actor>Johnny Depp</actor>
+      <actor>Christopher Walken</actor>
+      <actor>Charles S. Dutton</actor>
+      <actor>Peter Strauss</actor>
+      <actor>Roma Maffia</actor>
+      <actor>Gloria Reuben</actor>
+      <actor>Marsha Mason</actor>
+      <actor>Courtney Chase</actor>
+      <actor>Alison Stuart</actor>
+      <actor>Christopher Jacobs</actor>
+    </credits>
+    <date>19951122</date>
+    <category lang="pt">Crime</category>
+    <category lang="pt">Crime</category>
+    <icon src="https://images.pluto.tv/series/685d5ad0cb15389834571556/tile_1783973161886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207054900 +0000" stop="20261207073400 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Tempo Esgotado</title>
+    <sub-title lang="pt">Tempo Esgotado</sub-title>
+    <desc lang="pt">À estação de L.A., o contador Gene mergulha num pesadelo. Dois estranhos separam Watson de sua filha, jogam uma arma na mão dele e propõe uma diabólica troca: matar uma importante candidata político ou nunca mais rever sua filha. A contagem começa...</desc>
+    <credits>
+      <actor>Johnny Depp</actor>
+      <actor>Christopher Walken</actor>
+      <actor>Charles S. Dutton</actor>
+      <actor>Peter Strauss</actor>
+      <actor>Roma Maffia</actor>
+      <actor>Gloria Reuben</actor>
+      <actor>Marsha Mason</actor>
+      <actor>Courtney Chase</actor>
+      <actor>Alison Stuart</actor>
+      <actor>Christopher Jacobs</actor>
+    </credits>
+    <date>19951122</date>
+    <category lang="pt">Crime</category>
+    <category lang="pt">Crime</category>
+    <icon src="https://images.pluto.tv/series/685d5ad0cb15389834571556/tile_1783973161886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207073400 +0000" stop="20261207094200 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Sentinela</title>
+    <sub-title lang="pt">Sentinela</sub-title>
+    <desc lang="pt">Um agente do serviço secreto acusado de homicídio precisa limpar seu nome.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/691722338c9b151a66e43c5d/tile_1763139198545.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207073400 +0000" stop="20261207094200 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Sentinela</title>
+    <sub-title lang="pt">Sentinela</sub-title>
+    <desc lang="pt">Um agente do serviço secreto acusado de homicídio precisa limpar seu nome.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/691722338c9b151a66e43c5d/tile_1763139198545.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207094200 +0000" stop="20261207113800 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Fora de Controle</title>
+    <sub-title lang="pt">Fora de Controle</sub-title>
+    <desc lang="pt">A história de como um acidente de carro em Nova York se transforma em uma guerra entre um jovem advogado e um empresário.</desc>
+    <credits>
+      <actor>Ben Affleck</actor>
+      <actor>Samuel L. Jackson</actor>
+      <actor>Toni Collette</actor>
+      <actor>Sydney Pollack</actor>
+      <actor>William Hurt</actor>
+      <actor>Amanda Peet</actor>
+      <actor>Richard Jenkins</actor>
+      <actor>Jennifer Dundas</actor>
+      <actor>Kim Stauton</actor>
+      <actor>John Benjamin Hickey</actor>
+    </credits>
+    <date>20020412</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/63232e796cb7a00013a61433/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207094200 +0000" stop="20261207113800 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Fora de Controle</title>
+    <sub-title lang="pt">Fora de Controle</sub-title>
+    <desc lang="pt">A história de como um acidente de carro em Nova York se transforma em uma guerra entre um jovem advogado e um empresário.</desc>
+    <credits>
+      <actor>Ben Affleck</actor>
+      <actor>Samuel L. Jackson</actor>
+      <actor>Toni Collette</actor>
+      <actor>Sydney Pollack</actor>
+      <actor>William Hurt</actor>
+      <actor>Amanda Peet</actor>
+      <actor>Richard Jenkins</actor>
+      <actor>Jennifer Dundas</actor>
+      <actor>Kim Stauton</actor>
+      <actor>John Benjamin Hickey</actor>
+    </credits>
+    <date>20020412</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/63232e796cb7a00013a61433/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207113800 +0000" stop="20261208233000 +0000" channel="FilmesSuspense.us@Brazil">
+    <title lang="pt">Filmes Suspense</title>
+    <sub-title lang="pt">Filmes Suspense</sub-title>
+    <desc lang="pt">no info available</desc>
+    <date>20261206</date>
+    <category lang="pt">no info available</category>
+    <category lang="pt">no info available</category>
+    <icon src="https://images.pluto.tv/channels/5f171d3442a0500007362f22/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <rating>
+      <value>no rating</value>
+    </rating>
+  </programme>
+  <programme start="20261207113800 +0000" stop="20261209233000 +0000" channel="FilmesSuspense.us@Brazil">
     <title lang="pt">Filmes Suspense</title>
     <sub-title lang="pt">Filmes Suspense</sub-title>
     <desc lang="pt">no info available</desc>
@@ -1578,7 +2128,7 @@
     </rating>
     <image>https://provider-static.plex.tv/epg/cms/production/10520629-d689-4857-8e12-8ef6ac06d45a/MoviesphereChannel_2000x3000jpg_-_Chris_Connors.jpg</image>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261208233000 +0000" channel="PlutoTVCineClassicos.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206083000 +0000" channel="PlutoTVCineClassicos.us@BR">
     <title lang="pt">Pluto TV Cine Clássicos</title>
     <sub-title lang="pt">Pluto TV Cine Clássicos</sub-title>
     <desc lang="pt">no info available</desc>
@@ -1588,6 +2138,175 @@
     <icon src="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/featuredImage_1733440547091.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
+    </rating>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206102700 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Quem Encontra um Amigo, Encontra um Tesouro</title>
+    <sub-title lang="pt">Quem Encontra um Amigo, Encontra um Tesouro</sub-title>
+    <desc lang="pt">Em uma pequena ilha do Pacífico, Alan e Charlie tentam encontrar um tesouro de guerra deixado para trás pelo exército japonês durante a Segunda Guerra Mundial.</desc>
+    <credits>
+      <actor>Terence Hill</actor>
+      <actor>Bud Spencer</actor>
+      <actor>John Fujioka</actor>
+      <actor>Louise Bennett</actor>
+      <actor>Sal Borgese</actor>
+      <actor>Kainowa Lauritzen</actor>
+      <actor>Mirna Seya</actor>
+      <actor>Terry Moni Mapuana</actor>
+      <actor>Linda Prast</actor>
+      <actor>Kathy Lun</actor>
+    </credits>
+    <date>19811210</date>
+    <category lang="pt">Western</category>
+    <category lang="pt">Western</category>
+    <icon src="https://images.pluto.tv/series/684ae19b68ac3f1eec93d86c/tile_1749737902536.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261206102700 +0000" stop="20261206122600 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">O Sobrevivente</title>
+    <sub-title lang="pt">O Sobrevivente</sub-title>
+    <desc lang="pt">Um homem condenado por engano tenta sobreviver a uma execução pública disfarçada de programa de TV.</desc>
+    <date>00010101</date>
+    <category lang="pt">Sci-Fi &amp; Fantasy</category>
+    <category lang="pt">Sci-Fi Cult Classics</category>
+    <icon src="https://images.pluto.tv/series/63233df1b5308b0014de7dd3/tile_1783435682260.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261206122600 +0000" stop="20261206143800 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Alcatraz - Fuga Impossível</title>
+    <sub-title lang="pt">Alcatraz - Fuga Impossível</sub-title>
+    <desc lang="pt">O astro Clint Eastwood e o diretor Don Siegel se juntam pela quinta vez neste fascinante conto sobre os três homens que conseguiram escapar da prisão de segurança máxima Alcatraz.</desc>
+    <credits>
+      <actor>Clint Eastwood</actor>
+      <actor>Patrick McGoohan</actor>
+      <actor>Roberts Blossom</actor>
+      <actor>Jack Thibeau</actor>
+      <actor>Fred Ward</actor>
+      <actor>Paul Benjamin</actor>
+      <actor>Larry Hankin</actor>
+      <actor>Bruce M. Fischer</actor>
+      <actor>Frank Ronzio</actor>
+      <actor>John Scanlon</actor>
+    </credits>
+    <date>19790622</date>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Crime Drama</category>
+    <icon src="https://images.pluto.tv/series/63233dfdb5308b0014de7ecf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261206143800 +0000" stop="20261206163200 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">48 Horas</title>
+    <sub-title lang="pt">48 Horas</sub-title>
+    <desc lang="pt">Nolte é um policial durão em busca de dois assassinos de policiais. Ele precisa da ajuda do esperto e elegante Murphy, que cumpre pena por um roubo de meio milhão de dólares.</desc>
+    <credits>
+      <actor>Nick Nolte</actor>
+      <actor>Eddie Murphy</actor>
+      <actor>Frank McRae</actor>
+      <actor>Brion James</actor>
+      <actor>James Remar</actor>
+      <actor>David Patrick Kelly</actor>
+      <actor>Jonathan Banks</actor>
+      <actor>Kerry Sherman</actor>
+      <actor>Sonny Landham</actor>
+    </credits>
+    <date>19821208</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6aac1150a586c4b3c935bf99/tile_1794603602012.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261206163200 +0000" stop="20261206185100 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Os Embalos de Sábado à Noite</title>
+    <sub-title lang="pt">Os Embalos de Sábado à Noite</sub-title>
+    <desc lang="pt">John Travolta tem uma sensual e inteligente interpretação como o perturbado Tony Manero, balconista de uma loja no Brooklyn durante o dia e imbatível rei da discoteca na pista de dança à noite.</desc>
+    <credits>
+      <actor>John Travolta</actor>
+      <actor>Karen Lynn Gorney</actor>
+      <actor>Donna Pescow</actor>
+      <actor>Barry Miller</actor>
+      <actor>Joseph Cali</actor>
+      <actor>Paul Pape</actor>
+      <actor>Bruce Ornstein</actor>
+      <actor>Val Bisoglio</actor>
+      <actor>Julie Bovasso</actor>
+      <actor>Nina Hansen</actor>
+    </credits>
+    <date>19771212</date>
+    <category lang="pt">Music</category>
+    <category lang="pt">Dance &amp; Party</category>
+    <icon src="https://images.pluto.tv/series/6054f630b37578001a009e5f/tile_1778274362344.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261206185100 +0000" stop="20261206205800 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Dias de Trovão</title>
+    <sub-title lang="pt">Dias de Trovão</sub-title>
+    <desc lang="pt">Descoberto pelo empresário Tim Daland, Cole junta-se ao lendário chefe de equipe e fabricante de carros Harry Hogge na Copa Winston Daytona 500. Um acidente quase acaba com a carreira de Cole e ele tem de recorrer a uma bela médica para se recuperar.</desc>
+    <credits>
+      <actor>Nicole Kidman</actor>
+      <actor>Randy Quaid</actor>
+      <actor>Don Simpson</actor>
+      <actor>Tom Cruise</actor>
+      <actor>Robert Duvall</actor>
+      <actor>Michael Rooker</actor>
+      <actor>John C. Reilly</actor>
+      <actor>Cary Elwes</actor>
+      <actor>Fred Thompson</actor>
+      <actor>J.C. Quinn</actor>
+    </credits>
+    <date>19900627</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Blockbusters</category>
+    <icon src="https://images.pluto.tv/series/60a3bddb72e8e300148d4c45/tile_1777911841827.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261206205800 +0000" stop="20261206230000 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Um Tira da Pesada 3</title>
+    <sub-title lang="pt">Um Tira da Pesada 3</sub-title>
+    <desc lang="pt">Axel Foley viaja de volta a Beverly Hills para um passeio emocionante de montanha-russa no parque de diversões Wonderworld! Acompanhado pelos velhos amigos Billy Rosewood e Serge, Axel se torna a nova atração enquanto persegue os bandidos.</desc>
+    <credits>
+      <actor>Eddie Murphy</actor>
+      <actor>Judge Reinhold</actor>
+      <actor>Hector Elizondo</actor>
+      <actor>Theresa Randle</actor>
+      <actor>Timothy Carhart</actor>
+      <actor>Stephen McHattie</actor>
+      <actor>John Saxon</actor>
+      <actor>Bronson Pinchot</actor>
+      <actor>Alan Young</actor>
+      <actor>Al Green</actor>
+    </credits>
+    <date>19940525</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Comedies</category>
+    <icon src="https://images.pluto.tv/series/60de2cfa3988a50013b72587/tile_1780472881931.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
     </rating>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010100 +0000" channel="PlutoTVCineClassicos.us@BR">
@@ -1606,6 +2325,42 @@
     <category lang="pt">Comedy</category>
     <category lang="pt">Cult Comedies</category>
     <icon src="https://images.pluto.tv/series/6adbb2eb73415cc4ae66300f/tile_1794508562407.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207010100 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Curtindo a Vida Adoidado</title>
+    <sub-title lang="pt">Curtindo a Vida Adoidado</sub-title>
+    <desc lang="pt">O estudante Ferris Bueller decide fugir da escola e ter um dia de pura liberdade com sua namorada e seu melhor amigo no centro de Chicago antes de se formar.</desc>
+    <credits>
+      <actor>Alan Ruck</actor>
+      <actor>Jeffrey Jones</actor>
+      <actor>Charlie Sheen</actor>
+      <actor>Matthew Broderick</actor>
+      <actor>Mia Sara</actor>
+      <actor>Jennifer Grey</actor>
+    </credits>
+    <date>19860611</date>
+    <category lang="pt">Comedy</category>
+    <category lang="pt">Cult Comedies</category>
+    <icon src="https://images.pluto.tv/series/6adbb2eb73415cc4ae66300f/tile_1794508562407.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207010100 +0000" stop="20261207031600 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">A Fuga</title>
+    <sub-title lang="pt">A Fuga</sub-title>
+    <desc lang="pt">Para sair da prisão, um criminoso pede a esposa para negociar sua liberdade com um chefe da máfia. Mas quando o plano dá errado, o casal tenta fugir para o México.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Thrillers</category>
+    <icon src="https://images.pluto.tv/series/6822426d03a2ab14da67233e/tile_1769640121983.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <rating>
@@ -1652,7 +2407,185 @@
       <value>A14</value>
     </rating>
   </programme>
-  <programme start="20261207051000 +0000" stop="20261209233000 +0000" channel="PlutoTVCineClassicos.us@BR">
+  <programme start="20261207031600 +0000" stop="20261207051000 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Uma História Americana</title>
+    <sub-title lang="pt">Uma História Americana</sub-title>
+    <desc lang="pt">Duas mulheres, uma negra e uma branca, em 1955 Montgomery Alabama, devem decidir o que farão em resposta ao famoso boicote aos ônibus liderado por Martin Luther King.</desc>
+    <credits>
+      <actor>Sissy Spacek</actor>
+      <actor>Whoopi Goldberg</actor>
+      <actor>Dwight Schultz</actor>
+      <actor>Ving Rhames</actor>
+      <actor>Dylan Baker</actor>
+      <actor>Erika Alexander</actor>
+      <actor>Lexi Randall</actor>
+      <actor>Richard Habersham</actor>
+      <actor>Jason Weaver</actor>
+      <actor>Crystal Robbi...</actor>
+    </credits>
+    <date>19910412</date>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Historical Drama</category>
+    <icon src="https://images.pluto.tv/series/67f940bf00cabfe6fe13bd73/tile_1790885162310.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207051000 +0000" stop="20261207073600 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">A Força do Destino</title>
+    <sub-title lang="pt">A Força do Destino</sub-title>
+    <desc lang="pt">O solitário Zack Mayo (Richard Gere) entra na Escola de Oficiais para se tornar piloto da Marinha e em treze semanas torturantes, ele aprende a importância da disciplina, do amor e da amizade.</desc>
+    <credits>
+      <actor>Richard Gere</actor>
+      <actor>Debra Winger</actor>
+      <actor>Louis Gossett</actor>
+      <actor>David Keith</actor>
+      <actor>Lisa Eilbacher</actor>
+      <actor>Lisa Blount</actor>
+      <actor>Robert Loggia</actor>
+      <actor>Harold Sylvester</actor>
+      <actor>David Caruso</actor>
+      <actor>Grace Zabriskie</actor>
+    </credits>
+    <date>19820728</date>
+    <category lang="pt">Romance</category>
+    <category lang="pt">Romance Classics</category>
+    <icon src="https://images.pluto.tv/series/600ae57dce98800013ec4f9e/tile_1780317361881.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261207051000 +0000" stop="20261207073600 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">A Força do Destino</title>
+    <sub-title lang="pt">A Força do Destino</sub-title>
+    <desc lang="pt">O solitário Zack Mayo (Richard Gere) entra na Escola de Oficiais para se tornar piloto da Marinha e em treze semanas torturantes, ele aprende a importância da disciplina, do amor e da amizade.</desc>
+    <credits>
+      <actor>Richard Gere</actor>
+      <actor>Debra Winger</actor>
+      <actor>Louis Gossett</actor>
+      <actor>David Keith</actor>
+      <actor>Lisa Eilbacher</actor>
+      <actor>Lisa Blount</actor>
+      <actor>Robert Loggia</actor>
+      <actor>Harold Sylvester</actor>
+      <actor>David Caruso</actor>
+      <actor>Grace Zabriskie</actor>
+    </credits>
+    <date>19820728</date>
+    <category lang="pt">Romance</category>
+    <category lang="pt">Romance Classics</category>
+    <icon src="https://images.pluto.tv/series/600ae57dce98800013ec4f9e/tile_1780317361881.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261207073600 +0000" stop="20261207094000 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">O Último Samurai do Oeste</title>
+    <sub-title lang="pt">O Último Samurai do Oeste</sub-title>
+    <desc lang="pt">O jovem e ambicioso pistoleiro conhecido como Ninguém, está de olho em ídolo, o Rei do Gatilho, conhecido como Jack Beauregard que já pensa em se aposentar.</desc>
+    <credits>
+      <actor>Henry Fonda</actor>
+      <actor>Jean Martin</actor>
+      <actor>Karl Braun</actor>
+      <actor>Leo Gordon</actor>
+      <actor>Mario Brega</actor>
+      <actor>R.G. Armstrong</actor>
+      <actor>Steve Kanaly</actor>
+      <actor>Terence Hill.</actor>
+    </credits>
+    <date>19731213</date>
+    <category lang="pt">Western</category>
+    <category lang="pt">Western</category>
+    <icon src="https://images.pluto.tv/series/66c7932cd99fc70013fd04f8/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207073600 +0000" stop="20261207094000 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">O Último Samurai do Oeste</title>
+    <sub-title lang="pt">O Último Samurai do Oeste</sub-title>
+    <desc lang="pt">O jovem e ambicioso pistoleiro conhecido como Ninguém, está de olho em ídolo, o Rei do Gatilho, conhecido como Jack Beauregard que já pensa em se aposentar.</desc>
+    <credits>
+      <actor>Henry Fonda</actor>
+      <actor>Jean Martin</actor>
+      <actor>Karl Braun</actor>
+      <actor>Leo Gordon</actor>
+      <actor>Mario Brega</actor>
+      <actor>R.G. Armstrong</actor>
+      <actor>Steve Kanaly</actor>
+      <actor>Terence Hill.</actor>
+    </credits>
+    <date>19731213</date>
+    <category lang="pt">Western</category>
+    <category lang="pt">Western</category>
+    <icon src="https://images.pluto.tv/series/66c7932cd99fc70013fd04f8/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207094000 +0000" stop="20261207114800 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Jogando as Fichas Fora</title>
+    <sub-title lang="pt">Jogando as Fichas Fora</sub-title>
+    <desc lang="pt">Peter Bell, um técnico de basquete de faculdade, está sob muita pressão. Seu time não está vencendo. As estrelas do futuro estão sendo compradas por outros times. Essa prática é proibida nos jogos estudantis, mas Pete está desesperado e pressionado.</desc>
+    <credits>
+      <actor>Nick Nolte</actor>
+      <actor>Ed O'Neill</actor>
+      <actor>Mary Mcdonnell</actor>
+      <actor>J.T. Walsh</actor>
+      <actor>Alfre Woodard</actor>
+      <actor>Louis Gossett Jr</actor>
+      <actor>Shaquille O'Neal</actor>
+      <actor>Larry Bird</actor>
+      <actor>Bob Cousy</actor>
+      <actor>Anfernee Hardaway</actor>
+    </credits>
+    <date>19940218</date>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Inspirational Drama</category>
+    <icon src="https://images.pluto.tv/series/6849af08d84aa57d9b2ce2f8/tile_1781589961433.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207094000 +0000" stop="20261207114800 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Jogando as Fichas Fora</title>
+    <sub-title lang="pt">Jogando as Fichas Fora</sub-title>
+    <desc lang="pt">Peter Bell, um técnico de basquete de faculdade, está sob muita pressão. Seu time não está vencendo. As estrelas do futuro estão sendo compradas por outros times. Essa prática é proibida nos jogos estudantis, mas Pete está desesperado e pressionado.</desc>
+    <credits>
+      <actor>Nick Nolte</actor>
+      <actor>Ed O'Neill</actor>
+      <actor>Mary Mcdonnell</actor>
+      <actor>J.T. Walsh</actor>
+      <actor>Alfre Woodard</actor>
+      <actor>Louis Gossett Jr</actor>
+      <actor>Shaquille O'Neal</actor>
+      <actor>Larry Bird</actor>
+      <actor>Bob Cousy</actor>
+      <actor>Anfernee Hardaway</actor>
+    </credits>
+    <date>19940218</date>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Inspirational Drama</category>
+    <icon src="https://images.pluto.tv/series/6849af08d84aa57d9b2ce2f8/tile_1781589961433.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207114800 +0000" stop="20261208233000 +0000" channel="PlutoTVCineClassicos.us@BR">
     <title lang="pt">Pluto TV Cine Clássicos</title>
     <sub-title lang="pt">Pluto TV Cine Clássicos</sub-title>
     <desc lang="pt">no info available</desc>
@@ -1664,7 +2597,19 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206024400 +0000" channel="PlutoTVCineComedia.us@BR">
+  <programme start="20261207114800 +0000" stop="20261209233000 +0000" channel="PlutoTVCineClassicos.us@BR">
+    <title lang="pt">Pluto TV Cine Clássicos</title>
+    <sub-title lang="pt">Pluto TV Cine Clássicos</sub-title>
+    <desc lang="pt">no info available</desc>
+    <date>20261206</date>
+    <category lang="pt">no info available</category>
+    <category lang="pt">no info available</category>
+    <icon src="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/featuredImage_1733440547091.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <rating>
+      <value>no rating</value>
+    </rating>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206080700 +0000" channel="PlutoTVCineComedia.us@BR">
     <title lang="pt">Pluto TV Cine Comédia</title>
     <sub-title lang="pt">Pluto TV Cine Comédia</sub-title>
     <desc lang="pt">no info available</desc>
@@ -1676,65 +2621,19 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206024400 +0000" stop="20261206042600 +0000" channel="PlutoTVCineComedia.us@BR">
-    <title lang="pt">Super-Herói: O Filme</title>
-    <sub-title lang="pt">Super-Herói: O Filme</sub-title>
-    <desc lang="pt">Um adolescente órfão é mordido por uma libélula radioativa que concede a ele poderes sobre-humanos nesta paródia de filmes como "Homem-Aranha", "X-Men" e "Quarteto Fantástico".</desc>
-    <date>00010101</date>
-    <category lang="pt">Comedy</category>
-    <category lang="pt">Dark Humor &amp; Black Comedies</category>
-    <icon src="https://images.pluto.tv/series/66e2efae4d30430013cc24a1/tile_1782134281321.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
-    </rating>
-  </programme>
-  <programme start="20261206042600 +0000" stop="20261206060400 +0000" channel="PlutoTVCineComedia.us@BR">
-    <title lang="pt">Os Vampiros Que Se Mordam</title>
-    <sub-title lang="pt">Os Vampiros Que Se Mordam</sub-title>
-    <desc lang="pt">Sátira em que Becca, adolescente ansiosa que não é vampira, está indecisa entre dois garotos (Edward e Jacob), seu pai só a faz passar vergonha e a festa de formatura está chegando.</desc>
-    <credits>
-      <actor>Matt Lanter</actor>
-      <actor>Jenn Proske</actor>
-      <actor>Chris Riggi</actor>
-      <actor>Ken Jeong</actor>
-      <actor>Diedrich Bader</actor>
-      <actor>Anneliese van der Pol</actor>
-      <actor>David DeLuise</actor>
-      <actor>Kelsey Ledgin</actor>
-      <actor>Dave Foley</actor>
-      <actor>Jeff Witzke</actor>
-    </credits>
-    <date>20100719</date>
-    <category lang="pt">Comedy</category>
-    <category lang="pt">Cult Comedies</category>
-    <icon src="https://images.pluto.tv/series/6a19ae29aac2f7c6ec8f3774/tile_1782134281377.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
-    </rating>
-  </programme>
-  <programme start="20261206060400 +0000" stop="20261206080700 +0000" channel="PlutoTVCineComedia.us@BR">
-    <title lang="pt">Quem É Morto Sempre Aparece</title>
-    <sub-title lang="pt">Quem É Morto Sempre Aparece</sub-title>
-    <desc lang="pt">Um agente de viagens endividado (Robin Williams) tenta arrecadar um milhão de dólares alegando que um cadáver é seu irmão desaparecido.</desc>
-    <date>00010101</date>
-    <category lang="pt">Comedy</category>
-    <category lang="pt">Dark Humor &amp; Black Comedies</category>
-    <icon src="https://images.pluto.tv/series/66a954542fca0600132f2672/tile_1769814364438.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A18</value>
-    </rating>
-  </programme>
   <programme start="20261206080700 +0000" stop="20261206100700 +0000" channel="PlutoTVCineComedia.us@BR">
     <title lang="pt">Norbit</title>
     <sub-title lang="pt">Norbit</sub-title>
     <desc lang="pt">Embora seja casado com uma mulher terrível, um homem (Eddie Murphy) tenta descobrir uma maneira de ficar com sua paixão de infância (Thandie Newton), que acaba de voltar para a cidade.</desc>
-    <date>00010101</date>
+    <credits>
+      <actor>Eddie Murphy</actor>
+      <actor>Thandie Newton</actor>
+      <actor>Thandiwe Newton</actor>
+      <actor>Cuba Gooding Jr.</actor>
+      <actor>Eddie Griffin</actor>
+      <actor>Terry Crews</actor>
+    </credits>
+    <date>20070209</date>
     <category lang="pt">Comedy</category>
     <category lang="pt">Cult Comedies</category>
     <icon src="https://images.pluto.tv/series/6adb561973415cc4ae0a5239/tile_1792759353649.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
@@ -1816,7 +2715,15 @@
     <title lang="pt">Norbit</title>
     <sub-title lang="pt">Norbit</sub-title>
     <desc lang="pt">Embora seja casado com uma mulher terrível, um homem (Eddie Murphy) tenta descobrir uma maneira de ficar com sua paixão de infância (Thandie Newton), que acaba de voltar para a cidade.</desc>
-    <date>00010101</date>
+    <credits>
+      <actor>Eddie Murphy</actor>
+      <actor>Thandie Newton</actor>
+      <actor>Thandiwe Newton</actor>
+      <actor>Cuba Gooding Jr.</actor>
+      <actor>Eddie Griffin</actor>
+      <actor>Terry Crews</actor>
+    </credits>
+    <date>20070209</date>
     <category lang="pt">Comedy</category>
     <category lang="pt">Cult Comedies</category>
     <icon src="https://images.pluto.tv/series/6adb561973415cc4ae0a5239/tile_1792759353649.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
@@ -1938,7 +2845,91 @@
       <value>A14</value>
     </rating>
   </programme>
-  <programme start="20261207053100 +0000" stop="20261208233000 +0000" channel="PlutoTVCineComedia.us@BR">
+  <programme start="20261207053100 +0000" stop="20261207072700 +0000" channel="PlutoTVCineComedia.us@BR">
+    <title lang="pt">Um Vampiro no Brooklyn</title>
+    <sub-title lang="pt">Um Vampiro no Brooklyn</sub-title>
+    <desc lang="pt">O excêntrico vampiro Maximillian viaja até Nova York para procurar uma esposa e dar continuidade à sua linhagem. Lá ele conhece a bela detetive Rita que ele acredita ser a descendente de uma ordem de vampiros.</desc>
+    <date>00010101</date>
+    <category lang="pt">Comedy</category>
+    <category lang="pt">Spoofs and Satire</category>
+    <icon src="https://images.pluto.tv/series/68069b57a9356a3062927c1e/tile_1781633881836.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207053100 +0000" stop="20261207072700 +0000" channel="PlutoTVCineComedia.us@BR">
+    <title lang="pt">Um Vampiro no Brooklyn</title>
+    <sub-title lang="pt">Um Vampiro no Brooklyn</sub-title>
+    <desc lang="pt">O excêntrico vampiro Maximillian viaja até Nova York para procurar uma esposa e dar continuidade à sua linhagem. Lá ele conhece a bela detetive Rita que ele acredita ser a descendente de uma ordem de vampiros.</desc>
+    <date>00010101</date>
+    <category lang="pt">Comedy</category>
+    <category lang="pt">Spoofs and Satire</category>
+    <icon src="https://images.pluto.tv/series/68069b57a9356a3062927c1e/tile_1781633881836.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207072700 +0000" stop="20261207092200 +0000" channel="PlutoTVCineComedia.us@BR">
+    <title lang="pt">Os Sete Suspeitos</title>
+    <sub-title lang="pt">Os Sete Suspeitos</sub-title>
+    <desc lang="pt">Descubra todos os suspeitos e todas as suas artimanhas. Você amará presenciar suas atrapalhadas enquanto no número de mortes e risadas aumenta perante seus olhos.</desc>
+    <date>00010101</date>
+    <category lang="pt">Comedy</category>
+    <category lang="pt">Dark Humor &amp; Black Comedies</category>
+    <icon src="https://images.pluto.tv/series/632328d8db40670013615388/tile_1786559761929.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207072700 +0000" stop="20261207092200 +0000" channel="PlutoTVCineComedia.us@BR">
+    <title lang="pt">Os Sete Suspeitos</title>
+    <sub-title lang="pt">Os Sete Suspeitos</sub-title>
+    <desc lang="pt">Descubra todos os suspeitos e todas as suas artimanhas. Você amará presenciar suas atrapalhadas enquanto no número de mortes e risadas aumenta perante seus olhos.</desc>
+    <date>00010101</date>
+    <category lang="pt">Comedy</category>
+    <category lang="pt">Dark Humor &amp; Black Comedies</category>
+    <icon src="https://images.pluto.tv/series/632328d8db40670013615388/tile_1786559761929.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207092200 +0000" stop="20261207111400 +0000" channel="PlutoTVCineComedia.us@BR">
+    <title lang="pt">Austin Powers - 000, um Agente Nada Discreto</title>
+    <sub-title lang="pt">Austin Powers - 000, um Agente Nada Discreto</sub-title>
+    <desc lang="pt">O agente secreto Austin Powers esteve congelado por décadas e agora é trazido de volta à ativa quando uma nova ameaça mundial surge e suas habilidades são novamente requisitadas. Porém, Austin terá que se adaptar à nova sociedade e isso será hilário.</desc>
+    <date>00010101</date>
+    <category lang="pt">Comedy</category>
+    <category lang="pt">Best of British Humor</category>
+    <icon src="https://images.pluto.tv/series/67ea9d16763d6b068ffa4d74/tile_1770059597915.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207092200 +0000" stop="20261207111400 +0000" channel="PlutoTVCineComedia.us@BR">
+    <title lang="pt">Austin Powers - 000, um Agente Nada Discreto</title>
+    <sub-title lang="pt">Austin Powers - 000, um Agente Nada Discreto</sub-title>
+    <desc lang="pt">O agente secreto Austin Powers esteve congelado por décadas e agora é trazido de volta à ativa quando uma nova ameaça mundial surge e suas habilidades são novamente requisitadas. Porém, Austin terá que se adaptar à nova sociedade e isso será hilário.</desc>
+    <date>00010101</date>
+    <category lang="pt">Comedy</category>
+    <category lang="pt">Best of British Humor</category>
+    <icon src="https://images.pluto.tv/series/67ea9d16763d6b068ffa4d74/tile_1770059597915.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207111400 +0000" stop="20261209233000 +0000" channel="PlutoTVCineComedia.us@BR">
     <title lang="pt">Pluto TV Cine Comédia</title>
     <sub-title lang="pt">Pluto TV Cine Comédia</sub-title>
     <desc lang="pt">no info available</desc>
@@ -1950,7 +2941,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207053100 +0000" stop="20261209233000 +0000" channel="PlutoTVCineComedia.us@BR">
+  <programme start="20261207111400 +0000" stop="20261208233000 +0000" channel="PlutoTVCineComedia.us@BR">
     <title lang="pt">Pluto TV Cine Comédia</title>
     <sub-title lang="pt">Pluto TV Cine Comédia</sub-title>
     <desc lang="pt">no info available</desc>
@@ -1962,7 +2953,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206023700 +0000" channel="PlutoTVCineCrime.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206081600 +0000" channel="PlutoTVCineCrime.us@BR">
     <title lang="pt">Pluto TV Cine Crime</title>
     <sub-title lang="pt">Pluto TV Cine Crime</sub-title>
     <desc lang="pt">no info available</desc>
@@ -1972,53 +2963,6 @@
     <icon src="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206023700 +0000" stop="20261206041500 +0000" channel="PlutoTVCineCrime.us@BR">
-    <title lang="pt">O Alvo Final</title>
-    <sub-title lang="pt">O Alvo Final</sub-title>
-    <desc lang="pt">Depois de matar o dono de um bar em uma briga, Bobby Kalinowsky, um ex-membro do SEAL, deve procurar sua filha sequestrada.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Crime Action</category>
-    <icon src="https://images.pluto.tv/series/60cb9858ae2cc80013172598/tile_1769814723760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261206041500 +0000" stop="20261206060400 +0000" channel="PlutoTVCineCrime.us@BR">
-    <title lang="pt">Alvo Duplo</title>
-    <sub-title lang="pt">Alvo Duplo</sub-title>
-    <desc lang="pt">Dois caras durões e pertencentes a lados opostos da lei vão unir forças para dar um ponto final em uma onda de assassinatos brutais, mas a tarefa não será nada fácil e muito sangue vai rolar.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Crime Action</category>
-    <icon src="https://images.pluto.tv/series/604b9258b2b870001a05fa0e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261206060400 +0000" stop="20261206081600 +0000" channel="PlutoTVCineCrime.us@BR">
-    <title lang="pt">A Filha do General</title>
-    <sub-title lang="pt">A Filha do General</sub-title>
-    <desc lang="pt">Dois investigadores do Exército revelam um escândalo multilateral quando provam o assassinato brutal de um oficial.</desc>
-    <credits>
-      <actor>John Travolta</actor>
-      <actor>Madeline Stowe</actor>
-      <actor>James Cromwell</actor>
-    </credits>
-    <date>19990615</date>
-    <category lang="pt">Crime</category>
-    <category lang="pt">Crime</category>
-    <icon src="https://images.pluto.tv/series/68067c8403a2ab14da964abe/tile_1784539441889.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A18</value>
     </rating>
   </programme>
   <programme start="20261206081600 +0000" stop="20261206101100 +0000" channel="PlutoTVCineCrime.us@BR">
@@ -2231,7 +3175,109 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261207060300 +0000" stop="20261208233000 +0000" channel="PlutoTVCineCrime.us@BR">
+  <programme start="20261207060300 +0000" stop="20261207080200 +0000" channel="PlutoTVCineCrime.us@BR">
+    <title lang="pt">B13-U 13º Distrito - Ultimato</title>
+    <sub-title lang="pt">B13-U 13º Distrito - Ultimato</sub-title>
+    <desc lang="pt">Damien e Leito estão retornando ao Distrito 13 em uma missão para levar a paz ao setor controlado por cinco líderes de gangues diferentes, antes que os serviços secretos da cidade tomem medidas drásticas para resolver o problema.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/6272df78b55dbf0013539e74/tile_1769733361603.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207060300 +0000" stop="20261207080200 +0000" channel="PlutoTVCineCrime.us@BR">
+    <title lang="pt">B13-U 13º Distrito - Ultimato</title>
+    <sub-title lang="pt">B13-U 13º Distrito - Ultimato</sub-title>
+    <desc lang="pt">Damien e Leito estão retornando ao Distrito 13 em uma missão para levar a paz ao setor controlado por cinco líderes de gangues diferentes, antes que os serviços secretos da cidade tomem medidas drásticas para resolver o problema.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/6272df78b55dbf0013539e74/tile_1769733361603.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207080200 +0000" stop="20261207095700 +0000" channel="PlutoTVCineCrime.us@BR">
+    <title lang="pt">Tráfico Humano</title>
+    <sub-title lang="pt">Tráfico Humano</sub-title>
+    <desc lang="pt">Traumatizado pela morte de um inocente, Bradley, um assassino de aluguel, se isola da sociedade e vagueia pelas perigosas ruas de um gueto do centro da cidade em busca de sentido para sua vida.</desc>
+    <credits>
+      <actor>Mickey Rourke</actor>
+      <actor>Eric Roberts</actor>
+    </credits>
+    <date>20151013</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/62bf03ce3071460013d6c5cc/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207080200 +0000" stop="20261207095700 +0000" channel="PlutoTVCineCrime.us@BR">
+    <title lang="pt">Tráfico Humano</title>
+    <sub-title lang="pt">Tráfico Humano</sub-title>
+    <desc lang="pt">Traumatizado pela morte de um inocente, Bradley, um assassino de aluguel, se isola da sociedade e vagueia pelas perigosas ruas de um gueto do centro da cidade em busca de sentido para sua vida.</desc>
+    <credits>
+      <actor>Mickey Rourke</actor>
+      <actor>Eric Roberts</actor>
+    </credits>
+    <date>20151013</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/62bf03ce3071460013d6c5cc/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207095700 +0000" stop="20261207113900 +0000" channel="PlutoTVCineCrime.us@BR">
+    <title lang="pt">Fim da Linha</title>
+    <sub-title lang="pt">Fim da Linha</sub-title>
+    <desc lang="pt">Um guarda de segurança de shopping, e ex-agente federal antidrogas, cruza o caminho de um grande traficante de drogas após salvar uma mulher que estava em perigo.</desc>
+    <credits>
+      <actor>Steven Seagal</actor>
+      <actor>Florin Piersic Jr.</actor>
+      <actor>Jade Ewen</actor>
+    </credits>
+    <date>20160101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/62793114f7f5cd001371c4e0/tile_1769643002074.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207095700 +0000" stop="20261207113900 +0000" channel="PlutoTVCineCrime.us@BR">
+    <title lang="pt">Fim da Linha</title>
+    <sub-title lang="pt">Fim da Linha</sub-title>
+    <desc lang="pt">Um guarda de segurança de shopping, e ex-agente federal antidrogas, cruza o caminho de um grande traficante de drogas após salvar uma mulher que estava em perigo.</desc>
+    <credits>
+      <actor>Steven Seagal</actor>
+      <actor>Florin Piersic Jr.</actor>
+      <actor>Jade Ewen</actor>
+    </credits>
+    <date>20160101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/62793114f7f5cd001371c4e0/tile_1769643002074.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207113900 +0000" stop="20261208233000 +0000" channel="PlutoTVCineCrime.us@BR">
     <title lang="pt">Pluto TV Cine Crime</title>
     <sub-title lang="pt">Pluto TV Cine Crime</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2243,7 +3289,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207060300 +0000" stop="20261209233000 +0000" channel="PlutoTVCineCrime.us@BR">
+  <programme start="20261207113900 +0000" stop="20261209233000 +0000" channel="PlutoTVCineCrime.us@BR">
     <title lang="pt">Pluto TV Cine Crime</title>
     <sub-title lang="pt">Pluto TV Cine Crime</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2255,7 +3301,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206030700 +0000" channel="PlutoTVCineDrama.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206094000 +0000" channel="PlutoTVCineDrama.us@BR">
     <title lang="pt">Pluto TV Cine Drama</title>
     <sub-title lang="pt">Pluto TV Cine Drama</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2265,72 +3311,6 @@
     <icon src="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206030700 +0000" stop="20261206050700 +0000" channel="PlutoTVCineDrama.us@BR">
-    <title lang="pt">O Operário</title>
-    <sub-title lang="pt">O Operário</sub-title>
-    <desc lang="pt">Trevor não dorme há um ano. Quando bilhetes começam a aparecer em sua casa e alucinações começam a causar acidentes, ele tenta descobrir se há algum plano para deixá-lo louco ou se seu cansaço o fez perder a cabeça.</desc>
-    <date>00010101</date>
-    <category lang="pt">Thriller</category>
-    <category lang="pt">Thriller</category>
-    <icon src="https://images.pluto.tv/series/600ae5a1ce98800013ec532c/tile_1778086082209.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A16</value>
-    </rating>
-  </programme>
-  <programme start="20261206050700 +0000" stop="20261206070300 +0000" channel="PlutoTVCineDrama.us@BR">
-    <title lang="pt">Fora de Controle</title>
-    <sub-title lang="pt">Fora de Controle</sub-title>
-    <desc lang="pt">A história de como um acidente de carro em Nova York se transforma em uma guerra entre um jovem advogado e um empresário.</desc>
-    <credits>
-      <actor>Ben Affleck</actor>
-      <actor>Samuel L. Jackson</actor>
-      <actor>Toni Collette</actor>
-      <actor>Sydney Pollack</actor>
-      <actor>William Hurt</actor>
-      <actor>Amanda Peet</actor>
-      <actor>Richard Jenkins</actor>
-      <actor>Jennifer Dundas</actor>
-      <actor>Kim Stauton</actor>
-      <actor>John Benjamin Hickey</actor>
-    </credits>
-    <date>20020412</date>
-    <category lang="pt">Thriller</category>
-    <category lang="pt">Thriller</category>
-    <icon src="https://images.pluto.tv/series/63232e796cb7a00013a61433/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A12</value>
-    </rating>
-  </programme>
-  <programme start="20261206070300 +0000" stop="20261206094000 +0000" channel="PlutoTVCineDrama.us@BR">
-    <title lang="pt">O Homem que Fazia Chover</title>
-    <sub-title lang="pt">O Homem que Fazia Chover</sub-title>
-    <desc lang="pt">Matt Damon interpreta Rudy Baylor, um advogado novato que se deslumbra num caso com figurões. Contra ele: um exército de peritos da lei. Ao lado de Rudy: Deck Shifflet, um ranzinza “paradvogado” especializado em ser reprovado no exame da OAB.</desc>
-    <credits>
-      <actor>Danny DeVito</actor>
-      <actor>Claire Danes</actor>
-      <actor>Jon Voight</actor>
-      <actor>Teresa Wright</actor>
-      <actor>Virginia Madsen</actor>
-      <actor>Matt Damon</actor>
-      <actor>Mary Kay Place</actor>
-      <actor>Dean Stockwell</actor>
-      <actor>Mickey Rourke</actor>
-      <actor>Andrew Shue</actor>
-    </credits>
-    <date>19971118</date>
-    <category lang="pt">Thriller</category>
-    <category lang="pt">Thriller</category>
-    <icon src="https://images.pluto.tv/series/600ae7fe2816a5001aa14644/tile_1778103722643.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>12</value>
     </rating>
   </programme>
   <programme start="20261206094000 +0000" stop="20261206110400 +0000" channel="PlutoTVCineDrama.us@BR">
@@ -2548,7 +3528,91 @@
       <value>A18</value>
     </rating>
   </programme>
-  <programme start="20261207065300 +0000" stop="20261208233000 +0000" channel="PlutoTVCineDrama.us@BR">
+  <programme start="20261207065300 +0000" stop="20261207083200 +0000" channel="PlutoTVCineDrama.us@BR">
+    <title lang="pt">Oeste Sem Lei</title>
+    <sub-title lang="pt">Oeste Sem Lei</sub-title>
+    <desc lang="pt">Um jovem escocês viaja pelos Estados Unidos em busca da mulher que ama, atraindo a atenção de um fora-da-lei que está disposto a servir de guia.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6aac03497a5624e68d87813c/tile_1789657929886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207065300 +0000" stop="20261207083200 +0000" channel="PlutoTVCineDrama.us@BR">
+    <title lang="pt">Oeste Sem Lei</title>
+    <sub-title lang="pt">Oeste Sem Lei</sub-title>
+    <desc lang="pt">Um jovem escocês viaja pelos Estados Unidos em busca da mulher que ama, atraindo a atenção de um fora-da-lei que está disposto a servir de guia.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6aac03497a5624e68d87813c/tile_1789657929886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207083200 +0000" stop="20261207104700 +0000" channel="PlutoTVCineDrama.us@BR">
+    <title lang="pt">Entre o Céu e o Inferno</title>
+    <sub-title lang="pt">Entre o Céu e o Inferno</sub-title>
+    <desc lang="pt">Neste conto de amor, o indicado ao Oscar® * Samuel L. Jackson e Christina Ricci buscam a redenção no sul por meio do poder do blues e da transcendência de uma amizade improvável.</desc>
+    <date>00010101</date>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Independent Drama</category>
+    <icon src="https://images.pluto.tv/series/60de2cfd3988a50013b725c1/tile_1781456402298.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261207083200 +0000" stop="20261207104700 +0000" channel="PlutoTVCineDrama.us@BR">
+    <title lang="pt">Entre o Céu e o Inferno</title>
+    <sub-title lang="pt">Entre o Céu e o Inferno</sub-title>
+    <desc lang="pt">Neste conto de amor, o indicado ao Oscar® * Samuel L. Jackson e Christina Ricci buscam a redenção no sul por meio do poder do blues e da transcendência de uma amizade improvável.</desc>
+    <date>00010101</date>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Independent Drama</category>
+    <icon src="https://images.pluto.tv/series/60de2cfd3988a50013b725c1/tile_1781456402298.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261207104700 +0000" stop="20261207132000 +0000" channel="PlutoTVCineDrama.us@BR">
+    <title lang="pt">A Última Fortaleza</title>
+    <sub-title lang="pt">A Última Fortaleza</sub-title>
+    <desc lang="pt">Seu serviço ao seu país o tornou um herói. Um erro o tornou prisioneiro. Para o General Eugene Irwin (Redford), é apenas uma questão de cumprir sua sentença, até que ele descobre que seus colegas de cela estão sendo assassinatos.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Thrillers</category>
+    <icon src="https://images.pluto.tv/series/600ae59ece98800013ec52e8/tile_1786533841376.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261207104700 +0000" stop="20261207132000 +0000" channel="PlutoTVCineDrama.us@BR">
+    <title lang="pt">A Última Fortaleza</title>
+    <sub-title lang="pt">A Última Fortaleza</sub-title>
+    <desc lang="pt">Seu serviço ao seu país o tornou um herói. Um erro o tornou prisioneiro. Para o General Eugene Irwin (Redford), é apenas uma questão de cumprir sua sentença, até que ele descobre que seus colegas de cela estão sendo assassinatos.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Thrillers</category>
+    <icon src="https://images.pluto.tv/series/600ae59ece98800013ec52e8/tile_1786533841376.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261207132000 +0000" stop="20261208233000 +0000" channel="PlutoTVCineDrama.us@BR">
     <title lang="pt">Pluto TV Cine Drama</title>
     <sub-title lang="pt">Pluto TV Cine Drama</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2560,7 +3624,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207065300 +0000" stop="20261209233000 +0000" channel="PlutoTVCineDrama.us@BR">
+  <programme start="20261207132000 +0000" stop="20261209233000 +0000" channel="PlutoTVCineDrama.us@BR">
     <title lang="pt">Pluto TV Cine Drama</title>
     <sub-title lang="pt">Pluto TV Cine Drama</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2572,7 +3636,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206020500 +0000" channel="PlutoTVCineFamilia.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206081300 +0000" channel="PlutoTVCineFamilia.us@BR">
     <title lang="pt">Pluto TV Cine Família</title>
     <sub-title lang="pt">Pluto TV Cine Família</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2582,48 +3646,6 @@
     <icon src="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/featuredImage_1788969213886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206020500 +0000" stop="20261206040300 +0000" channel="PlutoTVCineFamilia.us@BR">
-    <title lang="pt">E Agora? A Mamãe Saiu de Férias! 2... E Levou a Família</title>
-    <sub-title lang="pt">E Agora? A Mamãe Saiu de Férias! 2... E Levou a Família</sub-title>
-    <desc lang="pt">Carlo é casado e tem dois filhos, está desempregado e tem uma vida insatisfatória. Sua esposa Giulia, tem uma oferta de emprego na Suécia dias antes do Natal. Por conta disso a família decide usar a velha van para tirar férias e ir até o país destinado.</desc>
-    <date>00010101</date>
-    <category lang="pt">Children &amp; Family</category>
-    <category lang="pt">Family Comedies</category>
-    <icon src="https://images.pluto.tv/series/65e9e1b4ea323e0013d095af/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme start="20261206040300 +0000" stop="20261206061500 +0000" channel="PlutoTVCineFamilia.us@BR">
-    <title lang="pt">Enquanto Houver Esperança</title>
-    <sub-title lang="pt">Enquanto Houver Esperança</sub-title>
-    <desc lang="pt">Esta é a história de Angélica, uma garota de 16 anos que está lutando contra um tipo raro de câncer, sua luta para tentar viver uma vida normal e sua esperança de encontrar seu primeiro amor verdadeiro antes que seja tarde demais.</desc>
-    <date>00010101</date>
-    <category lang="pt">Children &amp; Family</category>
-    <category lang="pt">Family Dramas</category>
-    <icon src="https://images.pluto.tv/series/5fa15a8388d408001aa8f163/tile_1769802482803.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A10</value>
-    </rating>
-  </programme>
-  <programme start="20261206061500 +0000" stop="20261206081300 +0000" channel="PlutoTVCineFamilia.us@BR">
-    <title lang="pt">Jogo da Vida</title>
-    <sub-title lang="pt">Jogo da Vida</sub-title>
-    <desc lang="pt">Um jovem debate entre as expectativas tradicionais de sua família indo-canadense e seu sonho de jogar hóquei.</desc>
-    <date>00010101</date>
-    <category lang="pt">Comedy</category>
-    <category lang="pt">Sports Comedies</category>
-    <icon src="https://images.pluto.tv/series/5f85f51d377682001a587ff4/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A12</value>
     </rating>
   </programme>
   <programme start="20261206081300 +0000" stop="20261206102400 +0000" channel="PlutoTVCineFamilia.us@BR">
@@ -2846,7 +3868,111 @@
       <value>A10</value>
     </rating>
   </programme>
-  <programme start="20261207064000 +0000" stop="20261208233000 +0000" channel="PlutoTVCineFamilia.us@BR">
+  <programme start="20261207064000 +0000" stop="20261207081900 +0000" channel="PlutoTVCineFamilia.us@BR">
+    <title lang="pt">A Intelectual E O Fera</title>
+    <sub-title lang="pt">A Intelectual E O Fera</sub-title>
+    <desc lang="pt">As faíscas voam entre uma mulher e um manda-chuva corporativo enquanto ela tenta salvar a reputação dêle de egoísta.</desc>
+    <credits>
+      <actor>Nicola Posener</actor>
+      <actor>Jake Stormoen</actor>
+      <actor>Aubrey Reynolds</actor>
+    </credits>
+    <date>20210423</date>
+    <category lang="pt">Romance</category>
+    <category lang="pt">Romantic Comedies</category>
+    <icon src="https://images.pluto.tv/series/670557047dcabd001313a64a/tile_1769709253995.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A10</value>
+    </rating>
+  </programme>
+  <programme start="20261207064000 +0000" stop="20261207081900 +0000" channel="PlutoTVCineFamilia.us@BR">
+    <title lang="pt">A Intelectual E O Fera</title>
+    <sub-title lang="pt">A Intelectual E O Fera</sub-title>
+    <desc lang="pt">As faíscas voam entre uma mulher e um manda-chuva corporativo enquanto ela tenta salvar a reputação dêle de egoísta.</desc>
+    <credits>
+      <actor>Nicola Posener</actor>
+      <actor>Jake Stormoen</actor>
+      <actor>Aubrey Reynolds</actor>
+    </credits>
+    <date>20210423</date>
+    <category lang="pt">Romance</category>
+    <category lang="pt">Romantic Comedies</category>
+    <icon src="https://images.pluto.tv/series/670557047dcabd001313a64a/tile_1769709253995.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A10</value>
+    </rating>
+  </programme>
+  <programme start="20261207081900 +0000" stop="20261207100300 +0000" channel="PlutoTVCineFamilia.us@BR">
+    <title lang="pt">Uma Canção de Natal</title>
+    <sub-title lang="pt">Uma Canção de Natal</sub-title>
+    <desc lang="pt">Charlotte é nova na cidade e acontece que sua mãe tornou-se íntima do pai de quem parece que ela se tornará sua pior inimiga.</desc>
+    <date>00010101</date>
+    <category lang="pt">Children &amp; Family</category>
+    <category lang="pt">Family Dramas</category>
+    <icon src="https://images.pluto.tv/series/6140ff35d982620013b98666/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20261207081900 +0000" stop="20261207100300 +0000" channel="PlutoTVCineFamilia.us@BR">
+    <title lang="pt">Uma Canção de Natal</title>
+    <sub-title lang="pt">Uma Canção de Natal</sub-title>
+    <desc lang="pt">Charlotte é nova na cidade e acontece que sua mãe tornou-se íntima do pai de quem parece que ela se tornará sua pior inimiga.</desc>
+    <date>00010101</date>
+    <category lang="pt">Children &amp; Family</category>
+    <category lang="pt">Family Dramas</category>
+    <icon src="https://images.pluto.tv/series/6140ff35d982620013b98666/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20261207100300 +0000" stop="20261207112800 +0000" channel="PlutoTVCineFamilia.us@BR">
+    <title lang="pt">Encontrando o Amor em Nebraska</title>
+    <sub-title lang="pt">Encontrando o Amor em Nebraska</sub-title>
+    <desc lang="pt">Kennedy Blaine, uma garota californiana, herda um rancho na pequena cidade de Valentine, em Nebraska. Antes de vender a propriedade, ela decide passar o verão no rancho e aprender mais sobre sua família.</desc>
+    <credits>
+      <actor>Michaela Mcmanus</actor>
+      <actor>Diogo Morgado</actor>
+      <actor>Hunter Cross</actor>
+    </credits>
+    <date>20160909</date>
+    <category lang="pt">Romance</category>
+    <category lang="pt">Romantic Dramas</category>
+    <icon src="https://images.pluto.tv/series/5f9af7d579094d001ae6de1a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207100300 +0000" stop="20261207112800 +0000" channel="PlutoTVCineFamilia.us@BR">
+    <title lang="pt">Encontrando o Amor em Nebraska</title>
+    <sub-title lang="pt">Encontrando o Amor em Nebraska</sub-title>
+    <desc lang="pt">Kennedy Blaine, uma garota californiana, herda um rancho na pequena cidade de Valentine, em Nebraska. Antes de vender a propriedade, ela decide passar o verão no rancho e aprender mais sobre sua família.</desc>
+    <credits>
+      <actor>Michaela Mcmanus</actor>
+      <actor>Diogo Morgado</actor>
+      <actor>Hunter Cross</actor>
+    </credits>
+    <date>20160909</date>
+    <category lang="pt">Romance</category>
+    <category lang="pt">Romantic Dramas</category>
+    <icon src="https://images.pluto.tv/series/5f9af7d579094d001ae6de1a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207112800 +0000" stop="20261208233000 +0000" channel="PlutoTVCineFamilia.us@BR">
     <title lang="pt">Pluto TV Cine Família</title>
     <sub-title lang="pt">Pluto TV Cine Família</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2858,7 +3984,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207064000 +0000" stop="20261209233000 +0000" channel="PlutoTVCineFamilia.us@BR">
+  <programme start="20261207112800 +0000" stop="20261209233000 +0000" channel="PlutoTVCineFamilia.us@BR">
     <title lang="pt">Pluto TV Cine Família</title>
     <sub-title lang="pt">Pluto TV Cine Família</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2870,7 +3996,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206025600 +0000" channel="PlutoTVCineInspiracao.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206094600 +0000" channel="PlutoTVCineInspiracao.us@BR">
     <title lang="pt">Pluto TV Cine Inspiração</title>
     <sub-title lang="pt">Pluto TV Cine Inspiração</sub-title>
     <desc lang="pt">no info available</desc>
@@ -2880,72 +4006,6 @@
     <icon src="https://images.pluto.tv/channels/5fa991b1f09e020007e78626/featuredImage_1748874366701.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206025600 +0000" stop="20261206044700 +0000" channel="PlutoTVCineInspiracao.us@BR">
-    <title lang="pt">O Que Fazer?</title>
-    <sub-title lang="pt">O Que Fazer?</sub-title>
-    <desc lang="pt">Henry Altmann, zangado como sempre, acorda com uma dor de cabeça terrível. Uma nova médica, Sharon Gill, irá vê-lo. Quando Sharon conhece Henry, ele a repreende até que, exasperada, ela diz a ele que provavelmente ele tem apenas 90 minutos de vida.</desc>
-    <date>00010101</date>
-    <category lang="pt">Drama</category>
-    <category lang="pt">Dramedy</category>
-    <icon src="https://images.pluto.tv/series/65f9bae26c2b070013769831/tile_1770828481907.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A18</value>
-    </rating>
-  </programme>
-  <programme start="20261206044700 +0000" stop="20261206053700 +0000" channel="PlutoTVCineInspiracao.us@BR">
-    <title lang="pt">Bibleman - Uma Luz Na Escuridão</title>
-    <sub-title lang="pt">Bibleman - Uma Luz Na Escuridão</sub-title>
-    <desc lang="pt">Em um momento difícil as palavras de um livro deram a Mike o desejo de conhecer a Deus. Com seu plano malvado impedido por Bibleman, Primordius Drool volta para o esgoto que saiu e é substituído por um vilão mais perigoso.</desc>
-    <date>00010101</date>
-    <category lang="pt">Children &amp; Family</category>
-    <category lang="pt">Family Adventures</category>
-    <icon src="https://images.pluto.tv/series/6091707d6a72b000130d14b8/tile_1769644802319.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme start="20261206053700 +0000" stop="20261206073400 +0000" channel="PlutoTVCineInspiracao.us@BR">
-    <title lang="pt">Caminho Para a Liberdade</title>
-    <sub-title lang="pt">Caminho Para a Liberdade</sub-title>
-    <desc lang="pt">Para escapar da ocupação nazista na França, um menino, uma menina e um cachorro devem percorrer um caminho perigoso através dos Pirineus até a Espanha.</desc>
-    <credits>
-      <actor>Julius Weckauf</actor>
-      <actor>Nonna Cardoner</actor>
-      <actor>Jonas Baeck</actor>
-      <actor>J. David Hinze</actor>
-      <actor>Lucas Prisor</actor>
-      <actor>David Bredin</actor>
-      <actor>Eric Klotzsch</actor>
-      <actor>Frédéric Vonhof</actor>
-    </credits>
-    <date>20220217</date>
-    <category lang="pt">Drama</category>
-    <category lang="pt">War Drama</category>
-    <icon src="https://images.pluto.tv/series/67588ceac394bf001329708c/tile_1769716081970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A12</value>
-    </rating>
-  </programme>
-  <programme start="20261206073400 +0000" stop="20261206094600 +0000" channel="PlutoTVCineInspiracao.us@BR">
-    <title lang="pt">Os Meninos Que Enganavam Nazistas</title>
-    <sub-title lang="pt">Os Meninos Que Enganavam Nazistas</sub-title>
-    <desc lang="pt">Dois irmãos judeus fogem por toda a França durante a ocupação alemã na Segunda Guerra Mundial, tentando encontrar sua família novamente.</desc>
-    <date>00010101</date>
-    <category lang="pt">Drama</category>
-    <category lang="pt">Inspirational Drama</category>
-    <icon src="https://images.pluto.tv/series/6882501499a2f3e74a9e86ad/tile_1784753282279.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A12</value>
     </rating>
   </programme>
   <programme start="20261206094600 +0000" stop="20261206120700 +0000" channel="PlutoTVCineInspiracao.us@BR">
@@ -3226,7 +4286,87 @@
       <value>A14</value>
     </rating>
   </programme>
-  <programme start="20261207065000 +0000" stop="20261208233000 +0000" channel="PlutoTVCineInspiracao.us@BR">
+  <programme start="20261207065000 +0000" stop="20261207095900 +0000" channel="PlutoTVCineInspiracao.us@BR">
+    <title lang="pt">Jesus</title>
+    <sub-title lang="pt">Jesus</sub-title>
+    <desc lang="pt">A vida e a época de Jesus de Nazaré, desde a sua humilde origem como carpinteiro até seu destino como filho de Deus, são a razão desta produção. Quando seu pai morre, Maria diz a Jesus que chegou a hora de realizar a sua profecia</desc>
+    <credits>
+      <actor>Jeremy Sisto</actor>
+      <actor>Debra Messing</actor>
+      <actor>Jacqueline Bisset</actor>
+      <actor>Gary Oldman</actor>
+      <actor>Claudio Amendola</actor>
+      <actor>G.W. Bailey</actor>
+      <actor>Luca Zingaretti</actor>
+      <actor>Luca Barbareschi</actor>
+      <actor>Christian Kohlund</actor>
+      <actor>Elen...</actor>
+    </credits>
+    <date>19990101</date>
+    <category lang="pt">Faith &amp; Spirituality</category>
+    <category lang="pt">Faith &amp; Spirituality</category>
+    <icon src="https://images.pluto.tv/series/6410cf788a5b2f00139acd28/tile_1769729761577.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207065000 +0000" stop="20261207095900 +0000" channel="PlutoTVCineInspiracao.us@BR">
+    <title lang="pt">Jesus</title>
+    <sub-title lang="pt">Jesus</sub-title>
+    <desc lang="pt">A vida e a época de Jesus de Nazaré, desde a sua humilde origem como carpinteiro até seu destino como filho de Deus, são a razão desta produção. Quando seu pai morre, Maria diz a Jesus que chegou a hora de realizar a sua profecia</desc>
+    <credits>
+      <actor>Jeremy Sisto</actor>
+      <actor>Debra Messing</actor>
+      <actor>Jacqueline Bisset</actor>
+      <actor>Gary Oldman</actor>
+      <actor>Claudio Amendola</actor>
+      <actor>G.W. Bailey</actor>
+      <actor>Luca Zingaretti</actor>
+      <actor>Luca Barbareschi</actor>
+      <actor>Christian Kohlund</actor>
+      <actor>Elen...</actor>
+    </credits>
+    <date>19990101</date>
+    <category lang="pt">Faith &amp; Spirituality</category>
+    <category lang="pt">Faith &amp; Spirituality</category>
+    <icon src="https://images.pluto.tv/series/6410cf788a5b2f00139acd28/tile_1769729761577.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207095900 +0000" stop="20261207115200 +0000" channel="PlutoTVCineInspiracao.us@BR">
+    <title lang="pt">Jeremias</title>
+    <sub-title lang="pt">Jeremias</sub-title>
+    <desc lang="pt">Para alertar o povo de Jerusalém da destruição de sua cidade, Jeremias, abandona sua familia, mesmo perseguido e chamado de traidor testemunha sua invasão e a prisão do povo pelos persas.</desc>
+    <date>00010101</date>
+    <category lang="pt">Faith &amp; Spirituality</category>
+    <category lang="pt">Faith &amp; Spirituality</category>
+    <icon src="https://images.pluto.tv/series/6410cf708a5b2f00139acaa2/tile_1769729761420.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207095900 +0000" stop="20261207115200 +0000" channel="PlutoTVCineInspiracao.us@BR">
+    <title lang="pt">Jeremias</title>
+    <sub-title lang="pt">Jeremias</sub-title>
+    <desc lang="pt">Para alertar o povo de Jerusalém da destruição de sua cidade, Jeremias, abandona sua familia, mesmo perseguido e chamado de traidor testemunha sua invasão e a prisão do povo pelos persas.</desc>
+    <date>00010101</date>
+    <category lang="pt">Faith &amp; Spirituality</category>
+    <category lang="pt">Faith &amp; Spirituality</category>
+    <icon src="https://images.pluto.tv/series/6410cf708a5b2f00139acaa2/tile_1769729761420.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207115200 +0000" stop="20261208233000 +0000" channel="PlutoTVCineInspiracao.us@BR">
     <title lang="pt">Pluto TV Cine Inspiração</title>
     <sub-title lang="pt">Pluto TV Cine Inspiração</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3238,7 +4378,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207065000 +0000" stop="20261209233000 +0000" channel="PlutoTVCineInspiracao.us@BR">
+  <programme start="20261207115200 +0000" stop="20261209233000 +0000" channel="PlutoTVCineInspiracao.us@BR">
     <title lang="pt">Pluto TV Cine Inspiração</title>
     <sub-title lang="pt">Pluto TV Cine Inspiração</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3250,7 +4390,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206031630 +0000" channel="PlutoTVCineSucessos.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206081330 +0000" channel="PlutoTVCineSucessos.us@BR">
     <title lang="pt">Pluto TV Cine Sucessos</title>
     <sub-title lang="pt">Pluto TV Cine Sucessos</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3260,40 +4400,6 @@
     <icon src="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206031630 +0000" stop="20261206050930 +0000" channel="PlutoTVCineSucessos.us@BR">
-    <title lang="pt">Motoqueiro Fantasma: Espírito de Vingança</title>
-    <sub-title lang="pt">Motoqueiro Fantasma: Espírito de Vingança</sub-title>
-    <desc lang="pt">Nove anos após se transformar no temido Motoqueiro Fantasma, Johnny Blaze se refugia para tentar controlar sua maldição e deixá-la escondida da maioria das pessoas. Ele leva uma vida solitária, até ser obrigado a entrar em ação novamente.</desc>
-    <credits>
-      <actor>Cage</actor>
-      <actor>Elba</actor>
-      <actor>Idris</actor>
-      <actor>Nicolas</actor>
-    </credits>
-    <date>20120315</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Comic Books and Superheroes</category>
-    <icon src="https://images.pluto.tv/series/604b9214b2b870001a05f48e/tile_1777632121824.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261206050930 +0000" stop="20261206081330 +0000" channel="PlutoTVCineSucessos.us@BR">
-    <title lang="pt">Sangue Negro</title>
-    <sub-title lang="pt">Sangue Negro</sub-title>
-    <desc lang="pt">Daniel Plainview e o filho são extratores independentes de petróleo que procuram jazidas na Califórnia na virada do século 20. A briga deles com um jovem pregador igualmente ambicioso vira o centro de uma jornada assustadora e cômica rumo à loucura.</desc>
-    <date>00010101</date>
-    <category lang="pt">Drama</category>
-    <category lang="pt">Independent Drama</category>
-    <icon src="https://images.pluto.tv/series/6aac266bef1ef94779dc3c58/tile_1794603242169.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A16</value>
     </rating>
   </programme>
   <programme start="20261206081330 +0000" stop="20261206102030 +0000" channel="PlutoTVCineSucessos.us@BR">
@@ -3532,7 +4638,115 @@
       <value>A14</value>
     </rating>
   </programme>
-  <programme start="20261207064515 +0000" stop="20261208233000 +0000" channel="PlutoTVCineSucessos.us@BR">
+  <programme start="20261207064515 +0000" stop="20261207084115 +0000" channel="PlutoTVCineSucessos.us@BR">
+    <title lang="pt">DRAGÃO</title>
+    <sub-title lang="pt">DRAGÃO</sub-title>
+    <desc lang="pt">Liu Jin-xi (Donnie Yen) é um artesão de uma vila cuja vida tranquila é irremediavelmente abalada pela chegada de dois bandidos conhecidos na mercearia local.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Foreign Action &amp; Adventure</category>
+    <icon src="https://images.pluto.tv/series/65492f56727df0001a1b8ca3/tile_1777998602473.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207064515 +0000" stop="20261207084115 +0000" channel="PlutoTVCineSucessos.us@BR">
+    <title lang="pt">DRAGÃO</title>
+    <sub-title lang="pt">DRAGÃO</sub-title>
+    <desc lang="pt">Liu Jin-xi (Donnie Yen) é um artesão de uma vila cuja vida tranquila é irremediavelmente abalada pela chegada de dois bandidos conhecidos na mercearia local.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Foreign Action &amp; Adventure</category>
+    <icon src="https://images.pluto.tv/series/65492f56727df0001a1b8ca3/tile_1777998602473.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207084115 +0000" stop="20261207103615 +0000" channel="PlutoTVCineSucessos.us@BR">
+    <title lang="pt">Rota De Fuga 3: O Resgate</title>
+    <sub-title lang="pt">Rota De Fuga 3: O Resgate</sub-title>
+    <desc lang="pt">Depois de ser contratado para resgatar a filha dum importante empresário de Hong Kong, de uma prisão na Letônia, a namorada de Ray Breslin é capturada.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6aac01e1ef1ef94779d4bd02/tile_1789657570558.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207084115 +0000" stop="20261207103615 +0000" channel="PlutoTVCineSucessos.us@BR">
+    <title lang="pt">Rota De Fuga 3: O Resgate</title>
+    <sub-title lang="pt">Rota De Fuga 3: O Resgate</sub-title>
+    <desc lang="pt">Depois de ser contratado para resgatar a filha dum importante empresário de Hong Kong, de uma prisão na Letônia, a namorada de Ray Breslin é capturada.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6aac01e1ef1ef94779d4bd02/tile_1789657570558.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207103615 +0000" stop="20261207123715 +0000" channel="PlutoTVCineSucessos.us@BR">
+    <title lang="pt">Carga Explosiva 3</title>
+    <sub-title lang="pt">Carga Explosiva 3</sub-title>
+    <desc lang="pt">Frank Martin é obrigado a conduzir Valentina, a filha de Leonid Vasilev, o chefe da Agência de Proteção Ambiental da Ucrânia, de Marselha a Odessa, além de dois sacos de conteúdo suspeito.</desc>
+    <credits>
+      <actor>Jason Statham</actor>
+      <actor>Robert Knepper</actor>
+      <actor>Natalya Rudakova</actor>
+      <actor>François Berléand</actor>
+      <actor>Jeroen Krabbé</actor>
+      <actor>Alex Kobold</actor>
+      <actor>David Atrakchi</actor>
+      <actor>Yann Sundberg</actor>
+      <actor>Eriq Ebouaney</actor>
+      <actor>David Kammenos</actor>
+    </credits>
+    <date>20080101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Thrillers</category>
+    <icon src="https://images.pluto.tv/series/5f996ee6fdb601001af04efc/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207103615 +0000" stop="20261207123715 +0000" channel="PlutoTVCineSucessos.us@BR">
+    <title lang="pt">Carga Explosiva 3</title>
+    <sub-title lang="pt">Carga Explosiva 3</sub-title>
+    <desc lang="pt">Frank Martin é obrigado a conduzir Valentina, a filha de Leonid Vasilev, o chefe da Agência de Proteção Ambiental da Ucrânia, de Marselha a Odessa, além de dois sacos de conteúdo suspeito.</desc>
+    <credits>
+      <actor>Jason Statham</actor>
+      <actor>Robert Knepper</actor>
+      <actor>Natalya Rudakova</actor>
+      <actor>François Berléand</actor>
+      <actor>Jeroen Krabbé</actor>
+      <actor>Alex Kobold</actor>
+      <actor>David Atrakchi</actor>
+      <actor>Yann Sundberg</actor>
+      <actor>Eriq Ebouaney</actor>
+      <actor>David Kammenos</actor>
+    </credits>
+    <date>20080101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Thrillers</category>
+    <icon src="https://images.pluto.tv/series/5f996ee6fdb601001af04efc/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207123715 +0000" stop="20261208233000 +0000" channel="PlutoTVCineSucessos.us@BR">
     <title lang="pt">Pluto TV Cine Sucessos</title>
     <sub-title lang="pt">Pluto TV Cine Sucessos</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3544,7 +4758,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207064515 +0000" stop="20261209233000 +0000" channel="PlutoTVCineSucessos.us@BR">
+  <programme start="20261207123715 +0000" stop="20261209233000 +0000" channel="PlutoTVCineSucessos.us@BR">
     <title lang="pt">Pluto TV Cine Sucessos</title>
     <sub-title lang="pt">Pluto TV Cine Sucessos</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3556,7 +4770,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206033600 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206090800 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
     <title lang="pt">Pluto TV Ficção Científica</title>
     <sub-title lang="pt">Pluto TV Ficção Científica</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3566,60 +4780,6 @@
     <icon src="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206033600 +0000" stop="20261206053200 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
-    <title lang="pt">Timecop: O Guardião do Tempo</title>
-    <sub-title lang="pt">Timecop: O Guardião do Tempo</sub-title>
-    <desc lang="pt">Max Walker, um oficial de uma agência de segurança que regula as viagens no tempo, deve lutar por sua vida contra um político sombrio que pretende mudar o passado para controlar o futuro.</desc>
-    <credits>
-      <actor>Jean-Claude Van Damme</actor>
-      <actor>Mia Sara</actor>
-      <actor>Ron Silver</actor>
-      <actor>Bruce McGill</actor>
-      <actor>Gloria Reuben</actor>
-      <actor>Scott Bellis</actor>
-      <actor>Jason Schombing</actor>
-      <actor>Scott Lawrence</actor>
-      <actor>Kenneth Welsh</actor>
-      <actor>Brent Woolsey</actor>
-    </credits>
-    <date>19940916</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Action Thrillers</category>
-    <icon src="https://images.pluto.tv/series/682245301426f2773e953e99/tile_1776890528760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
-    </rating>
-  </programme>
-  <programme start="20261206053200 +0000" stop="20261206080100 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
-    <title lang="pt">Star Trek</title>
-    <sub-title lang="pt">Star Trek</sub-title>
-    <desc lang="pt">Quando o romulano Nero vem do futuro para se vingar da Federação, os rivais Kirk e Spock precisam trabalhar juntos para impedi-lo de destruir tudo o que conhecem.</desc>
-    <date>00010101</date>
-    <category lang="pt">Sci-Fi &amp; Fantasy</category>
-    <category lang="pt">Sci-Fi Dramas</category>
-    <icon src="https://images.pluto.tv/series/6a8899287a5624e68d9e48f5/tile_1787592605092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
-    </rating>
-  </programme>
-  <programme start="20261206080100 +0000" stop="20261206090800 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
-    <title lang="pt">Guardiões Espaciais: Origem</title>
-    <sub-title lang="pt">Guardiões Espaciais: Origem</sub-title>
-    <desc lang="pt">Dakota, o Patrulheiro Original, tem a missão de viajar no tempo para impedir que o programa Patrulheiro Espacial jamais exista, uma missão que impacta toda a galáxia.</desc>
-    <date>00010101</date>
-    <category lang="pt">Sci-Fi &amp; Fantasy</category>
-    <category lang="pt">Sci-Fi Dramas</category>
-    <icon src="https://images.pluto.tv/series/6a2705f09ee0ad741b7b6a85/tile_1780942321502.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
     </rating>
   </programme>
   <programme start="20261206090800 +0000" stop="20261206105900 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
@@ -3846,7 +5006,119 @@
       <value>A10</value>
     </rating>
   </programme>
-  <programme start="20261207051600 +0000" stop="20261208233000 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+  <programme start="20261207051600 +0000" stop="20261207065800 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+    <title lang="pt">Planeta dos Tubarões</title>
+    <sub-title lang="pt">Planeta dos Tubarões</sub-title>
+    <desc lang="pt">Em um futuro próximo, o derretimento glacial cobrirá 98% da massa terrestre. Tubarões floresceram e agora dominam o planeta, operando como uma enorme escola liderada por um tubarão alfa mutante.</desc>
+    <date>00010101</date>
+    <category lang="pt">Sci-Fi &amp; Fantasy</category>
+    <category lang="pt">Supernatural Sci-Fi</category>
+    <icon src="https://images.pluto.tv/series/61701ff495ce3f001a3309a0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207051600 +0000" stop="20261207065800 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+    <title lang="pt">Planeta dos Tubarões</title>
+    <sub-title lang="pt">Planeta dos Tubarões</sub-title>
+    <desc lang="pt">Em um futuro próximo, o derretimento glacial cobrirá 98% da massa terrestre. Tubarões floresceram e agora dominam o planeta, operando como uma enorme escola liderada por um tubarão alfa mutante.</desc>
+    <date>00010101</date>
+    <category lang="pt">Sci-Fi &amp; Fantasy</category>
+    <category lang="pt">Supernatural Sci-Fi</category>
+    <icon src="https://images.pluto.tv/series/61701ff495ce3f001a3309a0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207065800 +0000" stop="20261207083400 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+    <title lang="pt">Maldita Aranha Assassina</title>
+    <sub-title lang="pt">Maldita Aranha Assassina</sub-title>
+    <desc lang="pt">A cidade de Los Angeles tem um grande problema pela frente. Uma aranha gigante acaba de escapar de um laboratório e está aterrorizando os moradores da cidade.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/66bf653b9322c00013e60f84/tile_1769815081737.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207065800 +0000" stop="20261207083400 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+    <title lang="pt">Maldita Aranha Assassina</title>
+    <sub-title lang="pt">Maldita Aranha Assassina</sub-title>
+    <desc lang="pt">A cidade de Los Angeles tem um grande problema pela frente. Uma aranha gigante acaba de escapar de um laboratório e está aterrorizando os moradores da cidade.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/66bf653b9322c00013e60f84/tile_1769815081737.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207083400 +0000" stop="20261207104300 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+    <title lang="pt">O Preço do Amanhã</title>
+    <sub-title lang="pt">O Preço do Amanhã</sub-title>
+    <desc lang="pt">Em um futuro onde as pessoas param de envelhecer aos 25 anos, o dinheiro pode comprar juventude imortal. Will Salas é acusado de assassinato e foge com um refém que talvez possa quebrar o sistema.</desc>
+    <date>00010101</date>
+    <category lang="pt">Sci-Fi &amp; Fantasy</category>
+    <category lang="pt">Fantasy</category>
+    <icon src="https://images.pluto.tv/series/68f63ac00966c2fd46f091a5/tile_1760967361898.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207083400 +0000" stop="20261207104300 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+    <title lang="pt">O Preço do Amanhã</title>
+    <sub-title lang="pt">O Preço do Amanhã</sub-title>
+    <desc lang="pt">Em um futuro onde as pessoas param de envelhecer aos 25 anos, o dinheiro pode comprar juventude imortal. Will Salas é acusado de assassinato e foge com um refém que talvez possa quebrar o sistema.</desc>
+    <date>00010101</date>
+    <category lang="pt">Sci-Fi &amp; Fantasy</category>
+    <category lang="pt">Fantasy</category>
+    <icon src="https://images.pluto.tv/series/68f63ac00966c2fd46f091a5/tile_1760967361898.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207104300 +0000" stop="20261207122900 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+    <title lang="pt">Jumper</title>
+    <sub-title lang="pt">Jumper</sub-title>
+    <desc lang="pt">Adolescente descobre ter poderes de teletransporte. Viajando com o poder da mente procura o responsável pela morte da mãe. O governo o descobre. Eles sabem de um menino com o mesmo poder.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6ad10c31a586c4b3c9e50598/tile_1793538722068.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207104300 +0000" stop="20261207122900 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+    <title lang="pt">Jumper</title>
+    <sub-title lang="pt">Jumper</sub-title>
+    <desc lang="pt">Adolescente descobre ter poderes de teletransporte. Viajando com o poder da mente procura o responsável pela morte da mãe. O governo o descobre. Eles sabem de um menino com o mesmo poder.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6ad10c31a586c4b3c9e50598/tile_1793538722068.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207122900 +0000" stop="20261209233000 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
     <title lang="pt">Pluto TV Ficção Científica</title>
     <sub-title lang="pt">Pluto TV Ficção Científica</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3858,7 +5130,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207051600 +0000" stop="20261209233000 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
+  <programme start="20261207122900 +0000" stop="20261208233000 +0000" channel="PlutoTVFiccaoCientifica.us@BR">
     <title lang="pt">Pluto TV Ficção Científica</title>
     <sub-title lang="pt">Pluto TV Ficção Científica</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3870,7 +5142,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206020245 +0000" channel="PlutoTVFilmesAcao.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206095330 +0000" channel="PlutoTVFilmesAcao.us@BR">
     <title lang="pt">Pluto TV Filmes Ação</title>
     <sub-title lang="pt">Pluto TV Filmes Ação</sub-title>
     <desc lang="pt">no info available</desc>
@@ -3880,81 +5152,6 @@
     <icon src="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/featuredImage_1774294580686.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206020245 +0000" stop="20261206041645 +0000" channel="PlutoTVFilmesAcao.us@BR">
-    <title lang="pt">2067</title>
-    <sub-title lang="pt">2067</sub-title>
-    <desc lang="pt">Ethan Whyte é forçado a ir para o futuro para tentar ajudar a humanidade.</desc>
-    <credits>
-      <actor>Aaron Glenane</actor>
-      <actor>Kodi Smit-McPhee</actor>
-      <actor>Ryan Kwanten</actor>
-      <actor>Finn Little</actor>
-      <actor>Matt Testro</actor>
-      <actor>Aidan Gillett</actor>
-      <actor>Deborah Mailman</actor>
-      <actor>Sana'a Shaik</actor>
-      <actor>Damian Walshe-Howling</actor>
-      <actor>Leeanna Walsman</actor>
-    </credits>
-    <date>20201002</date>
-    <category lang="pt">Sci-Fi &amp; Fantasy</category>
-    <category lang="pt">Sci-Fi Dramas</category>
-    <icon src="https://images.pluto.tv/series/6a0c711e7c10648245bd0824/tile_1779200324113.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A12</value>
-    </rating>
-  </programme>
-  <programme start="20261206041645 +0000" stop="20261206060945 +0000" channel="PlutoTVFilmesAcao.us@BR">
-    <title lang="pt">Contra Ataque</title>
-    <sub-title lang="pt">Contra Ataque</sub-title>
-    <desc lang="pt">Um gerente de banco perseguido por um roubo violento que tirou a vida de um colega de trabalho se junta a seu vizinho ex-policial para derrubar o agressor, iniciando um contra-ataque explosivo que leva os três homens ao limite.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Adventures</category>
-    <icon src="https://images.pluto.tv/series/6aac077bda71d9a75f233957/tile_1789659003938.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
-    </rating>
-  </programme>
-  <programme start="20261206060945 +0000" stop="20261206075845 +0000" channel="PlutoTVFilmesAcao.us@BR">
-    <title lang="pt">Alvo Duplo</title>
-    <sub-title lang="pt">Alvo Duplo</sub-title>
-    <desc lang="pt">Dois caras durões e pertencentes a lados opostos da lei vão unir forças para dar um ponto final em uma onda de assassinatos brutais, mas a tarefa não será nada fácil e muito sangue vai rolar.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Crime Action</category>
-    <icon src="https://images.pluto.tv/series/604b9258b2b870001a05fa0e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261206075845 +0000" stop="20261206095330 +0000" channel="PlutoTVFilmesAcao.us@BR">
-    <title lang="pt">Elektra</title>
-    <sub-title lang="pt">Elektra</sub-title>
-    <desc lang="pt">Elektra transforma-se numa letal assassina do Tentáculo. Sua missão é assassinar um homem, mas apaixona-se por ele. Irados, o clã decide que é hora de acabar com a vida de sua ex-integrante.</desc>
-    <credits>
-      <actor>Jennifer Garner</actor>
-      <actor>Goran Visnjic</actor>
-      <actor>Will Yun Lee</actor>
-      <actor>Cary-Hiroyuki Tagawa</actor>
-      <actor>Terence Stamp</actor>
-    </credits>
-    <date>20050114</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Adventures</category>
-    <icon src="https://images.pluto.tv/series/6a2c47b87918fece01993d46/tile_1781286841185.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
     </rating>
   </programme>
   <programme start="20261206095330 +0000" stop="20261206120730 +0000" channel="PlutoTVFilmesAcao.us@BR">
@@ -4208,7 +5405,115 @@
       <value>A18</value>
     </rating>
   </programme>
-  <programme start="20261207055515 +0000" stop="20261208233000 +0000" channel="PlutoTVFilmesAcao.us@BR">
+  <programme start="20261207055515 +0000" stop="20261207073615 +0000" channel="PlutoTVFilmesAcao.us@BR">
+    <title lang="pt">Veículo 19</title>
+    <sub-title lang="pt">Veículo 19</sub-title>
+    <desc lang="pt">Um homem em liberdade condicional escolhe o veículo alugado errado e descobre que é alvo de uma força policial. A polícia fará de tudo para evitar o testemunho de corrupção de uma mulher que está no porta-malas do carro</desc>
+    <credits>
+      <actor>Paul Walker</actor>
+      <actor>Naima McLean</actor>
+      <actor>Welile Nzuza</actor>
+      <actor>Elize Van Niekerk</actor>
+      <actor>Mangaliso Ngema</actor>
+      <actor>Ernest Kubayi</actor>
+      <actor>Gys de Villiers</actor>
+      <actor>Leyla Haidarian</actor>
+      <actor>Tshepo Maseko</actor>
+      <actor>Andrian Mazive</actor>
+    </credits>
+    <date>20130411</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/5ff5ff4f53618600131ff106/tile_1784723045587.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261207055515 +0000" stop="20261207073615 +0000" channel="PlutoTVFilmesAcao.us@BR">
+    <title lang="pt">Veículo 19</title>
+    <sub-title lang="pt">Veículo 19</sub-title>
+    <desc lang="pt">Um homem em liberdade condicional escolhe o veículo alugado errado e descobre que é alvo de uma força policial. A polícia fará de tudo para evitar o testemunho de corrupção de uma mulher que está no porta-malas do carro</desc>
+    <credits>
+      <actor>Paul Walker</actor>
+      <actor>Naima McLean</actor>
+      <actor>Welile Nzuza</actor>
+      <actor>Elize Van Niekerk</actor>
+      <actor>Mangaliso Ngema</actor>
+      <actor>Ernest Kubayi</actor>
+      <actor>Gys de Villiers</actor>
+      <actor>Leyla Haidarian</actor>
+      <actor>Tshepo Maseko</actor>
+      <actor>Andrian Mazive</actor>
+    </credits>
+    <date>20130411</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/5ff5ff4f53618600131ff106/tile_1784723045587.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261207073615 +0000" stop="20261207093115 +0000" channel="PlutoTVFilmesAcao.us@BR">
+    <title lang="pt">Rota De Fuga 3: O Resgate</title>
+    <sub-title lang="pt">Rota De Fuga 3: O Resgate</sub-title>
+    <desc lang="pt">Depois de ser contratado para resgatar a filha dum importante empresário de Hong Kong, de uma prisão na Letônia, a namorada de Ray Breslin é capturada.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6aac01e1ef1ef94779d4bd02/tile_1789657570558.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207073615 +0000" stop="20261207093115 +0000" channel="PlutoTVFilmesAcao.us@BR">
+    <title lang="pt">Rota De Fuga 3: O Resgate</title>
+    <sub-title lang="pt">Rota De Fuga 3: O Resgate</sub-title>
+    <desc lang="pt">Depois de ser contratado para resgatar a filha dum importante empresário de Hong Kong, de uma prisão na Letônia, a namorada de Ray Breslin é capturada.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6aac01e1ef1ef94779d4bd02/tile_1789657570558.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207093115 +0000" stop="20261207113915 +0000" channel="PlutoTVFilmesAcao.us@BR">
+    <title lang="pt">Dose dupla</title>
+    <sub-title lang="pt">Dose dupla</sub-title>
+    <desc lang="pt">Dois agentes especiais precisam se unir contra um cartel de drogas mexicano depois que uma operação secreta acaba gerando resultados catastróficos.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/673f3e6d882f6d0013cbe5fc/tile_1784146321347.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207093115 +0000" stop="20261207113915 +0000" channel="PlutoTVFilmesAcao.us@BR">
+    <title lang="pt">Dose dupla</title>
+    <sub-title lang="pt">Dose dupla</sub-title>
+    <desc lang="pt">Dois agentes especiais precisam se unir contra um cartel de drogas mexicano depois que uma operação secreta acaba gerando resultados catastróficos.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/673f3e6d882f6d0013cbe5fc/tile_1784146321347.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207113915 +0000" stop="20261208233000 +0000" channel="PlutoTVFilmesAcao.us@BR">
     <title lang="pt">Pluto TV Filmes Ação</title>
     <sub-title lang="pt">Pluto TV Filmes Ação</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4220,7 +5525,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207055515 +0000" stop="20261209233000 +0000" channel="PlutoTVFilmesAcao.us@BR">
+  <programme start="20261207113915 +0000" stop="20261209233000 +0000" channel="PlutoTVFilmesAcao.us@BR">
     <title lang="pt">Pluto TV Filmes Ação</title>
     <sub-title lang="pt">Pluto TV Filmes Ação</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4232,7 +5537,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206035645 +0000" channel="PlutoTVFilmesAventura.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206094045 +0000" channel="PlutoTVFilmesAventura.us@BR">
     <title lang="pt">Pluto TV Filmes Aventura</title>
     <sub-title lang="pt">Pluto TV Filmes Aventura</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4242,53 +5547,6 @@
     <icon src="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206035645 +0000" stop="20261206055745 +0000" channel="PlutoTVFilmesAventura.us@BR">
-    <title lang="pt">Batalha dos Impérios</title>
-    <sub-title lang="pt">Batalha dos Impérios</sub-title>
-    <desc lang="pt">O general romano Lucius lidera uma legião de mil soldados no país e com o comandante do protetorado das Regiões Ocidentais, Huo An, ele luta para derrotar o assassino Tiberius e restaurar a soberania da China.</desc>
-    <credits>
-      <actor>Jackie Chan</actor>
-      <actor>John Cusack</actor>
-      <actor>Adrien Brody</actor>
-    </credits>
-    <date>20200101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Martial Arts</category>
-    <icon src="https://images.pluto.tv/series/5f86fe5f3bd42e001ac65614/tile_1769794923670.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261206055745 +0000" stop="20261206074945 +0000" channel="PlutoTVFilmesAventura.us@BR">
-    <title lang="pt">Os Andersson pegam a Strada</title>
-    <sub-title lang="pt">Os Andersson pegam a Strada</sub-title>
-    <desc lang="pt">Sune e sua família descobrem uma pintura antiga que pode valer uma fortuna. Há apenas um problema, está faltando uma assinatura. Siga os Anderssons em uma viagem maluca pela Europa, cheia de diversão.</desc>
-    <date>00010101</date>
-    <category lang="pt">Children &amp; Family</category>
-    <category lang="pt">Family Adventures</category>
-    <icon src="https://images.pluto.tv/series/62bf04023071460013d6c6fe/tile_1769798521778.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A12</value>
-    </rating>
-  </programme>
-  <programme start="20261206074945 +0000" stop="20261206094045 +0000" channel="PlutoTVFilmesAventura.us@BR">
-    <title lang="pt">Em Busca do Paraíso</title>
-    <sub-title lang="pt">Em Busca do Paraíso</sub-title>
-    <desc lang="pt">Forçado fazer uma jornada perigosa, um nobre guerreiro se depara com inúmeras dificuldades, lugares misteriosos, magia e aventura para chegar ao que seria o paraíso distante.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Adventures</category>
-    <icon src="https://images.pluto.tv/series/62f5629d20b977001eeb477d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
     </rating>
   </programme>
   <programme start="20261206094045 +0000" stop="20261206113945 +0000" channel="PlutoTVFilmesAventura.us@BR">
@@ -4550,7 +5808,115 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261207060745 +0000" stop="20261208233000 +0000" channel="PlutoTVFilmesAventura.us@BR">
+  <programme start="20261207060745 +0000" stop="20261207075045 +0000" channel="PlutoTVFilmesAventura.us@BR">
+    <title lang="pt">Thor: Deus do Trovão</title>
+    <sub-title lang="pt">Thor: Deus do Trovão</sub-title>
+    <desc lang="pt">O inescrupuloso Loki escapou de Asgard e está à procura de Yggdrasil, a árvore que contém toda a força do universo. Ele planeja destruí-la e replantá-la à sua imagem e semelhança.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/68929c689017101f0521992a/tile_1778802493605.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207060745 +0000" stop="20261207075045 +0000" channel="PlutoTVFilmesAventura.us@BR">
+    <title lang="pt">Thor: Deus do Trovão</title>
+    <sub-title lang="pt">Thor: Deus do Trovão</sub-title>
+    <desc lang="pt">O inescrupuloso Loki escapou de Asgard e está à procura de Yggdrasil, a árvore que contém toda a força do universo. Ele planeja destruí-la e replantá-la à sua imagem e semelhança.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/68929c689017101f0521992a/tile_1778802493605.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207075045 +0000" stop="20261207102045 +0000" channel="PlutoTVFilmesAventura.us@BR">
+    <title lang="pt">Deus da guerra</title>
+    <sub-title lang="pt">Deus da guerra</sub-title>
+    <desc lang="pt">Na dinastia Ming, onde o jovem general Qi Jiguang conquista uma importante vitória contra os piratas japoneses, comandando o exército chinês. Quando, quatro anos depois, sua nação é mais uma vez atacada, Qi se vê obrigado a retornar aos campos de batalha.</desc>
+    <credits>
+      <actor>Wenzhuo Zhao</actor>
+      <actor>Sammo Kam-Bo Hung</actor>
+      <actor>Regina Wan</actor>
+      <actor>Yasuaki Kurata</actor>
+      <actor>Keisuke Koide</actor>
+      <actor>Xiajie Cai</actor>
+      <actor>Naohide Funaki</actor>
+      <actor>Wei Hu</actor>
+      <actor>Timmy Hung</actor>
+      <actor>Luxia Jiang</actor>
+    </credits>
+    <date>20170628</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6880f1fa265d8a2eacd80d6f/tile_1778873042960.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207075045 +0000" stop="20261207102045 +0000" channel="PlutoTVFilmesAventura.us@BR">
+    <title lang="pt">Deus da guerra</title>
+    <sub-title lang="pt">Deus da guerra</sub-title>
+    <desc lang="pt">Na dinastia Ming, onde o jovem general Qi Jiguang conquista uma importante vitória contra os piratas japoneses, comandando o exército chinês. Quando, quatro anos depois, sua nação é mais uma vez atacada, Qi se vê obrigado a retornar aos campos de batalha.</desc>
+    <credits>
+      <actor>Wenzhuo Zhao</actor>
+      <actor>Sammo Kam-Bo Hung</actor>
+      <actor>Regina Wan</actor>
+      <actor>Yasuaki Kurata</actor>
+      <actor>Keisuke Koide</actor>
+      <actor>Xiajie Cai</actor>
+      <actor>Naohide Funaki</actor>
+      <actor>Wei Hu</actor>
+      <actor>Timmy Hung</actor>
+      <actor>Luxia Jiang</actor>
+    </credits>
+    <date>20170628</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Adventures</category>
+    <icon src="https://images.pluto.tv/series/6880f1fa265d8a2eacd80d6f/tile_1778873042960.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme start="20261207102045 +0000" stop="20261207122745 +0000" channel="PlutoTVFilmesAventura.us@BR">
+    <title lang="pt">Fora do Rumo</title>
+    <sub-title lang="pt">Fora do Rumo</sub-title>
+    <desc lang="pt">Um detetive de Hong Kong se une a um jogador americano para lutar contra um notório criminoso chinês.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Comedies</category>
+    <icon src="https://images.pluto.tv/series/630e5f9e55ecdb0013cd3aa2/tile_1769820843489.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207102045 +0000" stop="20261207122745 +0000" channel="PlutoTVFilmesAventura.us@BR">
+    <title lang="pt">Fora do Rumo</title>
+    <sub-title lang="pt">Fora do Rumo</sub-title>
+    <desc lang="pt">Um detetive de Hong Kong se une a um jogador americano para lutar contra um notório criminoso chinês.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Comedies</category>
+    <icon src="https://images.pluto.tv/series/630e5f9e55ecdb0013cd3aa2/tile_1769820843489.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207122745 +0000" stop="20261208233000 +0000" channel="PlutoTVFilmesAventura.us@BR">
     <title lang="pt">Pluto TV Filmes Aventura</title>
     <sub-title lang="pt">Pluto TV Filmes Aventura</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4562,7 +5928,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207060745 +0000" stop="20261209233000 +0000" channel="PlutoTVFilmesAventura.us@BR">
+  <programme start="20261207122745 +0000" stop="20261209233000 +0000" channel="PlutoTVFilmesAventura.us@BR">
     <title lang="pt">Pluto TV Filmes Aventura</title>
     <sub-title lang="pt">Pluto TV Filmes Aventura</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4574,7 +5940,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206015400 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206094900 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
     <title lang="pt">Pluto TV Filmes de Luta</title>
     <sub-title lang="pt">Pluto TV Filmes de Luta</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4584,62 +5950,6 @@
     <icon src="https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/featuredImage_1751647253554.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206015400 +0000" stop="20261206040600 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
-    <title lang="pt">Era uma vez na China 3</title>
-    <sub-title lang="pt">Era uma vez na China 3</sub-title>
-    <desc lang="pt">Mestre Wong e seus discípulos entram na 'Competição de Leão Dançante' para deter um plano de assassinato e enfrentar um oponente arrogante.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Martial Arts</category>
-    <icon src="https://images.pluto.tv/series/683f6c30f50b9615ccb1a80a/tile_1748986930001.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A18</value>
-    </rating>
-  </programme>
-  <programme start="20261206040600 +0000" stop="20261206055500 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
-    <title lang="pt">Olhos de Dragão</title>
-    <sub-title lang="pt">Olhos de Dragão</sub-title>
-    <desc lang="pt">Hong usa sua visão moral e habilidades para lutar e salvar um bairro de traficantes de drogas e policiais corruptos.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Martial Arts</category>
-    <icon src="https://images.pluto.tv/series/60cb985bae2cc800131725ce/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261206055500 +0000" stop="20261206075200 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
-    <title lang="pt">Era uma vez na China e na América</title>
-    <sub-title lang="pt">Era uma vez na China e na América</sub-title>
-    <desc lang="pt">Jet Li é Wong Fei-Hong, herói chinês que vai à América, é salvo por índios e luta contra a exploração de trabalhadores chineses por um tirano local.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Martial Arts</category>
-    <icon src="https://images.pluto.tv/series/683f6d90590c735140f04dad/tile_1748987294479.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A18</value>
-    </rating>
-  </programme>
-  <programme start="20261206075200 +0000" stop="20261206094900 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
-    <title lang="pt">Retroceder Nunca, Render-se Jamais</title>
-    <sub-title lang="pt">Retroceder Nunca, Render-se Jamais</sub-title>
-    <desc lang="pt">Jason Stillwell é um fã de Bruce Lee e jovem aprendiz de artes marciais. Após seu pai negar participar de uma gangue de criminosos, eles se mudam de cidade, onde Jason encontrará problemas.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Action Classics</category>
-    <icon src="https://images.pluto.tv/series/640b30f43448750014da2501/tile_1777914721580.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
     </rating>
   </programme>
   <programme start="20261206094900 +0000" stop="20261206115200 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
@@ -4858,7 +6168,99 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261207051800 +0000" stop="20261209233000 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+  <programme start="20261207051800 +0000" stop="20261207071200 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+    <title lang="pt">Punhos da Vingança</title>
+    <sub-title lang="pt">Punhos da Vingança</sub-title>
+    <desc lang="pt">Em Xangai, um ex-campeão de artes marciais mistas e herdeiro de uma corporação multibilionária, se junta a uma informante da polícia, para investigar a morte de seu irmão assassinado em um torneio de boxe underground</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Martial Arts</category>
+    <icon src="https://images.pluto.tv/series/64760886662d03001b1fb33e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207051800 +0000" stop="20261207071200 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+    <title lang="pt">Punhos da Vingança</title>
+    <sub-title lang="pt">Punhos da Vingança</sub-title>
+    <desc lang="pt">Em Xangai, um ex-campeão de artes marciais mistas e herdeiro de uma corporação multibilionária, se junta a uma informante da polícia, para investigar a morte de seu irmão assassinado em um torneio de boxe underground</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Martial Arts</category>
+    <icon src="https://images.pluto.tv/series/64760886662d03001b1fb33e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207071200 +0000" stop="20261207091900 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+    <title lang="pt">Fora do Rumo</title>
+    <sub-title lang="pt">Fora do Rumo</sub-title>
+    <desc lang="pt">Um detetive de Hong Kong se une a um jogador americano para lutar contra um notório criminoso chinês.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Comedies</category>
+    <icon src="https://images.pluto.tv/series/630e5f9e55ecdb0013cd3aa2/tile_1769820843489.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207071200 +0000" stop="20261207091900 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+    <title lang="pt">Fora do Rumo</title>
+    <sub-title lang="pt">Fora do Rumo</sub-title>
+    <desc lang="pt">Um detetive de Hong Kong se une a um jogador americano para lutar contra um notório criminoso chinês.</desc>
+    <date>00010101</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Action Comedies</category>
+    <icon src="https://images.pluto.tv/series/630e5f9e55ecdb0013cd3aa2/tile_1769820843489.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme>
+  <programme start="20261207091900 +0000" stop="20261207110100 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+    <title lang="pt">Ninja</title>
+    <sub-title lang="pt">Ninja</sub-title>
+    <desc lang="pt">Casey é um garoto apaixonado pela filosofia ninja, ele o leva ao Japão para estudar Ninjutsu. Sua instrução progride e seu sensei o envia para Nova York para proteger o lendário Yoroi Bitsu, um baú blindado contendo as armas do último Ninja Koga.</desc>
+    <credits>
+      <actor>Scott Adkins – Tsuyoshi Ihara</actor>
+      <actor>Miki Hijii</actor>
+    </credits>
+    <date>20100203</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/60a6c3ba129709001336326d/tile_1769803940888.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261207091900 +0000" stop="20261207110100 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+    <title lang="pt">Ninja</title>
+    <sub-title lang="pt">Ninja</sub-title>
+    <desc lang="pt">Casey é um garoto apaixonado pela filosofia ninja, ele o leva ao Japão para estudar Ninjutsu. Sua instrução progride e seu sensei o envia para Nova York para proteger o lendário Yoroi Bitsu, um baú blindado contendo as armas do último Ninja Koga.</desc>
+    <credits>
+      <actor>Scott Adkins – Tsuyoshi Ihara</actor>
+      <actor>Miki Hijii</actor>
+    </credits>
+    <date>20100203</date>
+    <category lang="pt">Action &amp; Adventure</category>
+    <category lang="pt">Crime Action</category>
+    <icon src="https://images.pluto.tv/series/60a6c3ba129709001336326d/tile_1769803940888.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261207110100 +0000" stop="20261208233000 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
     <title lang="pt">Pluto TV Filmes de Luta</title>
     <sub-title lang="pt">Pluto TV Filmes de Luta</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4870,7 +6272,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207051800 +0000" stop="20261208233000 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
+  <programme start="20261207110100 +0000" stop="20261209233000 +0000" channel="PlutoTVFilmesdeLuta.us@BR">
     <title lang="pt">Pluto TV Filmes de Luta</title>
     <sub-title lang="pt">Pluto TV Filmes de Luta</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4882,7 +6284,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206030100 +0000" channel="PlutoTVNetmovies.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206082000 +0000" channel="PlutoTVNetmovies.us@BR">
     <title lang="pt">Pluto TV Netmovies</title>
     <sub-title lang="pt">Pluto TV Netmovies</sub-title>
     <desc lang="pt">no info available</desc>
@@ -4892,48 +6294,6 @@
     <icon src="https://images.pluto.tv/channels/663b9de4f999220008230fa8/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206030100 +0000" stop="20261206045600 +0000" channel="PlutoTVNetmovies.us@BR">
-    <title lang="pt">Acima Da Lei</title>
-    <sub-title lang="pt">Acima Da Lei</sub-title>
-    <desc lang="pt">Uma mulher pede a seu ex-marido, um advogado renomado, que defenda seu irmão criminoso, acusado de matar um promotor público.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Adventures</category>
-    <icon src="https://images.pluto.tv/series/66f57579e87eac0013f7b863/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A12</value>
-    </rating>
-  </programme>
-  <programme start="20261206045600 +0000" stop="20261206063800 +0000" channel="PlutoTVNetmovies.us@BR">
-    <title lang="pt">O Trem-Bala</title>
-    <sub-title lang="pt">O Trem-Bala</sub-title>
-    <desc lang="pt">Uma bomba é colocada durante a viagem inaugural do trem-bala mais rápido do mundo e explodirá caso a velocidade fique abaixo dos 322Km/h.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Action Thrillers</category>
-    <icon src="https://images.pluto.tv/series/68920fcbcfeec4dc2cad4e6f/tile_1791218163239.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A12</value>
-    </rating>
-  </programme>
-  <programme start="20261206063800 +0000" stop="20261206082000 +0000" channel="PlutoTVNetmovies.us@BR">
-    <title lang="pt">Top Gunner: Zona de Perigo</title>
-    <sub-title lang="pt">Top Gunner: Zona de Perigo</sub-title>
-    <desc lang="pt">Um avião com 800 passageiros possui milhares de explosivos a bordo e precisa voar baixo para não explodir. Uma unidade de elite da força aérea americana é enviada para escoltar a aeronave, mas é atacada por aviões de guerra não identificados.</desc>
-    <date>00010101</date>
-    <category lang="pt">Action &amp; Adventure</category>
-    <category lang="pt">Action Thrillers</category>
-    <icon src="https://images.pluto.tv/series/68929b0c8eef10068fda2071/tile_1778874131783.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A14</value>
     </rating>
   </programme>
   <programme start="20261206082000 +0000" stop="20261206102200 +0000" channel="PlutoTVNetmovies.us@BR">
@@ -5160,7 +6520,91 @@
       <value>A18</value>
     </rating>
   </programme>
-  <programme start="20261207061800 +0000" stop="20261208233000 +0000" channel="PlutoTVNetmovies.us@BR">
+  <programme start="20261207061800 +0000" stop="20261207081400 +0000" channel="PlutoTVNetmovies.us@BR">
+    <title lang="pt">Valan - Vale dos Anjos</title>
+    <sub-title lang="pt">Valan - Vale dos Anjos</sub-title>
+    <desc lang="pt">O policial Peter investiga diversos desaparecimentos de jovens mulheres em um caso de rede de tráfico sexual.</desc>
+    <date>00010101</date>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Crime Drama</category>
+    <icon src="https://images.pluto.tv/series/66ec610c85f1df0013f10299/tile_1769820843623.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207061800 +0000" stop="20261207081400 +0000" channel="PlutoTVNetmovies.us@BR">
+    <title lang="pt">Valan - Vale dos Anjos</title>
+    <sub-title lang="pt">Valan - Vale dos Anjos</sub-title>
+    <desc lang="pt">O policial Peter investiga diversos desaparecimentos de jovens mulheres em um caso de rede de tráfico sexual.</desc>
+    <date>00010101</date>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Crime Drama</category>
+    <icon src="https://images.pluto.tv/series/66ec610c85f1df0013f10299/tile_1769820843623.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207081400 +0000" stop="20261207100300 +0000" channel="PlutoTVNetmovies.us@BR">
+    <title lang="pt">Refúgio do Silêncio</title>
+    <sub-title lang="pt">Refúgio do Silêncio</sub-title>
+    <desc lang="pt">Funcionários de uma empresa vão a um refúgio nas montanhas e descobrem o horror por trás do lugar.</desc>
+    <date>00010101</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/66ec2e7ff4fe150013805bb3/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207081400 +0000" stop="20261207100300 +0000" channel="PlutoTVNetmovies.us@BR">
+    <title lang="pt">Refúgio do Silêncio</title>
+    <sub-title lang="pt">Refúgio do Silêncio</sub-title>
+    <desc lang="pt">Funcionários de uma empresa vão a um refúgio nas montanhas e descobrem o horror por trás do lugar.</desc>
+    <date>00010101</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/66ec2e7ff4fe150013805bb3/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207100300 +0000" stop="20261207115200 +0000" channel="PlutoTVNetmovies.us@BR">
+    <title lang="pt">Jogo da Sobrevivência</title>
+    <sub-title lang="pt">Jogo da Sobrevivência</sub-title>
+    <desc lang="pt">Baseado em uma história real. Reagan, uma estrela do atletismo, é sequestrada por uma dupla de sociopatas depois que seu carro quebra em uma estrada deserta para a liberdade.</desc>
+    <date>00010101</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/66e98f9cf4fe150013682eb1/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207100300 +0000" stop="20261207115200 +0000" channel="PlutoTVNetmovies.us@BR">
+    <title lang="pt">Jogo da Sobrevivência</title>
+    <sub-title lang="pt">Jogo da Sobrevivência</sub-title>
+    <desc lang="pt">Baseado em uma história real. Reagan, uma estrela do atletismo, é sequestrada por uma dupla de sociopatas depois que seu carro quebra em uma estrada deserta para a liberdade.</desc>
+    <date>00010101</date>
+    <category lang="pt">Thriller</category>
+    <category lang="pt">Thriller</category>
+    <icon src="https://images.pluto.tv/series/66e98f9cf4fe150013682eb1/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A18</value>
+    </rating>
+  </programme>
+  <programme start="20261207115200 +0000" stop="20261208233000 +0000" channel="PlutoTVNetmovies.us@BR">
     <title lang="pt">Pluto TV Netmovies</title>
     <sub-title lang="pt">Pluto TV Netmovies</sub-title>
     <desc lang="pt">no info available</desc>
@@ -5172,7 +6616,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207061800 +0000" stop="20261209233000 +0000" channel="PlutoTVNetmovies.us@BR">
+  <programme start="20261207115200 +0000" stop="20261209233000 +0000" channel="PlutoTVNetmovies.us@BR">
     <title lang="pt">Pluto TV Netmovies</title>
     <sub-title lang="pt">Pluto TV Netmovies</sub-title>
     <desc lang="pt">no info available</desc>
@@ -5184,7 +6628,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206033300 +0000" channel="PlutoTVTerrorTrash.us@BR">
+  <programme start="20261206000000 +0000" stop="20261206090200 +0000" channel="PlutoTVTerrorTrash.us@BR">
     <title lang="pt">Pluto TV Terror Trash</title>
     <sub-title lang="pt">Pluto TV Terror Trash</sub-title>
     <desc lang="pt">no info available</desc>
@@ -5194,60 +6638,6 @@
     <icon src="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/featuredImage_1779199093356.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261206033300 +0000" stop="20261206053500 +0000" channel="PlutoTVTerrorTrash.us@BR">
-    <title lang="pt">Forças do Mal</title>
-    <sub-title lang="pt">Forças do Mal</sub-title>
-    <desc lang="pt">Cinco histórias macabras giram em torno de um controle remoto, um rádio estranho, uma garota de programa assassina (Camille Lacey), um noivado e um fantasma.</desc>
-    <date>00010101</date>
-    <category lang="pt">Horror</category>
-    <category lang="pt">Cult Horror</category>
-    <icon src="https://images.pluto.tv/series/66f6dc249edd920013363726/tile_1769821203145.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A18</value>
-    </rating>
-  </programme>
-  <programme start="20261206053500 +0000" stop="20261206071100 +0000" channel="PlutoTVTerrorTrash.us@BR">
-    <title lang="pt">Incisões Perigosas</title>
-    <sub-title lang="pt">Incisões Perigosas</sub-title>
-    <desc lang="pt">A blogueira de beleza Alexa Landry só tinha um medo: a cirurgia plástica. Quando ela é sequestrada com seus amigos pelo Dr. Cunningham, um cirurgião plástico perturbado, obcecado em embelezar suas vítimas, seu maior medo se torna realidade.</desc>
-    <credits>
-      <actor>Caylee Cowan</actor>
-      <actor>Costas Mandylor</actor>
-      <actor>James Allen Brewer</actor>
-      <actor>John Wallbank</actor>
-      <actor>Kev Adams</actor>
-      <actor>Korrina Rico</actor>
-      <actor>Kyler Steven Fisher</actor>
-      <actor>Lee Kholafai</actor>
-      <actor>Olga Safari</actor>
-      <actor>Olivia Day</actor>
-    </credits>
-    <date>20201027</date>
-    <category lang="pt">Horror</category>
-    <category lang="pt">Slashers and Serial Killers</category>
-    <icon src="https://images.pluto.tv/series/68920fcecfeec4dc2cadc0bb/tile_1769714641893.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>A16</value>
-    </rating>
-  </programme>
-  <programme start="20261206071100 +0000" stop="20261206090200 +0000" channel="PlutoTVTerrorTrash.us@BR">
-    <title lang="pt">Necrotério</title>
-    <sub-title lang="pt">Necrotério</sub-title>
-    <desc lang="pt">Uma brincadeira de estudantes universitários se torna mortal quando descobrem que um diretor de funerária pode ter sido libertado de um manicômio um pouco cedo demais.</desc>
-    <date>00010101</date>
-    <category lang="pt">Horror</category>
-    <category lang="pt">Zombies</category>
-    <icon src="https://images.pluto.tv/series/6192b17b1ff13a001a20c9a1/tile_1769734803115.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>16</value>
     </rating>
   </programme>
   <programme start="20261206090200 +0000" stop="20261206104800 +0000" channel="PlutoTVTerrorTrash.us@BR">
@@ -5487,7 +6877,91 @@
       <value>A16</value>
     </rating>
   </programme>
-  <programme start="20261207063300 +0000" stop="20261208233000 +0000" channel="PlutoTVTerrorTrash.us@BR">
+  <programme start="20261207063300 +0000" stop="20261207075800 +0000" channel="PlutoTVTerrorTrash.us@BR">
+    <title lang="pt">Oração Diabólica</title>
+    <sub-title lang="pt">Oração Diabólica</sub-title>
+    <desc lang="pt">Quatro viajantes são perseguidos pela maligna irmã Monday, uma lendária freira que matou diversas pessoas quando viva.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/63a080a8501aab0013b1e005/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207063300 +0000" stop="20261207075800 +0000" channel="PlutoTVTerrorTrash.us@BR">
+    <title lang="pt">Oração Diabólica</title>
+    <sub-title lang="pt">Oração Diabólica</sub-title>
+    <desc lang="pt">Quatro viajantes são perseguidos pela maligna irmã Monday, uma lendária freira que matou diversas pessoas quando viva.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">B-Movie Horror</category>
+    <icon src="https://images.pluto.tv/series/63a080a8501aab0013b1e005/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207075800 +0000" stop="20261207093500 +0000" channel="PlutoTVTerrorTrash.us@BR">
+    <title lang="pt">O Grito da Morte</title>
+    <sub-title lang="pt">O Grito da Morte</sub-title>
+    <desc lang="pt">Um jovem casal se muda para uma tranquila casa isolada, apenas para descobrirem que não estarão sozinho.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">Supernatural Horror</category>
+    <icon src="https://images.pluto.tv/series/611ea691d24f5e00135dc814/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207075800 +0000" stop="20261207093500 +0000" channel="PlutoTVTerrorTrash.us@BR">
+    <title lang="pt">O Grito da Morte</title>
+    <sub-title lang="pt">O Grito da Morte</sub-title>
+    <desc lang="pt">Um jovem casal se muda para uma tranquila casa isolada, apenas para descobrirem que não estarão sozinho.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">Supernatural Horror</category>
+    <icon src="https://images.pluto.tv/series/611ea691d24f5e00135dc814/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207093500 +0000" stop="20261207111900 +0000" channel="PlutoTVTerrorTrash.us@BR">
+    <title lang="pt">Circus Kane - O Circo dos Horrores</title>
+    <sub-title lang="pt">Circus Kane - O Circo dos Horrores</sub-title>
+    <desc lang="pt">Um grupo é convidado para um misterioso jogo em uma casa de horrores, sob a promessa de um prêmio de 250,000 dólares para aquele que sobreviver.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">Slashers and Serial Killers</category>
+    <icon src="https://images.pluto.tv/series/611ea683d24f5e00135dc481/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207093500 +0000" stop="20261207111900 +0000" channel="PlutoTVTerrorTrash.us@BR">
+    <title lang="pt">Circus Kane - O Circo dos Horrores</title>
+    <sub-title lang="pt">Circus Kane - O Circo dos Horrores</sub-title>
+    <desc lang="pt">Um grupo é convidado para um misterioso jogo em uma casa de horrores, sob a promessa de um prêmio de 250,000 dólares para aquele que sobreviver.</desc>
+    <date>00010101</date>
+    <category lang="pt">Horror</category>
+    <category lang="pt">Slashers and Serial Killers</category>
+    <icon src="https://images.pluto.tv/series/611ea683d24f5e00135dc481/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>A16</value>
+    </rating>
+  </programme>
+  <programme start="20261207111900 +0000" stop="20261208233000 +0000" channel="PlutoTVTerrorTrash.us@BR">
     <title lang="pt">Pluto TV Terror Trash</title>
     <sub-title lang="pt">Pluto TV Terror Trash</sub-title>
     <desc lang="pt">no info available</desc>
@@ -5499,7 +6973,7 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261207063300 +0000" stop="20261209233000 +0000" channel="PlutoTVTerrorTrash.us@BR">
+  <programme start="20261207111900 +0000" stop="20261209233000 +0000" channel="PlutoTVTerrorTrash.us@BR">
     <title lang="pt">Pluto TV Terror Trash</title>
     <sub-title lang="pt">Pluto TV Terror Trash</sub-title>
     <desc lang="pt">no info available</desc>
@@ -7301,13 +8775,13 @@
     <category lang="pt">Drama / 1966</category>
     <image>https://cdn.mitvstatic.com/programs/br_a-negra-de-1966_l_m.jpg</image>
   </programme>
-  <programme start="20261207055500 +0000" stop="20261207065500 +0000" channel="TelecineCult.br@SD">
+  <programme start="20261207055500 +0000" stop="20261207071500 +0000" channel="TelecineCult.br@SD">
     <title lang="pt">Isto É Pelé</title>
     <desc lang="pt">O documentário narra a vida de Edson Arantes do Nascimento, o Pelé, contando sua carreira de 17 anos de futebol. Ao lado do grande gênio, são mostradas as grandes conquistas do futebol brasileiro, com ênfase nas Copas do Mundo de 1958 e 1970. Pelé depõe sobre suas qualidades e vemos cenas das partidas mais importantes que disputou, os gols mais emocionantes que marcou, como um testemunho e um legado de ensinamentos para as atuais e futuras gerações do futebol brasileiro.</desc>
     <category lang="pt">Documentary / 1974 / 6.3</category>
     <image>https://cdn.mitvstatic.com/programs/br_isto-e-pele-1974_l_m.jpg</image>
   </programme>
-  <programme start="20261207055500 +0000" stop="20261207071500 +0000" channel="TelecineCult.br@SD">
+  <programme start="20261207055500 +0000" stop="20261207065500 +0000" channel="TelecineCult.br@SD">
     <title lang="pt">Isto É Pelé</title>
     <desc lang="pt">O documentário narra a vida de Edson Arantes do Nascimento, o Pelé, contando sua carreira de 17 anos de futebol. Ao lado do grande gênio, são mostradas as grandes conquistas do futebol brasileiro, com ênfase nas Copas do Mundo de 1958 e 1970. Pelé depõe sobre suas qualidades e vemos cenas das partidas mais importantes que disputou, os gols mais emocionantes que marcou, como um testemunho e um legado de ensinamentos para as atuais e futuras gerações do futebol brasileiro.</desc>
     <category lang="pt">Documentary / 1974 / 6.3</category>
