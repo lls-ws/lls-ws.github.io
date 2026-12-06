@@ -28,7 +28,7 @@ jobs:
           mkdir -p iptv/log iptv/temp iptv/config
           cp .github/workflows/check-iptv-profiles.yml iptv/config/check-iptv-profiles.yml
           chmod +x iptv/run.sh iptv/scripts/*.sh
-          bash iptv/scripts/check.sh profiles 2>&1 | tee iptv/log/check-profiles.log
+          for p in iptv/profiles/*/; do [ -d "$p" ] bash iptv/scripts/check.sh profilesbash iptv/scripts/check.sh profiles bash iptv/scripts/check.sh "$(basename "$p")"; done 2>&1 | tee iptv/log/check-profiles.log
 
       - name: Salvar alterações no GitHub (Commit & Push)
         run: |
