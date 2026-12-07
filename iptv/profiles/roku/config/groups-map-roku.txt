@@ -1,7 +1,8 @@
 OFF#AMC Latin America Brazil
-EPG OFF#Sony One Cinema|Film Plus|Ação Total|Dark Matter|Halloween|Booh!|TOP MIX|Cine Familia|Esperança|Vida Real|Medo
+EPG OFF#Sony One Cinema|Ação Total|Dark Matter|Halloween|Booh!|TOP MIX|Cine Familia|Esperança|Vida Real|Medo
 Telecine#Telecine
 Sony#Sony
+Film Plus#Film Plus
 Clássicos#Clássicos|Cult
 Terror#Terror|Espanto|Trash
 Suspense#Suspense|Crime
