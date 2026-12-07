@@ -7,7 +7,7 @@ Terror#Terror|Espanto|Trash
 Suspense#Suspense|Crime
 Ficção#Sci-Fi|Ficção|Ficcao|Scifi
 Comédia#Comédia|Comedia|Fun
-Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca|Esperança|Vida Real
+Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca
 Família#Familia|Família|Family|Aventura
 Ação#Ação|Acao|Action|Luta
 Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Netmovies|Sucessos|AMC
