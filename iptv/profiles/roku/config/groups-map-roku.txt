@@ -1,13 +1,13 @@
 OFF#AMC Latin America Brazil
-EPG OFF#Sony One Cinema|Film Plus|Ação Total|Dark Matter|Halloween|Booh!
+EPG OFF#Sony One Cinema|Film Plus|Ação Total|Dark Matter|Halloween|Booh!|TOP MIX|Cine Familia|Filmelier Esperança|Filmelier Vida Real|Medo
 Premium#Premium
 Sony#Sony
 Clássicos#Clássicos|Cult
-Terror#Terror|Espanto|Trash|Medo
+Terror#Terror|Espanto|Trash
 Suspense#Suspense|Crime
 Ficção#Sci-Fi|Ficção|Ficcao|Scifi
 Comédia#Comédia|Comedia|Fun
 Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca|Esperança|Vida Real
-Família#Familia|Família|Family|Aventura|Cine Familia
-Ação#Ação|Acao|Action|Luta|TOP MIX
+Família#Familia|Família|Family|Aventura
+Ação#Ação|Acao|Action|Luta
 Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Netmovies|Sucessos|AMC
