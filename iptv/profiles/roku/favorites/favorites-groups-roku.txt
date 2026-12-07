@@ -9,7 +9,7 @@ IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
-LG#900 Dark Matter TV Brazil#EPG OFF
+LG#900 Dark Matter TV Brazil#Terror
 LG#901 Pluto TV Cine Sucessos#Pluto
 LG#902 Pluto TV Filmes Ação#Pluto
 LG#903 Pluto TV Cine Comédia#Pluto
@@ -25,12 +25,12 @@ LG#917 Runtime Crime#Runtime
 LG#919 Runtime Familia#Runtime
 LG#920 Runtime Comédia#Runtime
 LG#921 Runtime Ação#Runtime
-LG#923 Sessao Trash#Terror
+LG#923 Sessao Trash#Top
 LG#924 Cindie TV#Top
 LG#940 Sony One Cinema#Sony
-Movieark#Ação Total TV#EPG OFF
-Movieark#Booh!#EPG OFF
-Movieark#Cine Familia#EPG OFF
+Movieark#Ação Total TV#Ação
+Movieark#Booh!#Terror
+Movieark#Cine Familia#Família
 Movieark#Film Plus#Film Plus
 Movieark#Film Plus Action#Film Plus
 Movieark#Film Plus Emotion#Film Plus
@@ -38,9 +38,9 @@ Movieark#Film Plus Family#Film Plus
 Movieark#Filmelier TV#Filmelier
 Movieark#Filmelier TV Esperança#Filmelier
 Movieark#Filmelier TV Vida Real#Filmelier
-Movieark#Medo TV#EPG OFF
+Movieark#Medo TV#Terror
 Movieark#Netmovies#Top
-Redeitv#TOP MIX TV CANAL 4 FILMES#EPG OFF
-SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Top
-SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#EPG OFF
+Redeitv#TOP MIX TV CANAL 4 FILMES#Ação
+SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
+SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2732 Moviesphere (BR)#Top
