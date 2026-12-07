@@ -2,7 +2,7 @@ OFF#AMC Latin America Brazil
 EPG OFF#Ação Total|Dark Matter|Halloween|Medo|Booh!|TOP MIX|Cine Familia
 Telecine#Telecine
 Sony#Sony|Sony One Cinema
-Top#Adrenalina|Cindie|Moviesphere|Netmovies|AMC
+Top#Adrenalina|Cindie|Moviesphere|Netmovies|AMC#Sessao Trash
 Film Plus#Film Plus
 Filmelier#Filmelier
 Pluto#Pluto
