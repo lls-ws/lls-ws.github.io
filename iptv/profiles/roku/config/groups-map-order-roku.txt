@@ -1,17 +1,17 @@
 Telecine
 Sony
+Adrenalina
 Top
 Pluto
 Runtime
 Filmelier
 Film Plus
-#Ação
-#Suspense
-#Ficção
-#Terror
-#Drama
-#Família
-#Comédia
-#Clássicos
-EPG OFF
+Ação
+Suspense
+Ficção
+Terror
+Drama
+Família
+Comédia
+Clássicos
 OFF
