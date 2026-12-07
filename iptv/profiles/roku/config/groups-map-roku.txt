@@ -1,7 +1,7 @@
 OFF#AMC Latin America Brazil
-EPG OFF#Sony One Cinema|Ação Total|Dark Matter|Halloween|Medo|Booh!|TOP MIX|Cine Familia
+EPG OFF#Ação Total|Dark Matter|Halloween|Medo|Booh!|TOP MIX|Cine Familia
 Telecine#Telecine
-Sony#Sony
+Sony#Sony|Sony One Cinema
 Film Plus#Film Plus
 Filmelier#Filmelier
 Clássicos#Clássicos|Cult
