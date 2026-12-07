@@ -27,17 +27,17 @@ LG#920 Runtime Comédia#Comédia
 LG#921 Runtime Ação#Ação
 LG#923 Sessao Trash#Terror
 LG#924 Cindie TV#Top
-LG#940 Sony One Cinema#EPG OFF
+LG#940 Sony One Cinema#Sony
 Movieark#Ação Total TV#EPG OFF
 Movieark#Booh!#EPG OFF
 Movieark#Cine Familia#EPG OFF
-Movieark#Film Plus#EPG OFF
-Movieark#Film Plus Action#EPG OFF
-Movieark#Film Plus Emotion#EPG OFF
-Movieark#Film Plus Family#EPG OFF
-Movieark#Filmelier TV#Top
-Movieark#Filmelier TV Esperança#EPG OFF
-Movieark#Filmelier TV Vida Real#EPG OFF
+Movieark#Film Plus#Film Plus
+Movieark#Film Plus Action#Film Plus
+Movieark#Film Plus Emotion#Film Plus
+Movieark#Film Plus Family#Film Plus
+Movieark#Filmelier TV#Filmelier
+Movieark#Filmelier TV Esperança#Filmelier
+Movieark#Filmelier TV Vida Real#Filmelier
 Movieark#Medo TV#EPG OFF
 Movieark#Netmovies#Top
 Redeitv#TOP MIX TV CANAL 4 FILMES#EPG OFF
