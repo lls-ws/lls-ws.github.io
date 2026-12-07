@@ -1,30 +1,30 @@
 IPTV-org#AMC Latin America Brazil (720p)#OFF
-IPTV-org#Pluto TV Cine Crime#Suspense
-IPTV-org#Pluto TV Cine Inspiracao#Drama
-IPTV-org#Pluto TV Filmes Aventura#Família
-IPTV-org#Pluto TV Filmes de Luta#Ação
-IPTV-org#Pluto TV Terror Trash#Terror
+IPTV-org#Pluto TV Cine Crime#Pluto
+IPTV-org#Pluto TV Cine Inspiracao#Pluto
+IPTV-org#Pluto TV Filmes Aventura#Pluto
+IPTV-org#Pluto TV Filmes de Luta#Pluto
+IPTV-org#Pluto TV Terror Trash#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
 LG#900 Dark Matter TV Brazil#EPG OFF
-LG#901 Pluto TV Cine Sucessos#Top
-LG#902 Pluto TV Filmes Ação#Ação
-LG#903 Pluto TV Cine Comédia#Comédia
-LG#904 Pluto TV Cine Drama#Drama
-LG#905 Pluto TV Cine Terror#Terror
+LG#901 Pluto TV Cine Sucessos#Pluto
+LG#902 Pluto TV Filmes Ação#Pluto
+LG#903 Pluto TV Cine Comédia#Pluto
+LG#904 Pluto TV Cine Drama#Pluto
+LG#905 Pluto TV Cine Terror#Pluto
 LG#906 Filmes Suspense#Suspense
-LG#908 Pluto TV Cine Clássicos#Clássicos
-LG#912 Pluto TV Ficção Científica#Ficção
-LG#913 Pluto TV Cine Família#Família
-LG#915 Runtime#Top
+LG#908 Pluto TV Cine Clássicos#Pluto
+LG#912 Pluto TV Ficção Científica#Pluto
+LG#913 Pluto TV Cine Família#Pluto
+LG#915 Runtime#Runtime
 LG#916 CinEspanto#Terror
-LG#917 Runtime Crime#Suspense
-LG#919 Runtime Familia#Família
-LG#920 Runtime Comédia#Comédia
-LG#921 Runtime Ação#Ação
+LG#917 Runtime Crime#Runtime
+LG#919 Runtime Familia#Runtime
+LG#920 Runtime Comédia#Runtime
+LG#921 Runtime Ação#Runtime
 LG#923 Sessao Trash#Terror
 LG#924 Cindie TV#Top
 LG#940 Sony One Cinema#Sony
