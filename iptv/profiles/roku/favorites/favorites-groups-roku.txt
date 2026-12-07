@@ -36,8 +36,8 @@ Movieark#Film Plus Action#EPG OFF
 Movieark#Film Plus Emotion#EPG OFF
 Movieark#Film Plus Family#EPG OFF
 Movieark#Filmelier TV#Top
-Movieark#Filmelier TV Esperança#Top
-Movieark#Filmelier TV Vida Real#Top
+Movieark#Filmelier TV Esperança#EPG OFF
+Movieark#Filmelier TV Vida Real#EPG OFF
 Movieark#Medo TV#EPG OFF
 Movieark#Netmovies#Top
 Redeitv#TOP MIX TV CANAL 4 FILMES#EPG OFF
