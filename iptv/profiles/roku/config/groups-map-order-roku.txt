@@ -1,15 +1,17 @@
 Telecine
 Sony
+Top
+Pluto
+Runtime
 Filmelier
 Film Plus
-Top
-Ação
-Suspense
-Ficção
-Terror
-Drama
-Família
-Comédia
-Clássicos
+#Ação
+#Suspense
+#Ficção
+#Terror
+#Drama
+#Família
+#Comédia
+#Clássicos
 EPG OFF
 OFF
