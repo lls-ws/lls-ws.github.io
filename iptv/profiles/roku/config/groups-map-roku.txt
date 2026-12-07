@@ -1,17 +1,17 @@
 OFF#AMC Latin America Brazil
-EPG OFF#Ação Total|Dark Matter|Halloween|Medo|Booh!|TOP MIX|Cine Familia
 Telecine#Telecine
 Sony#Sony|Sony One Cinema
-Top#Adrenalina|Cindie|Moviesphere|Netmovies|AMC#Sessao Trash
+Adrenalina#Adrenalina
+Top#Cindie|Moviesphere|Netmovies|AMC|Sessao Trash
 Film Plus#Film Plus
 Filmelier#Filmelier
 Pluto#Pluto
 Runtime#Runtime
 Clássicos#Clássicos|Cult
-Terror#Terror|Espanto|Trash
+Terror#Terror|Espanto|Trash|Medo|Booh!|Dark Matter
 Suspense#Suspense|Crime
 Ficção#Sci-Fi|Ficção|Ficcao|Scifi
 Comédia#Comédia|Comedia|Fun
 Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca
-Família#Familia|Família|Family|Aventura
-Ação#Ação|Acao|Action|Luta
+Família#Familia|Família|Family|Aventura|Cine Familia
+Ação#Ação|Acao|Action|Luta|Ação Total|TOP MIX
