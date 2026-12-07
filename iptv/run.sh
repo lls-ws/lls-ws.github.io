@@ -22,6 +22,7 @@ SCRIPT_PLAYLIST="${SCRIPTS_DIR}/playlist.sh"
 SCRIPT_GITHUB="${SCRIPTS_DIR}/github.sh"
 SCRIPT_CHECK="${SCRIPTS_DIR}/check.sh"
 SCRIPT_DEDUPE="${SCRIPTS_DIR}/dedupe.sh"
+SCRIPT_INSTALL="${SCRIPTS_DIR}/install.sh"
 
 # Logs
 FILE_DUPLICATES_LOG="${LOG_DIR}/duplicates.log"
@@ -55,6 +56,7 @@ show_help() {
     echo "  playlist       -> Gera as playlists finais LLS_TV.m3u (padrão + perfis)"
     echo "  all            -> Executa todas as 3 etapas em sequência"
     echo "  update         -> Envia alterações, playlists e perfis para o GitHub"
+    echo "  install        -> Instala o atalho desktop LLS TV no menu LXQt/Openbox"
     echo ""
     echo "Comandos de Edição e Visualização:"
     echo "  edit-sources   -> Abre sources.txt e epg.txt no editor"
@@ -108,6 +110,10 @@ case "$1" in
         ;;
     update)
         bash "${SCRIPT_GITHUB}"
+        ;;
+    install)
+        chmod +x "${SCRIPT_INSTALL}"
+        bash "${SCRIPT_INSTALL}"
         ;;
     edit-sources)
         mkdir -p "${CONFIG_DIR}"
