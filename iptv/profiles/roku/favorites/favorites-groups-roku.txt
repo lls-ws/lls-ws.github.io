@@ -30,17 +30,17 @@ LG#924 Cindie TV#Top
 LG#940 Sony One Cinema#EPG OFF
 Movieark#Ação Total TV#EPG OFF
 Movieark#Booh!#EPG OFF
-Movieark#Cine Familia#Família
+Movieark#Cine Familia#EPG OFF
 Movieark#Film Plus#EPG OFF
 Movieark#Film Plus Action#EPG OFF
 Movieark#Film Plus Emotion#EPG OFF
 Movieark#Film Plus Family#EPG OFF
 Movieark#Filmelier TV#Top
-Movieark#Filmelier TV Esperança#Drama
-Movieark#Filmelier TV Vida Real#Drama
-Movieark#Medo TV#Terror
+Movieark#Filmelier TV Esperança#Top
+Movieark#Filmelier TV Vida Real#Top
+Movieark#Medo TV#EPG OFF
 Movieark#Netmovies#Top
-Redeitv#TOP MIX TV CANAL 4 FILMES#Ação
+Redeitv#TOP MIX TV CANAL 4 FILMES#EPG OFF
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Top
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#EPG OFF
 SamsungTVPlus#2732 Moviesphere (BR)#Top
