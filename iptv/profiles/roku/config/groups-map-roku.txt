@@ -15,4 +15,5 @@ Comédia#Comédia|Comedia|Fun
 Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca
 Família#Familia|Família|Family|Aventura|Cine Familia
 Ação#Ação|Acao|Action|Luta|Ação Total|TOP MIX
+Esporte#ESPN|SporTV
 Desenho#Tooncast
