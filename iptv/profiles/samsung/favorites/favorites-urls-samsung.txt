@@ -1,5 +1,8 @@
 IPTV-org#A&E Latin America Brazil (720p)#http://79.127.238.228:14551
 IPTV-org#AMC Latin America Brazil (720p)#http://170.83.49.66:8083/AMCHD/index.m3u8
+IPTV-org#ESPN (Brazil) (1080p)#http://181.78.197.59:8000/play/a07z/index.m3u8
+IPTV-org#ESPN 3 (Brazil) (1080p)#
+IPTV-org#ESPN 4 (Brazil) (1080p)#
 IPTV-org#History (Brazil) (720p)#http://45.177.114.114/HISTORY/index.m3u8
 IPTV-org#History 2 Latin America Brazil (720p)#http://45.177.114.114/HISTORY_2/index.m3u8
 IPTV-org#Lifetime Latin America Brazil (720p)#http://170.83.16.50/LIFETIME/index.m3u8
@@ -12,12 +15,16 @@ IPTV-org#Pluto TV Filmes Aventura#https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m
 IPTV-org#Pluto TV Filmes de Luta#https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
 IPTV-org#Pluto TV Terror Trash#https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 IPTV-org#Sony Channel (Brazil) (720p)#http://170.83.16.50/SONY_CHANNEL/index.m3u8
+IPTV-org#Sony Movies (Brazil) (720p)#http://45.177.114.115/SONY_MOVIES/index.m3u8
+IPTV-org#SporTV 2 (1080p)#http://195.178.110.110/sportv2/index.m3u8
+IPTV-org#SporTV 3 (1080p)#http://195.178.110.110/sportv3/index.m3u8
 IPTV-org#Telecine Action (1080p)#http://46.151.196.223:14326
 IPTV-org#Telecine Cult#http://45.185.15.154:9080/stream/64/index.m3u8
 IPTV-org#Telecine Fun#http://45.185.15.154:9080/stream/63/index.m3u8
 IPTV-org#Telecine Premium#http://45.185.15.154:9080/stream/28/index.m3u8
 IPTV-org#Telecine Touch#http://45.185.15.154:9080/stream/29/index.m3u8
 IPTV-org#TLC Latin America Brazil (720p)#http://79.127.238.228:14433
+IPTV-org#Tooncast Brazil (720p)#http://170.83.16.50/TOONCAST/index.m3u8
 LG#161 Sony One Emoções#https://a100d86d23bf4aab8a2f5d0a97acc2c0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-br_SonyOneEmocoes/playlist.m3u8
 LG#900 Dark Matter TV Brazil#https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992147&ads.xumo_streamId=99992147&ads.channelId=99992147&ads.inventory_router_id=377&ads.csid=lgchannels_br_tricoasttvdarkmattertvportuguesebrazil_ssai&ads.channelName=TricoastTVDarkMatterTVPortugueseBrazil&ads.xumo_contentName=TricoastTVDarkMatterTVPortugueseBrazil&ads.xumo_contentId=2626&ads.xumo_providerName=TricoastTVDarkMatterTVPortugueseBrazil&ads.xumo_providerId=2626&ads.content_category=IAB1-5&ads.content_genre=Entertainment,Action,Drama,GD&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads._fw_content_genre=Entertainment,Action,Drama,GD&aws.brightLineAdSignalingEnabled=true&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL]
 LG#901 Pluto TV Cine Sucessos#https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8

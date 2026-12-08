@@ -25,9 +25,7 @@ Arquivos sincronizados [default]:
   184 total
 === 2. Atualizando arquivos de favoritos [roku] ===
 === 3. Herdando logos de canais semelhantes [roku] ===
-  [LOGO HERDADO] IPTV-org#ESPN 3 (Brazil) (1080p) -> https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png
-  [LOGO HERDADO] IPTV-org#ESPN 4 (Brazil) (1080p) -> https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
-Total de logos preenchidos por semelhança: 2
+Total de logos preenchidos por semelhança: 0
 Arquivos sincronizados [roku]:
    54 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-ids-roku.txt
    54 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-logos-roku.txt
@@ -36,13 +34,15 @@ Arquivos sincronizados [roku]:
   216 total
 === 2. Atualizando arquivos de favoritos [samsung] ===
 === 3. Herdando logos de canais semelhantes [samsung] ===
-Total de logos preenchidos por semelhança: 0
+  [LOGO HERDADO] IPTV-org#ESPN 3 (Brazil) (1080p) -> https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png
+  [LOGO HERDADO] IPTV-org#ESPN 4 (Brazil) (1080p) -> https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
+Total de logos preenchidos por semelhança: 2
 Arquivos sincronizados [samsung]:
-   60 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-ids-samsung.txt
-   60 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-logos-samsung.txt
-   60 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-urls-samsung.txt
-   60 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-groups-samsung.txt
-  240 total
+   67 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-ids-samsung.txt
+   67 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-logos-samsung.txt
+   67 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-urls-samsung.txt
+   67 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-groups-samsung.txt
+  268 total
 === Gerando playlist final [default]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/LLS_TV.m3u ===
 Playlist gerada com sucesso! Total de canais: 36
 Limpando tags, números e palavras configuradas em clean-words.txt [default]...
@@ -58,13 +58,15 @@ Formatando nomes configurados em format-names.txt [roku]...
 Ordenando playlist por prioridade de grupos (groups-map-order-roku.txt) [roku]...
 Playlist ordenada com sucesso! (51 canais organizados)
 === Gerando playlist final [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/LLS_TV-samsung.m3u ===
-Playlist gerada com sucesso! Total de canais: 57
+[AVISO] Canal sem URL http válida ignorado: ESPN 3 (Brazil) (1080p) (IPTV-org)
+[AVISO] Canal sem URL http válida ignorado: ESPN 4 (Brazil) (1080p) (IPTV-org)
+Playlist gerada com sucesso! Total de canais: 62
 Limpando tags, números e palavras configuradas em clean-words.txt [samsung]...
 Formatando nomes configurados em format-names.txt [samsung]...
 Ordenando playlist por prioridade de grupos (groups-map-order-samsung.txt) [samsung]...
-Playlist ordenada com sucesso! (57 canais organizados)
+Playlist ordenada com sucesso! (62 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
 Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 43)
 Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (36 total | 22 com EPG | 14 sem EPG)
 EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (39 canais | 800 programas)
-EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (43 canais | 1197 programas)
+EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (48 canais | 1197 programas)

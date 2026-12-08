@@ -1,5 +1,8 @@
 IPTV-org#A&E Latin America Brazil (720p)#Diversos
 IPTV-org#AMC Latin America Brazil (720p)#OFF
+IPTV-org#ESPN (Brazil) (1080p)#NOGROUP
+IPTV-org#ESPN 3 (Brazil) (1080p)#NOGROUP
+IPTV-org#ESPN 4 (Brazil) (1080p)#NOGROUP
 IPTV-org#History (Brazil) (720p)#OFF
 IPTV-org#History 2 Latin America Brazil (720p)#OFF
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
@@ -12,12 +15,16 @@ IPTV-org#Pluto TV Filmes Aventura#Pluto
 IPTV-org#Pluto TV Filmes de Luta#Pluto
 IPTV-org#Pluto TV Terror Trash#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
+IPTV-org#Sony Movies (Brazil) (720p)#Sony
+IPTV-org#SporTV 2 (1080p)#NOGROUP
+IPTV-org#SporTV 3 (1080p)#NOGROUP
 IPTV-org#Telecine Action (1080p)#Telecine
 IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
 IPTV-org#TLC Latin America Brazil (720p)#Diversos
+IPTV-org#Tooncast Brazil (720p)#Desenho
 LG#161 Sony One Emoções#Sony
 LG#900 Dark Matter TV Brazil#Suspense
 LG#901 Pluto TV Cine Sucessos#Pluto
