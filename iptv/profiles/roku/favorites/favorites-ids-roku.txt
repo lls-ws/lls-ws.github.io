@@ -1,5 +1,5 @@
 IPTV-org#AMC Latin America Brazil (720p)#AMCLatinAmerica.us@Brazil
-IPTV-org#ESPN (Brazil) (1080p)#ESPN.br@SD
+IPTV-org#Cartoon Network Latin America Brazil#CartoonNetworkLatinAmerica.us@Brazil
 IPTV-org#ESPN 3 (Brazil) (1080p)#
 IPTV-org#ESPN 4 (Brazil) (1080p)#
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
@@ -10,13 +10,10 @@ IPTV-org#Pluto TV Filmes de Luta#PlutoTVFilmesdeLuta.us@BR
 IPTV-org#Pluto TV Terror Trash#PlutoTVTerrorTrash.us@BR
 IPTV-org#Sony Channel (Brazil) (720p)#SonyChannel.br@SD
 IPTV-org#Sony Movies (Brazil) (720p)#SonyMovies.br@SD
-IPTV-org#SporTV 2 (1080p)#SporTV2.br@SD
-IPTV-org#SporTV 3 (1080p)#SporTV3.br@SD
 IPTV-org#Telecine Cult#TelecineCult.br@SD
 IPTV-org#Telecine Fun#TelecineFun.br@SD
 IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
-IPTV-org#Tooncast Brazil (720p)#Tooncast.us@Brazil
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
 LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR
 LG#902 Pluto TV Filmes Ação#PlutoTVFilmesAcao.us@BR
