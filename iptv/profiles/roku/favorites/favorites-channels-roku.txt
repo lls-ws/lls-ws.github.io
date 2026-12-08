@@ -79,11 +79,11 @@ IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#DumDum (720p)
 #IPTV-org#Elemental Channel (1080p)
 #IPTV-org#ElyTV (360p)
-#IPTV-org#ESPN (Brazil) (1080p)
-#IPTV-org#ESPN 3 (Brazil) (1080p)
-#IPTV-org#ESPN 4 (Brazil) (1080p)
+IPTV-org#ESPN (Brazil) (1080p)
+IPTV-org#ESPN 3 (Brazil) (1080p)
+IPTV-org#ESPN 4 (Brazil) (1080p)
 #IPTV-org#EUTV (720p)
-#IPTV-org#FailArmy Brazil
+IPTV-org#FailArmy Brazil
 #IPTV-org#Fala Litoral (480p)
 #IPTV-org#FIFA+ Portuguese (720p)
 #IPTV-org#Filmes Suspense
@@ -259,15 +259,15 @@ IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#Show do Milhao (1080p) [Geo-blocked]
 #IPTV-org#SIC TV (720p)
 #IPTV-org#Smithsonian Channel Pluto TV
-#IPTV-org#Sony Movies (Brazil) (720p)
+IPTV-org#Sony Movies (Brazil) (720p)
 #IPTV-org#SOU TV
 #IPTV-org#SOU TV (720p)
 #IPTV-org#South Park: Colecao Cartman
 #IPTV-org#South Park: Colecao Kenny
 #IPTV-org#South Park: Colecao Kyle
 #IPTV-org#South Park: Colecao Stan
-#IPTV-org#SporTV 2 (1080p)
-#IPTV-org#SporTV 3 (1080p)
+IPTV-org#SporTV 2 (1080p)
+IPTV-org#SporTV 3 (1080p)
 #IPTV-org#Star Trek
 #IPTV-org#Studio Universal Latin America Brazil (720p)
 #IPTV-org#STZ TV (1080p)
