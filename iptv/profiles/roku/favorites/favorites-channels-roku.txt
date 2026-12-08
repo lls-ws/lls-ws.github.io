@@ -49,7 +49,7 @@ IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#Canal Sete (1080p)
 #IPTV-org#Canal START (720p)
 #IPTV-org#Canal UOL (1080p)
-#IPTV-org#Cartoon Network Latin America Brazil
+IPTV-org#Cartoon Network Latin America Brazil
 #IPTV-org#Cartoon Network Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#Catve FM (720p) [Not 24/7]
 #IPTV-org#Catve Master TV (720p) [Not 24/7]
@@ -79,7 +79,7 @@ IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#DumDum (720p)
 #IPTV-org#Elemental Channel (1080p)
 #IPTV-org#ElyTV (360p)
-IPTV-org#ESPN (Brazil) (1080p)
+#IPTV-org#ESPN (Brazil) (1080p)
 IPTV-org#ESPN 3 (Brazil) (1080p)
 IPTV-org#ESPN 4 (Brazil) (1080p)
 #IPTV-org#EUTV (720p)
@@ -266,8 +266,8 @@ IPTV-org#Sony Movies (Brazil) (720p)
 #IPTV-org#South Park: Colecao Kenny
 #IPTV-org#South Park: Colecao Kyle
 #IPTV-org#South Park: Colecao Stan
-IPTV-org#SporTV 2 (1080p)
-IPTV-org#SporTV 3 (1080p)
+#IPTV-org#SporTV 2 (1080p)
+#IPTV-org#SporTV 3 (1080p)
 #IPTV-org#Star Trek
 #IPTV-org#Studio Universal Latin America Brazil (720p)
 #IPTV-org#STZ TV (1080p)
@@ -283,7 +283,7 @@ IPTV-org#SporTV 3 (1080p)
 #IPTV-org#TLC Latin America Brazil (720p)
 #IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#Tokusato
-IPTV-org#Tooncast Brazil (720p)
+#IPTV-org#Tooncast Brazil (720p)
 #IPTV-org#Trace Brazuca HD (1080p)
 #IPTV-org#Travel Box Brazil (720p)
 #IPTV-org#Turma da Monica (720p)
