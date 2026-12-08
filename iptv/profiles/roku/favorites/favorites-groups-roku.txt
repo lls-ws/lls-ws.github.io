@@ -1,8 +1,6 @@
 IPTV-org#AMC Latin America Brazil (720p)#OFF
-IPTV-org#Cartoon Network Latin America Brazil#NOGROUP
-IPTV-org#ESPN 3 (Brazil) (1080p)#NOGROUP
-IPTV-org#ESPN 4 (Brazil) (1080p)#NOGROUP
-IPTV-org#FailArmy Brazil#NOGROUP
+IPTV-org#Cartoon Network Latin America Brazil#Diversos
+IPTV-org#FailArmy Brazil#Diversos
 IPTV-org#Pluto TV Cine Crime#Pluto
 IPTV-org#Pluto TV Cine Inspiracao#Pluto
 IPTV-org#Pluto TV Filmes Aventura#Pluto

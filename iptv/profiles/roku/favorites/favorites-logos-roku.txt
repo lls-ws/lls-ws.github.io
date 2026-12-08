@@ -1,7 +1,5 @@
 IPTV-org#AMC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
 IPTV-org#Cartoon Network Latin America Brazil#https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
-IPTV-org#ESPN 3 (Brazil) (1080p)#https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png
-IPTV-org#ESPN 4 (Brazil) (1080p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
 IPTV-org#FailArmy Brazil#https://i.imgur.com/VIpQJxL.png
 IPTV-org#Pluto TV Cine Crime#https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png
 IPTV-org#Pluto TV Cine Inspiracao#https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png

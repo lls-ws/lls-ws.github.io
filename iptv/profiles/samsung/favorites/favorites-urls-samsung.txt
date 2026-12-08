@@ -1,8 +1,7 @@
 IPTV-org#A&E Latin America Brazil (720p)#http://79.127.238.228:14551
 IPTV-org#AMC Latin America Brazil (720p)#http://170.83.49.66:8083/AMCHD/index.m3u8
-IPTV-org#ESPN (Brazil) (1080p)#http://181.78.197.59:8000/play/a07z/index.m3u8
-IPTV-org#ESPN 3 (Brazil) (1080p)#
-IPTV-org#ESPN 4 (Brazil) (1080p)#
+IPTV-org#Cartoon Network Latin America Brazil#https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
+IPTV-org#FailArmy Brazil#https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
 IPTV-org#History (Brazil) (720p)#http://45.177.114.114/HISTORY/index.m3u8
 IPTV-org#History 2 Latin America Brazil (720p)#http://45.177.114.114/HISTORY_2/index.m3u8
 IPTV-org#Lifetime Latin America Brazil (720p)#http://170.83.16.50/LIFETIME/index.m3u8
@@ -16,8 +15,6 @@ IPTV-org#Pluto TV Filmes de Luta#https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3
 IPTV-org#Pluto TV Terror Trash#https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 IPTV-org#Sony Channel (Brazil) (720p)#http://170.83.16.50/SONY_CHANNEL/index.m3u8
 IPTV-org#Sony Movies (Brazil) (720p)#http://45.177.114.115/SONY_MOVIES/index.m3u8
-IPTV-org#SporTV 2 (1080p)#http://195.178.110.110/sportv2/index.m3u8
-IPTV-org#SporTV 3 (1080p)#http://195.178.110.110/sportv3/index.m3u8
 IPTV-org#Telecine Action (1080p)#http://46.151.196.223:14326
 IPTV-org#Telecine Cult#http://45.185.15.154:9080/stream/64/index.m3u8
 IPTV-org#Telecine Fun#http://45.185.15.154:9080/stream/63/index.m3u8
