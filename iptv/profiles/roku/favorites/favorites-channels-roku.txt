@@ -80,8 +80,8 @@ IPTV-org#Cartoon Network Latin America Brazil
 #IPTV-org#Elemental Channel (1080p)
 #IPTV-org#ElyTV (360p)
 #IPTV-org#ESPN (Brazil) (1080p)
-IPTV-org#ESPN 3 (Brazil) (1080p)
-IPTV-org#ESPN 4 (Brazil) (1080p)
+#IPTV-org#ESPN 3 (Brazil) (1080p)
+#IPTV-org#ESPN 4 (Brazil) (1080p)
 #IPTV-org#EUTV (720p)
 IPTV-org#FailArmy Brazil
 #IPTV-org#Fala Litoral (480p)
