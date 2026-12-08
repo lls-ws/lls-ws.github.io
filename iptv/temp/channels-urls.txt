@@ -269,6 +269,7 @@ IPTV-org#Times Brasil (720p)#https://ssai2-ads.api.leiniao.com/global-adinsertio
 IPTV-org#TLC Latin America Brazil (720p)#http://79.127.238.228:14433
 IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]#http://15.204.246.24:8080/TNTHD/index.m3u8
 IPTV-org#Tokusato#https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
+IPTV-org#Tooncast Brasil (480p)#https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 IPTV-org#Tooncast Brazil (720p)#http://170.83.16.50/TOONCAST/index.m3u8
 IPTV-org#Trace Brazuca HD (1080p)#https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 IPTV-org#Travel Box Brazil (720p)#http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8

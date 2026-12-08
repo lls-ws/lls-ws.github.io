@@ -9,6 +9,7 @@ IPTV-org#Telecine Cult#TelecineCult.br@SD
 IPTV-org#Telecine Fun#TelecineFun.br@SD
 IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
+IPTV-org#Tooncast Brazil (720p)#Tooncast.us@Brazil
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
 LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR
 LG#902 Pluto TV Filmes Ação#PlutoTVFilmesAcao.us@BR

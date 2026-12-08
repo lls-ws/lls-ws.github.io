@@ -269,6 +269,7 @@ IPTV-org#Times Brasil (720p)
 IPTV-org#TLC Latin America Brazil (720p)
 IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]
 IPTV-org#Tokusato
+IPTV-org#Tooncast Brasil (480p)
 IPTV-org#Tooncast Brazil (720p)
 IPTV-org#Trace Brazuca HD (1080p)
 IPTV-org#Travel Box Brazil (720p)

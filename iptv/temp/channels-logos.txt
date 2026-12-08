@@ -62,7 +62,7 @@ IPTV-org#Conecta Mais TV (720p)#https://i.imgur.com/qHwTWlz.png
 IPTV-org#ConecTV Brasil (720p)#https://i.imgur.com/XN6jjMR.png
 IPTV-org#Conexao TV (720p)#https://i.imgur.com/CJ9SPsZ.png
 IPTV-org#CSI: Miami BR#https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png
-IPTV-org#Cultura Fast (720p)#https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png
+IPTV-org#Cultura Fast (720p)#https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png
 IPTV-org#Cultura Para (720p)#https://i.imgur.com/5jPEI5c.png
 IPTV-org#Demais TV (720p)#https://i.imgur.com/Md3xibE.png
 IPTV-org#Despertar TV (720p)#https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png
@@ -269,6 +269,7 @@ IPTV-org#Times Brasil (720p)#https://upload.wikimedia.org/wikipedia/commons/thum
 IPTV-org#TLC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png
 IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]#https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
 IPTV-org#Tokusato#https://i.imgur.com/tWpjXtl.png
+IPTV-org#Tooncast Brasil (480p)#https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058
 IPTV-org#Tooncast Brazil (720p)#https://i.imgur.com/3yXRbQy.png
 IPTV-org#Trace Brazuca HD (1080p)#https://i.imgur.com/DFBocPu.png
 IPTV-org#Travel Box Brazil (720p)#https://i.imgur.com/3tBJERH.png
