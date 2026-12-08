@@ -10,5 +10,5 @@ Premium#Cindie|Moviesphere|Netmovies|Ação Total|Cine Familia|TOP MIX|AMC
 Suspense#Booh!|Medo|Dark Matter|Sessao Trash
 Romance#Romance|Spark|MyTime
 Diversos#A&E|TLC|Lifetime|History
-Desenho#Tooncast
-Esporte#ESPN#SporTV
+#Desenho#Tooncast
+Esporte#ESPN 3#ESPN 4#SporTV
