@@ -1,10 +1,17 @@
 IPTV-org#AMC Latin America Brazil (720p)#OFF
+IPTV-org#ESPN (Brazil) (1080p)#Esporte
+IPTV-org#ESPN 3 (Brazil) (1080p)#Esporte
+IPTV-org#ESPN 4 (Brazil) (1080p)#Esporte
+IPTV-org#FailArmy Brazil#NOGROUP
 IPTV-org#Pluto TV Cine Crime#Pluto
 IPTV-org#Pluto TV Cine Inspiracao#Pluto
 IPTV-org#Pluto TV Filmes Aventura#Pluto
 IPTV-org#Pluto TV Filmes de Luta#Pluto
 IPTV-org#Pluto TV Terror Trash#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
+IPTV-org#Sony Movies (Brazil) (720p)#Sony
+IPTV-org#SporTV 2 (1080p)#Esporte
+IPTV-org#SporTV 3 (1080p)#Esporte
 IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
