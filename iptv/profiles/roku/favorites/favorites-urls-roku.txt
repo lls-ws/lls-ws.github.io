@@ -4,7 +4,6 @@ IPTV-org#Bob Esponja Calca Quadrada (720p)#https://jmp2.uk/plu-62545c0b002f4b000
 IPTV-org#Cartoon Network Latin America Brazil#https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 IPTV-org#CazeTV (1080p)#
 IPTV-org#FailArmy Brazil#https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
-IPTV-org#Gloob (576p)#http://45.235.0.78/Gloob/playlist.m3u8
 IPTV-org#iCarly#https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
 IPTV-org#Lifetime Latin America Brazil (720p)#http://170.83.16.50/LIFETIME/index.m3u8
 IPTV-org#MacGyver#https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8

@@ -4,7 +4,6 @@ IPTV-org#Bob Esponja Calca Quadrada (720p)#https://images.pluto.tv/channels/6254
 IPTV-org#Cartoon Network Latin America Brazil#https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
 IPTV-org#CazeTV (1080p)#https://d3bd0tgyk368z1.cloudfront.net/feeds/livemode_cazetv/LOGO_LG.png
 IPTV-org#FailArmy Brazil#https://i.imgur.com/VIpQJxL.png
-IPTV-org#Gloob (576p)#https://i.imgur.com/N1BUULh.png
 IPTV-org#iCarly#https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png
 IPTV-org#Lifetime Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
 IPTV-org#MacGyver#https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png

@@ -27,11 +27,11 @@ Arquivos sincronizados [default]:
 === 3. Herdando logos de canais semelhantes [roku] ===
 Total de logos preenchidos por semelhança: 0
 Arquivos sincronizados [roku]:
-   70 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-ids-roku.txt
-   70 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-logos-roku.txt
-   70 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-urls-roku.txt
-   70 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-groups-roku.txt
-  280 total
+   69 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-ids-roku.txt
+   69 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-logos-roku.txt
+   69 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-urls-roku.txt
+   69 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-groups-roku.txt
+  276 total
 === 2. Atualizando arquivos de favoritos [samsung] ===
 === 3. Herdando logos de canais semelhantes [samsung] ===
 Total de logos preenchidos por semelhança: 0
@@ -49,11 +49,11 @@ Ordenando playlist por prioridade de grupos (groups-map-order.txt) [default]...
 Playlist ordenada com sucesso! (36 canais organizados)
 === Gerando playlist final [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/LLS_TV-roku.m3u ===
 [AVISO] Canal sem URL http válida ignorado: CazeTV (1080p) (IPTV-org)
-Playlist gerada com sucesso! Total de canais: 68
+Playlist gerada com sucesso! Total de canais: 67
 Limpando tags, números e palavras configuradas em clean-words.txt [roku]...
 Formatando nomes configurados em format-names.txt [roku]...
 Ordenando playlist por prioridade de grupos (groups-map-order-roku.txt) [roku]...
-Playlist ordenada com sucesso! (68 canais organizados)
+Playlist ordenada com sucesso! (67 canais organizados)
 === Gerando playlist final [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/LLS_TV-samsung.m3u ===
 Playlist gerada com sucesso! Total de canais: 60
 Limpando tags, números e palavras configuradas em clean-words.txt [samsung]...
@@ -63,5 +63,5 @@ Playlist ordenada com sucesso! (60 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
 Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 43)
 Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (36 total | 22 com EPG | 14 sem EPG)
-EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (55 canais | 867 programas)
+EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (54 canais | 867 programas)
 EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (46 canais | 1197 programas)
