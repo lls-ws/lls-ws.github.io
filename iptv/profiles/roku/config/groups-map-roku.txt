@@ -12,7 +12,9 @@ Terror#Terror|Espanto|Trash|Medo|Booh!|Dark Matter
 Suspense#Suspense|Crime
 Ficção#Sci-Fi|Ficção|Ficcao|Scifi
 Comédia#Comédia|Comedia|Fun
-Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca
+Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca|MyTime
 Família#Familia|Família|Family|Aventura|Cine Familia
 Ação#Ação|Acao|Action|Luta|Ação Total|TOP MIX
-Diversos#Cartoon|FailArmy
+Diversos#Cartoon|FailArmy|Pet|iCarly|Bob|Lifetime|NCIS
+Nickelodeon#Nickelodeon
+
