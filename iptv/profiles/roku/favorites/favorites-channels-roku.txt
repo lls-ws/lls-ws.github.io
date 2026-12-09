@@ -62,7 +62,7 @@ IPTV-org#CazeTV (1080p)
 #IPTV-org#CNN Brasil (1080p)
 #IPTV-org#COM Brasil (720p)
 #IPTV-org#Combate (720p)
-#IPTV-org#Comedy Central Brasil (480p)
+IPTV-org#Comedy Central Brasil (480p)
 #IPTV-org#Comedy Central Pluto TV BR
 #IPTV-org#Comedy Central South Park
 #IPTV-org#Conecta Mais TV (720p)
@@ -119,7 +119,7 @@ IPTV-org#iCarly
 #IPTV-org#Lider TV (Brazil) (720p)
 IPTV-org#Lifetime Latin America Brazil (720p)
 #IPTV-org#Loading (720p)
-IPTV-org#MacGyver
+#IPTV-org#MacGyver
 #IPTV-org#MacGyver (United States)
 #IPTV-org#MasterChef
 #IPTV-org#MBC Brasil TV
@@ -146,25 +146,25 @@ IPTV-org#MyTime Movie Network (Brazil) (720p)
 #IPTV-org#N Sports (1080p)
 #IPTV-org#Naruto Brazil
 IPTV-org#NCIS
-IPTV-org#Nick Jr. Club (United States) BR (720p)
+#IPTV-org#Nick Jr. Club (United States) BR (720p)
 IPTV-org#Nickelodeon (Brazil) (480p)
 IPTV-org#Nickelodeon Classico (720p)
 IPTV-org#Nickelodeon Teen (720p)
 IPTV-org#Nickelodeon Toons (720p)
 #IPTV-org#NickOnline Bob Esponja [Not 24/7]
-#IPTV-org#NickOnline HD (720p)
+IPTV-org#NickOnline HD (720p)
 #IPTV-org#Nova Era TV (1080p) [Not 24/7]
 #IPTV-org#Novo Tempo (720p)
 #IPTV-org#NTV (Brazil) (720p)
-IPTV-org#Numbers
+#IPTV-org#Numbers
 #IPTV-org#Numbers (United States)
 #IPTV-org#O Dia TV (450p)
-IPTV-org#O Encantador de Caes
+#IPTV-org#O Encantador de Caes
 #IPTV-org#O Reino Infantil
 #IPTV-org#Oggy e as Baratas Tontas
 #IPTV-org#One Piece BR
 #IPTV-org#Petlovers TV
-IPTV-org#Petlovers TV (720p)
+#IPTV-org#Petlovers TV (720p)
 #IPTV-org#Play TV (Brazil) (720p)
 #IPTV-org#Plena TV (720p)
 #IPTV-org#Plenitude TV
@@ -258,8 +258,8 @@ IPTV-org#Petlovers TV (720p)
 #IPTV-org#SESC TV (1080p)
 #IPTV-org#Show do Milhao (1080p) [Geo-blocked]
 #IPTV-org#SIC TV (720p)
-IPTV-org#Smithsonian Channel Pluto TV
-IPTV-org#Sony Movies (Brazil) (720p)
+#IPTV-org#Smithsonian Channel Pluto TV
+#IPTV-org#Sony Movies (Brazil) (720p)
 #IPTV-org#SOU TV
 #IPTV-org#SOU TV (720p)
 #IPTV-org#South Park: Colecao Cartman
@@ -282,7 +282,7 @@ IPTV-org#The Pet Collective Brazil (720p)
 #IPTV-org#Times Brasil (720p)
 #IPTV-org#TLC Latin America Brazil (720p)
 #IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]
-IPTV-org#Tokusato
+#IPTV-org#Tokusato
 #IPTV-org#Tooncast Brazil (720p)
 #IPTV-org#Trace Brazuca HD (1080p)
 #IPTV-org#Travel Box Brazil (720p)
