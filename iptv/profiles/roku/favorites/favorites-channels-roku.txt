@@ -95,7 +95,7 @@ IPTV-org#FailArmy Brazil
 #IPTV-org#Ghost TV (712p) [Not 24/7]
 #IPTV-org#GloboNews (1080p)
 #IPTV-org#Globoplay Novelas (1080p)
-IPTV-org#Gloob (576p)
+#IPTV-org#Gloob (576p)
 #IPTV-org#Gloob Web [Not 24/7]
 #IPTV-org#GNT (1080p)
 #IPTV-org#Gospel Cartoon (360p)
