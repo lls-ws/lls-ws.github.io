@@ -76,7 +76,7 @@ IPTV-org#ElyTV (360p)#https://i.imgur.com/1eHNe91.png
 IPTV-org#ESPN (Brazil) (1080p)#https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png
 IPTV-org#ESPN 3 (1080p)#https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png
 IPTV-org#ESPN 4 (1080p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
-IPTV-org#EUTV (720p)#https://i.imgur.com/8PxpamC.png
+IPTV-org#EUTV (1080p)#https://i.imgur.com/8PxpamC.png
 IPTV-org#FailArmy Brazil#https://i.imgur.com/VIpQJxL.png
 IPTV-org#Fala Litoral (480p)#https://i.imgur.com/NF6PL8O.png
 IPTV-org#FIFA+ Portuguese (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png

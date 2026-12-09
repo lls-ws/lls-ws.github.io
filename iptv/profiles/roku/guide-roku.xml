@@ -20,6 +20,14 @@
     <display-name>Telecine Touch</display-name>
     <icon src="https://i.imgur.com/Nky0hRo.png" />
   </channel>
+  <channel id="TLCLatinAmerica.us@Brazil">
+    <display-name>TLC</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" />
+  </channel>
+  <channel id="LifetimeLatinAmerica.us@Brazil">
+    <display-name>Lifetime Brazil</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" />
+  </channel>
   <channel id="CindieTV.br@BR">
     <display-name>Cindie TV</display-name>
   </channel>
@@ -49,6 +57,10 @@
   </channel>
   <channel id="SessaoTrash.br@BR">
     <display-name>Sessão Trash</display-name>
+  </channel>
+  <channel id="MyTimeMovieNetwork.br@SD">
+    <display-name>MyTime Movie Network</display-name>
+    <icon src="https://i.imgur.com/aiGQtzI.png" />
   </channel>
   <channel id="AdrenalinaPuraTV.us@Brazil">
     <display-name>Adrenalina Pura TV</display-name>
@@ -1771,6 +1783,228 @@
       <value>no rating</value>
     </rating>
   </programme>
+  <programme start="20261208055500 +0000" stop="20261208072500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Encontro Perfeito de Natal</title>
+    <desc lang="pt">Marie troca, por engano, o diário com o de um desconhecido durante um evento de encontros rápidos. Com a aproximação do Natal, a magia da época a ajuda a encontrar o diário certo, além do homem certo, para tornar a temporada natalina um tanto quanto inesquecível.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-encontro-perfeito-de-natal-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261208072500 +0000" stop="20261208090000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Presente de Natal</title>
+    <desc lang="pt">Megan quer encontrar a pessoa que mudou sua vida quando tinha 10 anos, época na qual recebeu um presente de Natal anônimo.</desc>
+    <category lang="pt">Holiday / 2015</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-presente-de-natal-2015_l_m.jpg</image>
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208095000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Natal</title>
+    <desc lang="pt">Sebastián divorciou-se recentemente e este será o primeiro Natal que passará sem seus filhos - eles eram sua única razão para celebrar as festas. Na casa onde nasceu, moram sua irmã Isabel e sua mãe Ángela, que sofre de Alzheimer.</desc>
+    <category lang="pt">Temporada 1 Episódio 2 - Um Natal para Relembrar</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-natal-s01e02-um-natal-para-relembrar_l_m.jpg</image>
+  </programme>
+  <programme start="20261208095000 +0000" stop="20261208112000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">As Estações do Amor</title>
+    <desc lang="pt">O pai de Amir morre de repente e o ex-namorado de Kyla volta à cena colocando o romance deles em perigo. Os dois lutam para determinar o que é realmente importante nessa história de vida, amor e família.</desc>
+    <category lang="pt">Romance / 2014</category>
+    <image>https://cdn.mitvstatic.com/programs/br_as-estac-es-do-amor-2014_l_m.jpg</image>
+  </programme>
+  <programme start="20261208112000 +0000" stop="20261208125500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Encontro Perfeito de Natal</title>
+    <desc lang="pt">Marie troca, por engano, o diário com o de um desconhecido durante um evento de encontros rápidos. Com a aproximação do Natal, a magia da época a ajuda a encontrar o diário certo, além do homem certo, para tornar a temporada natalina um tanto quanto inesquecível.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-encontro-perfeito-de-natal-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261208125500 +0000" stop="20261208135000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Natal</title>
+    <desc lang="pt">As gêmeas Maya e Ana Maria são separadas ao nascerem. Anos depois, se reencontram e concordam em não contar aos pais adotivos que se conhecem. Ana Maria, uma executiva, e Maya, uma filantropa, decidem trocar de vidas durante o Natal.</desc>
+    <category lang="pt">Temporada 2 Episódio 4 - Troca de Famílias no Natal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-natal-s02e04-troca-de-familias-no-natal_l_m.jpg</image>
+  </programme>
+  <programme start="20261208135000 +0000" stop="20261208152500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Volta para a Vitória</title>
+    <desc lang="pt">Após a morte da mãe, Blake é forçado a viver com seu pai irresponsável. Mas sua vida muda para melhor quando conhece uma jovem bailarina e se torna seu parceiro de dança em uma importante competição anual.</desc>
+    <category lang="pt">Holiday / 2012</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-volta-para-a-vitoria-2012-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261208152500 +0000" stop="20261208170000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">As Doze Árvores de Natal</title>
+    <desc lang="pt">Cheri reúne os moradores e organiza um concurso de árvores de Natal para salvar a biblioteca do bairro. Ao enfrentar o ambicioso construtor, ela percebe que ele não é apenas um homem sem coração.</desc>
+    <category lang="pt">Holiday / 2013</category>
+    <image>https://cdn.mitvstatic.com/programs/br_as-doze-arvores-de-natal-2013-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208183500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Natal em Santa Fé</title>
+    <desc lang="pt">Casa de Milagro é uma empresa familiar que fabrica objetos de decoração inspirados nas tradições natalinas mexicanas. Quando sua fundadora falece, os netos dela lutam para proteger o negócio, cobiçado pelo executivo de uma grande rede.</desc>
+    <category lang="pt">Holiday / 2021</category>
+    <image>https://cdn.mitvstatic.com/programs/br_natal-em-santa-fe-2021_l_m.jpg</image>
+  </programme>
+  <programme start="20261208183500 +0000" stop="20261208201000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Quatro Natais e Um Amor</title>
+    <desc lang="pt">Chloe conhece o homem perfeito durante o Festival de Natal de sua cidade. No entanto, ele é transferido por seu trabalho e, durante três longos anos, eles só voltam a se cruzar nas celebrações do Festival.</desc>
+    <category lang="pt">Holiday / 2017</category>
+    <image>https://cdn.mitvstatic.com/programs/br_quatro-natais-e-um-amor-2017_l_m.jpg</image>
+  </programme>
+  <programme start="20261208201000 +0000" stop="20261208215000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Presente de Natal</title>
+    <desc lang="pt">Uma jovem cantora começa a trabalhar fantasiada de duende em uma loja de artigos natalinos. Lá, ela precisa não somente aprender a conviver com sua vaidosa madrasta e malvadas irmãs adotivas, mas também encontrar o seu próprio milagre de Natal.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-presente-de-natal-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261208215000 +0000" stop="20261208232000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Vida de Atriz</title>
+    <desc lang="pt">Eva Borges, a cruel dona de uma produtora, tem que escolher as atrizes que farão as personagens de seu novo filme. Ela passa a tarde assistindo aos vídeos-teste das candidatas.</desc>
+    <category lang="pt">Drama / 2023</category>
+    <image>https://cdn.mitvstatic.com/programs/br_vida-de-atriz-2023_l_m.jpg</image>
+  </programme>
+  <programme start="20261208232000 +0000" stop="20261209010000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Natal Amor e Fudge</title>
+    <desc lang="pt">Um lindo romance floresce quando uma confeiteira de renome internacional se une a um homem charmoso para recriar a famosa receita de fudge de sua tia em um concurso de biscoitos de Natal.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_natal-amor-e-fudge-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261209010000 +0000" stop="20261209024000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Suéter para o Natal</title>
+    <desc lang="pt">Jess deixa seu emprego em uma aclamada loja para criar uma linha de roupas sustentáveis, se junta a um fazendeiro e descobre a magia do Natal.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-sueter-para-o-natal-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261209024000 +0000" stop="20261209042000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Match de Natal</title>
+    <desc lang="pt">Após perder a esposa no Natal, um diretor de escola sente que perdeu o espírito natalino. Mas suas filhas estão dispostas a ajudá-lo. Recorrendo aos aplicativos de encontros online e contando com um pouco de sorte, elas fazem com que ele recupere a fé no Natal.</desc>
+    <category lang="pt">Holiday / 2020</category>
+    <image>https://cdn.mitvstatic.com/programs/br_match-de-natal-2020_l_m.jpg</image>
+  </programme>
+  <programme start="20261209042000 +0000" stop="20261209055500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Natal Inesperado</title>
+    <desc lang="pt">Heather odeia o Natal porque, como administradora das lojas do centro comercial, ela se transforma em um Grinch que todos detestam. Mas este ano, sua sobrinha de oito anos pede ao Papai Noel do shopping que lhe arrume um namorado.</desc>
+    <category lang="pt">Holiday / 2017</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-natal-inesperado-2017_l_m.jpg</image>
+  </programme>
+  <programme start="20261209055500 +0000" stop="20261209065500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Natal Amor e Fudge</title>
+    <desc lang="pt">Um lindo romance floresce quando uma confeiteira de renome internacional se une a um homem charmoso para recriar a famosa receita de fudge de sua tia em um concurso de biscoitos de Natal.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_natal-amor-e-fudge-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261209055500 +0000" stop="20261209073000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Natal Amor e Fudge</title>
+    <desc lang="pt">Um lindo romance floresce quando uma confeiteira de renome internacional se une a um homem charmoso para recriar a famosa receita de fudge de sua tia em um concurso de biscoitos de Natal.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_natal-amor-e-fudge-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261209073000 +0000" stop="20261209090000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Suéter para o Natal</title>
+    <desc lang="pt">Jess deixa seu emprego em uma aclamada loja para criar uma linha de roupas sustentáveis, se junta a um fazendeiro e descobre a magia do Natal.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-sueter-para-o-natal-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209092500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Legends of the Fork com Buddy Valastro</title>
+    <desc lang="pt">Buddy visita o restaurante Veselka, em Nova Iorque. Lá, ele aprende a técnica clássica de fazer pierogi que o restaurante usa desde 1954. Mais tarde, no Canter's Deli, em Los Angeles, ele descobre a receita de sopa Mish Mosh, com almôndegas e matzá.</desc>
+    <category lang="pt">Temporada 1 Episódio 19 - Clássicos da Comida Reconfortante</category>
+    <image>https://cdn.mitvstatic.com/programs/br_legends-of-the-fork-com-buddy-valastro-s01e19-classicos-da-comida-reconfortante_l_m.jpg</image>
+  </programme>
+  <programme start="20261209092500 +0000" stop="20261209102000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Natal</title>
+    <desc lang="pt">Máximo, um prestigiado chef colombiano, herda um restaurante típico que seu pai lhe deixou no México e embarca em uma jornada de reconciliação com seu passado, suas raízes e suas feridas em pleno Natal.</desc>
+    <category lang="pt">Temporada 1 Episódio 3 - Um Delicioso Natal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-natal-s01e03-um-delicioso-natal_l_m.jpg</image>
+  </programme>
+  <programme start="20261209102000 +0000" stop="20261209115500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">O Voo Antes do Natal</title>
+    <desc lang="pt">Michael está para pedir a namorada em casamento, mas em um voo ele conhece Stephanie, que volta para a casa no Natal após terminar com o namorado.</desc>
+    <category lang="pt">Holiday / 2015</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-voo-antes-do-natal-2015_l_m.jpg</image>
+  </programme>
+  <programme start="20261209115500 +0000" stop="20261209133000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Presente de Natal</title>
+    <desc lang="pt">Uma jovem cantora começa a trabalhar fantasiada de duende em uma loja de artigos natalinos. Lá, ela precisa não somente aprender a conviver com sua vaidosa madrasta e malvadas irmãs adotivas, mas também encontrar o seu próprio milagre de Natal.</desc>
+    <category lang="pt">Holiday / 2019</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-presente-de-natal-2019_l_m.jpg</image>
+  </programme>
+  <programme start="20261209133000 +0000" stop="20261209142500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Amor no Natal</title>
+    <desc lang="pt">Lucas é um cantor conhecido por sua bem-sucedida música de Natal. Ele decide não cantar seu sucesso neste dezembro e cancela seus shows para passar as festas na pequena cidade onde cresceu. Ao chegar, ele encontra Elisa, seu amor de juventude.</desc>
+    <category lang="pt">Temporada 2 Episódio 1 - Revivendo um Amor no Natal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-no-natal-s02e01-revivendo-um-amor-no-natal_l_m.jpg</image>
+  </programme>
+  <programme start="20261209142500 +0000" stop="20261209160000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Natal Amor e Fudge</title>
+    <desc lang="pt">Um lindo romance floresce quando uma confeiteira de renome internacional se une a um homem charmoso para recriar a famosa receita de fudge de sua tia em um concurso de biscoitos de Natal.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_natal-amor-e-fudge-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209174000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Suéter para o Natal</title>
+    <desc lang="pt">Jess deixa seu emprego em uma aclamada loja para criar uma linha de roupas sustentáveis, se junta a um fazendeiro e descobre a magia do Natal.</desc>
+    <category lang="pt">Holiday / 2024</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-sueter-para-o-natal-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20261209174000 +0000" stop="20261209192000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Match de Natal</title>
+    <desc lang="pt">Após perder a esposa no Natal, um diretor de escola sente que perdeu o espírito natalino. Mas suas filhas estão dispostas a ajudá-lo. Recorrendo aos aplicativos de encontros online e contando com um pouco de sorte, elas fazem com que ele recupere a fé no Natal.</desc>
+    <category lang="pt">Holiday / 2020</category>
+    <image>https://cdn.mitvstatic.com/programs/br_match-de-natal-2020_l_m.jpg</image>
+  </programme>
+  <programme start="20261209192000 +0000" stop="20261209210000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Natal Inesperado</title>
+    <desc lang="pt">Heather odeia o Natal porque, como administradora das lojas do centro comercial, ela se transforma em um Grinch que todos detestam. Mas este ano, sua sobrinha de oito anos pede ao Papai Noel do shopping que lhe arrume um namorado.</desc>
+    <category lang="pt">Holiday / 2017</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-natal-inesperado-2017_l_m.jpg</image>
+  </programme>
+  <programme start="20261209210000 +0000" stop="20261209212500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Mapa das Estrelas</title>
+    <desc lang="pt">Márcia visita a casa da cantora Karol Conká para responder dúvidas de trabalho que ela tem. O papo entre as duas é sobre cancelamento e tombamento, mas também falam de feitiçaria e grandes previsões para o futuro.</desc>
+    <category lang="pt">Temporada 1 Episódio 1 - Capricórnio - Karol Conká</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mapa-das-estrelas-s01e01-capricornio-karol-conka_l_m.jpg</image>
+  </programme>
+  <programme start="20261209212500 +0000" stop="20261209215000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Mapa das Estrelas</title>
+    <desc lang="pt">Márcia visita a casa do influencer e ex-BBB Vyni para ajudar a harmonizar as energias dele e para responder dúvidas sobre sua carreira. Ao diagnosticar as energias da casa, Márcia ensina a simpatia ideal para os aquarianos.</desc>
+    <category lang="pt">Temporada 1 Episódio 2 - Aquário - Vyni</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mapa-das-estrelas-s01e02-aquario-vyni_l_m.jpg</image>
+  </programme>
+  <programme start="20261209215000 +0000" stop="20261209232500 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Aviões Trens e Árvores de Natal</title>
+    <desc lang="pt">Durante uma viagem de negócios a Indiana, a organizadora de eventos Kayley e o agente esportivo Brett descobrem que não podem voar para casa no Natal devido a uma terrível tempestade de neve.</desc>
+    <category lang="pt">Holiday / 2022</category>
+    <image>https://cdn.mitvstatic.com/programs/br_avi-es-trens-e-arvores-de-natal-2022_l_m.jpg</image>
+  </programme>
+  <programme start="20261209232500 +0000" stop="20261210010000 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Procurando a Mamãe Noel</title>
+    <desc lang="pt">Papai Noel viaja para Las Vegas para encontrar sua esposa, que viajou para lá com a intenção de ajudar um menininha e sua mãe.</desc>
+    <category lang="pt">Holiday / 2012</category>
+    <image>https://cdn.mitvstatic.com/programs/br_procurando-a-mam-e-noel-2012-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261210010000 +0000" stop="20261210020100 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Natal Como Nenhum Outro</title>
+    <desc lang="pt">Os irmãos Julián e Nicolás retornam à fazenda da família para visitar a mãe doente. Com a ajuda de Ana Lucía, eles tentam resgatar o espírito natalino, confrontando feridas e segredos do passado em busca de reconciliação e união.</desc>
+    <category lang="pt">Special</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-natal-como-nenhum-outro_l_m.jpg</image>
+  </programme>
+  <programme start="20261210020100 +0000" stop="20261210024700 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Arquitetando o Amor no Natal</title>
+    <desc lang="pt">Lorena é uma brilhante arquiteta de interiores que busca equilibrar sua vida como mãe e profissional, enquanto procura uma nova oportunidade no amor.</desc>
+    <category lang="pt">Holiday</category>
+    <image>https://cdn.mitvstatic.com/programs/br_arquitetando-o-amor-no-natal_l_m.jpg</image>
+  </programme>
+  <programme start="20261210024700 +0000" stop="20261210041700 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Procurando a Mamãe Noel</title>
+    <desc lang="pt">Papai Noel viaja para Las Vegas para encontrar sua esposa, que viajou para lá com a intenção de ajudar um menininha e sua mãe.</desc>
+    <category lang="pt">Holiday / 2012</category>
+    <image>https://cdn.mitvstatic.com/programs/br_procurando-a-mam-e-noel-2012-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261210041700 +0000" stop="20261210054700 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Aviões Trens e Árvores de Natal</title>
+    <desc lang="pt">Durante uma viagem de negócios a Indiana, a organizadora de eventos Kayley e o agente esportivo Brett descobrem que não podem voar para casa no Natal devido a uma terrível tempestade de neve.</desc>
+    <category lang="pt">Holiday / 2022</category>
+    <image>https://cdn.mitvstatic.com/programs/br_avi-es-trens-e-arvores-de-natal-2022_l_m.jpg</image>
+  </programme>
+  <programme start="20261210054700 +0000" stop="20261210064700 +0000" channel="LifetimeLatinAmerica.us@Brazil">
+    <title lang="pt">Um Natal Como Nenhum Outro</title>
+    <desc lang="pt">Os irmãos Julián e Nicolás retornam à fazenda da família para visitar a mãe doente. Com a ajuda de Ana Lucía, eles tentam resgatar o espírito natalino, confrontando feridas e segredos do passado em busca de reconciliação e união.</desc>
+    <category lang="pt">Special</category>
+    <image>https://cdn.mitvstatic.com/programs/br_um-natal-como-nenhum-outro_l_m.jpg</image>
+  </programme>
   <programme start="20261207222549 +0000" stop="20261208003344 +0000" channel="MovieSphere.us@BR">
     <title lang="pt">Dama de Cinza</title>
     <desc lang="pt">Após o assassinato em Boston de seu parceiro policial e amante, o detetive de homicídios James Doyle (Eric Dane) segue uma pista embutida em suas palavras moribundas para a remota ilha de Nantucket para caçar sua morte.</desc>
@@ -2224,6 +2458,306 @@
       <value>18</value>
     </rating>
     <image>https://provider-static.plex.tv/epg/cms/production/10520629-d689-4857-8e12-8ef6ac06d45a/MoviesphereChannel_2000x3000jpg_-_Chris_Connors.jpg</image>
+  </programme>
+  <programme start="20261207223512 +0000" stop="20261208001501 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Battle of the Bulbs</title>
+    <desc lang="pt">Bob Wallace makes sure to go all out every year on Christmas decorations so that he can have the brightest and most festive house in his neighborhood. This year, he notices that his new neighbor has put up an even brighter and more lavish display. The fight is on when they declare war for the best Christmas decoration display in the neighborhood.</desc>
+    <date>20101218</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208001501 +0000" stop="20261208020008 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Amber's Story</title>
+    <desc lang="pt">This is the true story of the kidnapping of Amber Hagerman and how her family came together to help other abducted children as a result of her tragedy; which resulted in a new system to help find missing children - The Amber Alert.</desc>
+    <date>20060904</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208020008 +0000" stop="20261208034504 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The Suspect</title>
+    <desc lang="pt">Beth is wrongly accused of murdering her husband. With the help of an insurance investigator and her stepdaughter together they find the real killer.</desc>
+    <date>20061002</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208034504 +0000" stop="20261208052512 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The Bad Son</title>
+    <desc lang="pt">The women in a Seattle serial killer's life often had an unpleasant way of turning up dead.</desc>
+    <date>20070520</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208052512 +0000" stop="20261208071531 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Be Mine</title>
+    <desc lang="pt">A woman finds romance as she prepares to take over her mother's garden store.</desc>
+    <date>20210215</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208071531 +0000" stop="20261208090525 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Anatomy of Deception</title>
+    <desc lang="pt">A district attorney who, tapped to replace the outgoing mayor, is stalked by a man who engineers her fall from grace, leading her to push back and beat him at his own game.</desc>
+    <date>20141001</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208090525 +0000" stop="20261208104523 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Target My Daughter</title>
+    <desc lang="pt">A mother and daughter in a witness protection program are hunted by a ruthless gun for hire.</desc>
+    <date>20161231</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208104523 +0000" stop="20261208122512 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Battle of the Bulbs</title>
+    <desc lang="pt">Bob Wallace makes sure to go all out every year on Christmas decorations so that he can have the brightest and most festive house in his neighborhood. This year, he notices that his new neighbor has put up an even brighter and more lavish display. The fight is on when they declare war for the best Christmas decoration display in the neighborhood.</desc>
+    <date>20101218</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208122512 +0000" stop="20261208141051 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Amber's Story</title>
+    <desc lang="pt">This is the true story of the kidnapping of Amber Hagerman and how her family came together to help other abducted children as a result of her tragedy; which resulted in a new system to help find missing children - The Amber Alert.</desc>
+    <date>20060904</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208141051 +0000" stop="20261208155545 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The Suspect</title>
+    <desc lang="pt">Beth is wrongly accused of murdering her husband. With the help of an insurance investigator and her stepdaughter together they find the real killer.</desc>
+    <date>20061002</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208155545 +0000" stop="20261208174042 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The Bad Son</title>
+    <desc lang="pt">The women in a Seattle serial killer's life often had an unpleasant way of turning up dead.</desc>
+    <date>20070520</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208174042 +0000" stop="20261208192424 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Amber Alert</title>
+    <desc lang="pt">A woman goes on the run with her children to escape an abusive husband, who is the District Attorney. He puts out an Amber Alert for them.</desc>
+    <date>20170521</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208192424 +0000" stop="20261208211406 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The New Wife</title>
+    <desc lang="pt">Ruby seduces and murders wealthy Nicholas Landon, but his daughter hatches a scheme to bring Ruby to justice.</desc>
+    <date>20171001</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>16+</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208211406 +0000" stop="20261208225909 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Holiday Road Trip</title>
+    <desc lang="pt">Two feuding pet shop employees fall for each other while escorting a celebrity dog on a Christmas promotional tour.</desc>
+    <date>20131201</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208225909 +0000" stop="20261209004908 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Secret Liaison</title>
+    <desc lang="pt">A woman travels from Los Angeles to Seattle to try to prevent her sister from going to prison for murder.</desc>
+    <date>20130906</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261208225909 +0000" stop="20261209004908 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Secret Liaison</title>
+    <desc lang="pt">A woman travels from Los Angeles to Seattle to try to prevent her sister from going to prison for murder.</desc>
+    <date>20130906</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209004908 +0000" stop="20261209023447 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Offline</title>
+    <desc lang="pt">An online stalker torments a young woman.</desc>
+    <date>20120914</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209023447 +0000" stop="20261209041953 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Game of Love</title>
+    <desc lang="pt">Ex-Wife Frances conspires with her grown children to force Jake to sell his cherished Seattle basketball team. Will game changing moves off the court help reignite romantic sparks?</desc>
+    <date>20160515</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209041953 +0000" stop="20261209060511 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Another Man's Wife</title>
+    <desc lang="pt">After a tragic car accident, a family gets away to a remote mountain cabin to recover and rebuild their lives. During their vacation, a handsome man befriends them only to get revenge and destroy what is left of their fragile lives.</desc>
+    <date>20110522</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209060511 +0000" stop="20261209080005 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Blue Moon Ball</title>
+    <desc lang="pt">A writer returns to her hometown for inspiration and reinkindles her romance with her first love.</desc>
+    <date>20220502</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209080005 +0000" stop="20261209094517 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Amber Alert</title>
+    <desc lang="pt">A woman goes on the run with her children to escape an abusive husband, who is the District Attorney. He puts out an Amber Alert for them.</desc>
+    <date>20170521</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209094517 +0000" stop="20261209113538 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">The New Wife</title>
+    <desc lang="pt">Ruby seduces and murders wealthy Nicholas Landon, but his daughter hatches a scheme to bring Ruby to justice.</desc>
+    <date>20171001</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>16+</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209113538 +0000" stop="20261209132012 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Holiday Road Trip</title>
+    <desc lang="pt">Two feuding pet shop employees fall for each other while escorting a celebrity dog on a Christmas promotional tour.</desc>
+    <date>20131201</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209132012 +0000" stop="20261209151010 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Secret Liaison</title>
+    <desc lang="pt">A woman travels from Los Angeles to Seattle to try to prevent her sister from going to prison for murder.</desc>
+    <date>20130906</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209151010 +0000" stop="20261209165519 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Offline</title>
+    <desc lang="pt">An online stalker torments a young woman.</desc>
+    <date>20120914</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209165519 +0000" stop="20261209184025 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Game of Love</title>
+    <desc lang="pt">Ex-Wife Frances conspires with her grown children to force Jake to sell his cherished Seattle basketball team. Will game changing moves off the court help reignite romantic sparks?</desc>
+    <date>20160515</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209184025 +0000" stop="20261209202542 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Fatal Performance</title>
+    <desc lang="pt">A struggling actress is hired to impersonate a woman for a business meeting, but soon finds her life in danger.</desc>
+    <date>20140124</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209202542 +0000" stop="20261209221034 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Love Again</title>
+    <desc lang="pt">A couple on the brink of divorce decides to keep their marital woes secret as they help their daughter plan her wedding. As the two work together on the happy occasion, they soon discover that their own marriage might just be worth saving.</desc>
+    <date>20150621</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209221034 +0000" stop="20261209235000 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Christmas on Chestnut Street</title>
+    <desc lang="pt">A store decides to start a contest to sell off 60,000 Xmas lights, ordered by accident. The competition soon causes unrest among the locals, but the Store's owner, Diane, wants to keep what has become a very profitable competition going, at all costs.</desc>
+    <date>20061210</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
+  </programme>
+  <programme start="20261209235000 +0000" stop="20261210013018 +0000" channel="MyTimeMovieNetwork.br@SD">
+    <title lang="pt">Badge of Betrayal</title>
+    <desc lang="pt">Zoey, a cyber crime specialist doesn't seem to connect with her detective husband Dave anymore, but they try to make it work for their 6-year-old son Timmy. While in the middle of a complicated stalker case, Zoey realizes that those long nights at work were actually an excuse for Dave to be messing around, and Zoey ends up kicking Dave out. She gets sole custody of Timmy until the divorce. At the same time, her cyberstalker case moves further but she has to get involved more personnally to try and catch the culprit.</desc>
+    <date>20140816</date>
+    <category lang="pt">Movies</category>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <image>https://provider-static.plex.tv/epg/cms/production/6dcc6b0e-30f2-4838-9e3a-4904b33d9821/MT_PLEX_US_2000x3000_BRAZIL_-_Sam_Abraham.jpg</image>
   </programme>
   <programme start="20261208000000 +0000" stop="20261208080000 +0000" channel="PlutoTVCineClassicos.us@BR">
     <title lang="pt">Pluto TV Cine Clássicos</title>
@@ -10129,5 +10663,497 @@
     <desc lang="pt">Médico sanitarista se oferece para realizar o trabalho de prevenção ao vírus HIV no Carandiru, maior presídio da América Latina, durante a década de 1990. Ele convive diariamente com a dura realidade dos detentos e presencia a violência agravada pela superlotação, a precariedade dos serviços prestados e a animalização dos presos. Paradoxalmente, ele conhece o sistema de organização interna e o lado frágil, romântico e sonhador dos homens cumprindo pena.</desc>
     <category lang="pt">Crime drama / 2003 / 7.6</category>
     <image>https://cdn.mitvstatic.com/programs/br_carandiru-2003_l_m.jpg</image>
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261208064400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Isolada em casa devido à Covid-19, Whitney luta com seu ressentimento crescente em relação à Chase; eles precisam chegar a um acordo sobre sua situação.</desc>
+    <category lang="pt">Temporada 8 Episódio 4 - Seguros em Casa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e04-seguros-em-casa_l_m.jpg</image>
+  </programme>
+  <programme start="20261208064400 +0000" stop="20261208070600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">Os O'Briens não compram nada novo e sempre arranjam meios para consertar coisas quebradas. O patrimônio de Aimee é de 5,3 milhões de dólares, mas ela não quer gastar mais de mil dólares por mês.</desc>
+    <category lang="pt">Temporada 2 Episódio 6</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s02e06-muquiranas_l_m.jpg</image>
+  </programme>
+  <programme start="20261208070600 +0000" stop="20261208072700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">O comportamento da muquirana Stephanie envergonha o namorado Patrick, que acha que eles têm dinheiro suficiente para gastar. O banho não pode durar mais do que dois minutos; Larry mora e trabalha em sua oficina no Texas para não pagar aluguel.</desc>
+    <category lang="pt">Temporada 2 Episódio 8 - Stephanie; Larry</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s02e08-muquiranas_l_m.jpg</image>
+  </programme>
+  <programme start="20261208072700 +0000" stop="20261208074900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Victoria luta para perder peso após uma gravidez complicada em que sofreu paralisia de Bell.</desc>
+    <category lang="pt">Temporada 4 Episódio 13 - Bebê de Peso</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e13-coma-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261208074900 +0000" stop="20261208081100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Ressa desmaia e entra em coma após ter passado por um diagnóstico de aborto espontâneo cinco meses antes, e descobre estar com um quadro de convulsões por eclâmpsia em uma gravidez que chegou a termo.</desc>
+    <category lang="pt">Temporada 4 Episódio 14 - Coma</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e14-bebe-de-peso-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261208081100 +0000" stop="20261208083300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Alicia sobreviveu por pouco a um acidente de carro e, 18 meses depois, uma gravidez surpreendente ameaça a vida do bebê.</desc>
+    <category lang="pt">Temporada 4 Episódio 7 - Bebê no Banheiro</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e07-bebe-no-banheiro_l_m.jpg</image>
+  </programme>
+  <programme start="20261208083300 +0000" stop="20261208090000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Cake Boss</title>
+    <desc lang="pt">Buddy saúda o Ano-Novo Chinês em Chinatown, Nova York, com um bolo em formato de dragão; a equipe tem que criar um bolo em formato de saco de boxe em tamanho real para lutadores de artes marciais de uma academia local.</desc>
+    <category lang="pt">Temporada 7 Episódio 4 - Mãos Rápidas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_cake-boss-s07e04-cake-of-thrones_l_m.jpg</image>
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208092900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Querendo encorajar seu filho Zach a viver sem limites, Matt o apresenta a pessoas que deram bons exemplos no mundo dos anões, incluindo um advogado que trabalhou para o governo Clinton.</desc>
+    <category lang="pt">Temporada 1 Episódio 13 - O Futuro de Zach</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e13-o-futuro-de-zach_l_m.jpg</image>
+  </programme>
+  <programme start="20261208092900 +0000" stop="20261208095100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Após ser reprovado duas vezes, Zach, o filho de Matt que tem 15 anos, tenta tirar novamente sua carteira de motorista. Porém, algo inesperado acaba acontecendo.</desc>
+    <category lang="pt">Temporada 1 Episódio 14 - Mais uma Chance</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e14-mais-uma-chance_l_m.jpg</image>
+  </programme>
+  <programme start="20261208095100 +0000" stop="20261208101300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Erin quer um vestido azul para o casamento na praia, mas antes precisa convencer as acompanhantes; Kate quer um vestido com cor; as acompanhantes de Heather ficam chocadas quando ela mostra o vestido.</desc>
+    <category lang="pt">Temporada 11 Episódio 3 - Nada Comum</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e03-nada-comum_l_m.jpg</image>
+  </programme>
+  <programme start="20261208101300 +0000" stop="20261208103500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Christine procura um vestido que combine com o casamento inspirado nos anos 1920; Stefanny quer um vestido sexy para o grande dia, mas seus pais não concordam; Valentina retorna para a prova final.</desc>
+    <category lang="pt">Temporada 11 Episódio 5 - Ceder, Jamais</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e05-ceder-jamais_l_m.jpg</image>
+  </programme>
+  <programme start="20261208103500 +0000" stop="20261208105700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Nasreen veio de Dubai e tem poucos dias para encontrar um vestido. Já Kaleigh procura um vestido estilo princesa, mas ele precisa ser perfeito nos mínimos detalhes.</desc>
+    <category lang="pt">Temporada 1 Episódio 17 - Expectativas Altíssimas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e17_l_m.jpg</image>
+  </programme>
+  <programme start="20261208105700 +0000" stop="20261208111800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Josie fica frustrada quando sua irmã e cunhada discordam do vestido escolhido. Bronnie sonha com um vestido moderno e sexy, mas sua mãe prefere um modelo estilo princesa.</desc>
+    <category lang="pt">Temporada 1 Episódio 18 - Irmãs em Disputa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e18_l_m.jpg</image>
+  </programme>
+  <programme start="20261208111800 +0000" stop="20261208120100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Brittany planeja um funeral cigano na esperança de reverter uma maldição que começou depois da cremação de seu pai; Maryann só permitirá que Lexi se case com Kenny se ele renunciar a sua família não cigana.</desc>
+    <category lang="pt">Temporada 6 Episódio 7 - A Reversão da Maldição Cigana</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s06e07_l_m.jpg</image>
+  </programme>
+  <programme start="20261208120100 +0000" stop="20261208124500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Irmãs Ciganas</title>
+    <desc lang="pt">Na manhã seguinte à briga, Nettie conversa com Joann, enquanto Mellie explica seu lado para Kayla. Mellie leva o bebê Richard para visitar o pai. Kayla revela um segredo chocante.</desc>
+    <category lang="pt">Temporada 2 Episódio 2 - O Segredo</category>
+    <image>https://cdn.mitvstatic.com/programs/br_irm-s-ciganas-s02e02-o-segredo_l_m.jpg</image>
+  </programme>
+  <programme start="20261208124500 +0000" stop="20261208132800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Jay e Pamela</title>
+    <desc lang="pt">Jay e Pamela decidem procurar um novo apartamento. No entanto, a busca é interrompida quando Jay é inesperadamente levado às pressas para o hospital.</desc>
+    <category lang="pt">Temporada 1 Episódio 3 - Amor e Limitações</category>
+    <image>https://cdn.mitvstatic.com/programs/br_jay-e-pamela-s01e03-amor-e-limitac-es_l_m.jpg</image>
+  </programme>
+  <programme start="20261208132800 +0000" stop="20261208141200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Jay e Pamela</title>
+    <desc lang="pt">Jay finalmente sai do hospital e há muito o que fazer para se preparar para o casamento. Jay e Pamela ficam furiosos quando os pais de Jay questionam o custo e o propósito do casamento. Nada nem ninguém vai impedir Jay e Pamela de se casarem.</desc>
+    <category lang="pt">Temporada 1 Episódio 4 - Comprometido e Enfurecido</category>
+    <image>https://cdn.mitvstatic.com/programs/br_jay-e-pamela-s01e04-comprometido-e-enfurecido_l_m.jpg</image>
+  </programme>
+  <programme start="20261208141200 +0000" stop="20261208145300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Mama June - Vida Nova</title>
+    <desc lang="pt">A frustração de Alana com o cancelamento do concurso de beleza é compensada com uma surpresa agradável: enquanto June enfrenta dificuldades como ganho de peso, Jennifer se submete a uma cirurgia de bypass gástrico.</desc>
+    <category lang="pt">Temporada 2 Episódio 12 - A Surpresa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mama-june-vida-nova-s02e12_l_m.jpg</image>
+  </programme>
+  <programme start="20261208145300 +0000" stop="20261208153100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Mama June - Vida Nova</title>
+    <desc lang="pt">Honey Boo Boo e Mama June participam de um novo concurso; Sugar Bear é flagrado paquerando outras mulheres gordinhas; June tira a roupa para uma sessão de fotos de lingerie e prepara uma surpresa sexy para Geno.</desc>
+    <category lang="pt">Temporada 2 Episódio 13</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mama-june-vida-nova-s02e13_l_m.jpg</image>
+  </programme>
+  <programme start="20261208153100 +0000" stop="20261208161400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Após meses de quarentena e lutando contra ataques de pânico, Whitney continua se recuperando após descobrir que Chase vai ter um bebê com outra mulher.</desc>
+    <category lang="pt">Temporada 8 Episódio 5 - Coração Partido</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e05-corac-o-partido_l_m.jpg</image>
+  </programme>
+  <programme start="20261208161400 +0000" stop="20261208165800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Whitney finalmente fica cara a cara com Chase, buscando o desfecho de que precisa desesperadamente. Depois que Buddy se aproxima para consolar Whitney, ele se vê afastado por outro homem de seu passado.</desc>
+    <category lang="pt">Temporada 8 Episódio 6 - Whitney Confronta Chase</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e06-whitney-confronta-chase_l_m.jpg</image>
+  </programme>
+  <programme start="20261208165800 +0000" stop="20261208174100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">Amy e Michael finalmente saem do duplex, enquanto a vida baladeira de Tammy só piora; Amanda tenta intervir com a irmã antes que seja tarde; Amy vai receber um chacoalhão em sua consulta anual com o Dr. Procter.</desc>
+    <category lang="pt">Temporada 3 Episódio 11 - Fim de uma ERA</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s03e11-fim-de-uma-era_l_m.jpg</image>
+  </programme>
+  <programme start="20261208174100 +0000" stop="20261208182300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">Amy consulta uma nutróloga pediátrica e enfrenta duras verdades sobre a dieta de Gage. Dr. Smith visita Tammy em casa e a confronta sobre a vida na balada. Na viagem com Chris, a saúde de Tammy chega a seu pior momento.</desc>
+    <category lang="pt">Temporada 3 Episódio 12 - Nunca Diga Nunca</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s03e12-nunca-diga-nunca_l_m.jpg</image>
+  </programme>
+  <programme start="20261208182300 +0000" stop="20261208190700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">Danielle e Adam pensam em enviar as meninas para uma creche, mas quando uma delas não pode ir, eles enfrentam a difícil decisão de separá-las; viver sob o mesmo teto dos Busbys abala seriamente Mimi.</desc>
+    <category lang="pt">Temporada 2 Episódio 5 - Ficar em Casa?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e05_l_m.jpg</image>
+  </programme>
+  <programme start="20261208190700 +0000" stop="20261208195000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">Danielle confronta Adam sobre seus gastos, e eles percebem que precisam tomar decisões difíceis para sustentar as seis meninas; eles precisam redobrar os esforços para fazer Hazel andar.</desc>
+    <category lang="pt">Temporada 2 Episódio 6 - 6 Crianças e um Orçamento</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e06_l_m.jpg</image>
+  </programme>
+  <programme start="20261208195000 +0000" stop="20261208203400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">Após se pesar e se assustar com os números, Trent consulta um nutricionista e recebe uma notícia alarmante; Alex e Allie comemoram quatro meses juntos e os irmãos perguntam sobre um marco importante.</desc>
+    <category lang="pt">Temporada 13 Episódio 7 - Pequena Casa de Horrores</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s13e07-procura-se-o-papai-noel_l_m.jpg</image>
+  </programme>
+  <programme start="20261208203400 +0000" stop="20261208211800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">Enquanto Trent segue em sua jornada fitness, Emma abre uma loja temporária. Agora que Liz e Brice estão morando juntos, Trent checa como andam as coisas. A família comemora o Dia de Ação de Graças.</desc>
+    <category lang="pt">Temporada 13 Episódio 8 - Entrando em Forma</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s13e08-pequena-casa-de-horrores_l_m.jpg</image>
+  </programme>
+  <programme start="20261208211800 +0000" stop="20261208214000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Erin quer um vestido azul para o casamento na praia, mas antes precisa convencer as acompanhantes; Kate quer um vestido com cor; as acompanhantes de Heather ficam chocadas quando ela mostra o vestido.</desc>
+    <category lang="pt">Temporada 11 Episódio 3 - Nada Comum</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e03-nada-comum_l_m.jpg</image>
+  </programme>
+  <programme start="20261208214000 +0000" stop="20261208220200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Christine procura um vestido que combine com o casamento inspirado nos anos 1920; Stefanny quer um vestido sexy para o grande dia, mas seus pais não concordam; Valentina retorna para a prova final.</desc>
+    <category lang="pt">Temporada 11 Episódio 5 - Ceder, Jamais</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e05-ceder-jamais_l_m.jpg</image>
+  </programme>
+  <programme start="20261208220200 +0000" stop="20261208222300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Madrinhas</title>
+    <desc lang="pt">Uma noiva terá uma festa dividida, já que suas amigas de faculdade não gostam de suas amigas de infância. Outra noiva briga com sua irmã, que se casará um mês depois e quer o mesmo vestido.</desc>
+    <category lang="pt">Temporada 2 Episódio 16 - Irmãs de Fraternidade e Irmãs Atrevidas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-madrinhas-s02e16_l_m.jpg</image>
+  </programme>
+  <programme start="20261208222300 +0000" stop="20261208224500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Bride Kayleigh procura um modelo leve e esvoaçante para seu casamento no México; Karen sonha com um vestido rosa bebê para seu casamento em Chipre.</desc>
+    <category lang="pt">Temporada 1 Episódio 32 - Sol, Areia e Lantejoula</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e32_l_m.jpg</image>
+  </programme>
+  <programme start="20261208224500 +0000" stop="20261208232800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">90 Dias para Casar - Reino Unido</title>
+    <desc lang="pt">Brigas aos berros, promessas quebradas e uma sogra furiosa. Chocada com a revelação de Andy sobre a filha, a mãe de Arrah sai furiosa.</desc>
+    <category lang="pt">Temporada 4 Episódio 9 - Deus, por Favor, Deixe que Ele me Peça em Casamento!</category>
+    <image>https://cdn.mitvstatic.com/programs/br_90-dias-para-casar-reino-unido-s04e09-deus-por-favor-deixe-que-ele-me-peca-em-casamento_l_m.jpg</image>
+  </programme>
+  <programme start="20261208232800 +0000" stop="20261209001200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Viciadas em Casamento</title>
+    <desc lang="pt">Conheça Monette, Shae, Amy e Kecia, quatro noivas que já se casaram anteriormente, e estão dispostas a subir ao altar mais uma vez. Juntas, as quatro já se casaram 20 vezes.</desc>
+    <category lang="pt">Temporada 1 Episódio 1 - Número da Sorte</category>
+    <image>https://cdn.mitvstatic.com/programs/br_viciadas-em-casamento-s01e01-numero-da-sorte_l_m.jpg</image>
+  </programme>
+  <programme start="20261209001200 +0000" stop="20261209005600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Viciadas em Casamento</title>
+    <desc lang="pt">Amy e Geno têm dificuldade para lidar com o passado; Kecia se concentra na festa de noivado, mas Ernst se preocupa com as finanças; Joe já deu um ultimato, mas Shae tem mais exigências; John faz Monette cair na real.</desc>
+    <category lang="pt">Temporada 1 Episódio 2 - Sim, Aceito, e Ele Também</category>
+    <image>https://cdn.mitvstatic.com/programs/br_viciadas-em-casamento-s01e02-sim-aceito-e-ele-tambem_l_m.jpg</image>
+  </programme>
+  <programme start="20261209005600 +0000" stop="20261209013900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">4 Mulheres e 1 Marido</title>
+    <desc lang="pt">Janelle comemora a venda de Coyote Pass em Nova Orleans com amigos; Meri sai da zona de conforto e vai a um evento de encontros em Las Vegas; Kody reconhece seu mau comportamento e decide pedir desculpas a cada uma das ex-esposas.</desc>
+    <category lang="pt">Temporada 20 Episódio 10 - Um Gesto de Paz</category>
+    <image>https://cdn.mitvstatic.com/programs/br_4-mulheres-e-1-marido-s20e10-um-gesto-de-paz_l_m.jpg</image>
+  </programme>
+  <programme start="20261209013900 +0000" stop="20261209020800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Mapa do Pop</title>
+    <desc lang="pt">É difícil de entender, mas muita gente adora filmes para tomar susto e morrer de medo. Nos Estados Unidos, Carol Ribeiro visita as locações de clássicos do terror, como "O Bebê de Rosemary", "O Exorcista" e "Os Caça-Fantasmas".</desc>
+    <category lang="pt">Temporada 5 Episódio 9 - Filmes de Terror</category>
+    <image>https://cdn.mitvstatic.com/programs/br_mapa-do-pop-s05e09-s-de-terror_l_m.jpg</image>
+  </programme>
+  <programme start="20261209020800 +0000" stop="20261209024200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Passeio Completo</title>
+    <desc lang="pt">No penúltimo dia da viagem por Portugal, Ana Furtado conhece a Quinta das Lágrimas em Coimbra. Um lugar que conta a história de amor entre Pedro e Inês das mais diversas formas: através da arte, história e da gastronomia. O restaurante que leva o nome do casal tem um menu apaixonante, que narra esse amor e ostenta uma estrela Michelin muito merecida.</desc>
+    <category lang="pt">Temporada 1 Episódio 8 - Fátima</category>
+    <image>https://cdn.mitvstatic.com/programs/br_passeio-completo-s01e08_l_m.jpg</image>
+  </programme>
+  <programme start="20261209024200 +0000" stop="20261209032500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Stephanie tenta agradar seus pais, que só brigam; uma ex-rainha de concurso de beleza quer um vestido meio Hollywood, meio Bollywood.</desc>
+    <category lang="pt">Temporada 19 Episódio 7 - Hollywood Encontra Bollywood</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s19e07-hollywood-encontra-bollywood_l_m.jpg</image>
+  </programme>
+  <programme start="20261209032500 +0000" stop="20261209040900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Chantel e Pedro em Família</title>
+    <desc lang="pt">Chantel e Karen enfrentam alguns apuros, enquanto Winter passa por uma cirurgia; Pedro admite para sua mãe que está tendo dificuldades com Chantel; um treinador exigente ajuda Nicole a se preparar para o concurso.</desc>
+    <category lang="pt">Temporada 4 Episódio 2 - Caminho sem Volta</category>
+    <image>https://cdn.mitvstatic.com/programs/br_chantel-e-pedro-em-familia-s04e02-caminho-sem-volta_l_m.jpg</image>
+  </programme>
+  <programme start="20261209040900 +0000" stop="20261209045300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Chantel e Pedro em Família</title>
+    <desc lang="pt">Chantel volta para casa em Atlanta, pronta para enfrentar os problemas em seu casamento; Pedro e Nicole têm uma discussão, mas nenhum dos dois se dispõe a pedir desculpas; Nicole se consulta com um médico para aumentar suas chances de vencer.</desc>
+    <category lang="pt">Temporada 4 Episódio 3 - Orgulho Ferido</category>
+    <image>https://cdn.mitvstatic.com/programs/br_chantel-e-pedro-em-familia-s04e03-orgulho-ferido_l_m.jpg</image>
+  </programme>
+  <programme start="20261209045300 +0000" stop="20261209053600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Chantel e Pedro em Família</title>
+    <desc lang="pt">Chantel dá uma festa de inauguração da nova casa para esquecer os problemas conjugais com Pedro. Seus planos são frustrados quando a festa acaba destacando os pontos fracos da relação.</desc>
+    <category lang="pt">Temporada 4 Episódio 4 - Nem Meninos, Nem Meninas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_chantel-e-pedro-em-familia-s04e04-nem-meninos-nem-meninas_l_m.jpg</image>
+  </programme>
+  <programme start="20261209053600 +0000" stop="20261209062000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Após meses de quarentena e lutando contra ataques de pânico, Whitney continua se recuperando após descobrir que Chase vai ter um bebê com outra mulher.</desc>
+    <category lang="pt">Temporada 8 Episódio 5 - Coração Partido</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e05-corac-o-partido_l_m.jpg</image>
+  </programme>
+  <programme start="20261209053600 +0000" stop="20261209063600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Após meses de quarentena e lutando contra ataques de pânico, Whitney continua se recuperando após descobrir que Chase vai ter um bebê com outra mulher.</desc>
+    <category lang="pt">Temporada 8 Episódio 5 - Coração Partido</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e05-corac-o-partido_l_m.jpg</image>
+  </programme>
+  <programme start="20261209062000 +0000" stop="20261209070300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Whitney finalmente fica cara a cara com Chase, buscando o desfecho de que precisa desesperadamente. Depois que Buddy se aproxima para consolar Whitney, ele se vê afastado por outro homem de seu passado.</desc>
+    <category lang="pt">Temporada 8 Episódio 6 - Whitney Confronta Chase</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e06-whitney-confronta-chase_l_m.jpg</image>
+  </programme>
+  <programme start="20261209070300 +0000" stop="20261209072500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">Todd Moriarty é obcecado por preservar o valor de seus bens. Para tentar deixar sua casa como nova, ele embrulha tudo, do carro ao banheiro, em plástico.</desc>
+    <category lang="pt">Temporada 3 Episódio 3 - Mania de Embrulhar</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s03e03-muquiranas_l_m.jpg</image>
+  </programme>
+  <programme start="20261209072500 +0000" stop="20261209074700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">A comissária de bordo Steffanie leva seu namorado ao setor de achados e perdidos para convencê-lo a casar. RJ Andrews se livrou do aluguel cuidando da casa dos outros.</desc>
+    <category lang="pt">Temporada 3 Episódio 4 - É Agora ou Nunca</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s03e04-muquiranas_l_m.jpg</image>
+  </programme>
+  <programme start="20261209074700 +0000" stop="20261209080900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Melissa vai ao hospital com a tia pensando que está sofrendo um aborto, mas dá à luz no estacionamento do hospital.</desc>
+    <category lang="pt">Temporada 4 Episódio 11 - Bebê no Carro</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e11-bebe-no-carro-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261209080900 +0000" stop="20261209083100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Jenna descobre que está grávida e em trabalho de parto já no hospital, quinze anos após a sua última gravidez.</desc>
+    <category lang="pt">Temporada 4 Episódio 4 - 15 Anos Depois</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e04-15-anos-depois-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261209083100 +0000" stop="20261209090000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Cake Boss</title>
+    <desc lang="pt">Buddy prepara um bolo para o aniversário de um ano de seu filho. Enquanto isso, Marissa aprende o que significa trabalhar em equipe. Grace perde a paciência com o atraso de Mary e as coisas ficam complicadas.</desc>
+    <category lang="pt">Temporada 7 Episódio 1 - Aniversário</category>
+    <image>https://cdn.mitvstatic.com/programs/br_cake-boss-s07e01-o-velho-e-o-novo-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209092200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Matt fica frustrado quando seu filho Zach deixa passar a chance de conhecer e conversar com algumas meninas anãs e vai jogar futebol com os amigos.</desc>
+    <category lang="pt">Temporada 1 Episódio 15 - O Interessa Mais</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e15-o-interessa-mais_l_m.jpg</image>
+  </programme>
+  <programme start="20261209092200 +0000" stop="20261209094400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">O casal anão, Matt e Amy, faz uma pausa na vida atribulada e parte para um cruzeiro de uma semana.</desc>
+    <category lang="pt">Temporada 1 Episódio 16 - Calma e Caos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e16-calma-e-caos_l_m.jpg</image>
+  </programme>
+  <programme start="20261209094400 +0000" stop="20261209100700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Carolina é editora do programa e quer escolher o vestido em primeira mão; Danielle, amiga íntima de Dorothy, tem uma surpresa para ela; A consultora Katie gosta muito de se tornar cliente por um dia.</desc>
+    <category lang="pt">Temporada 11 Episódio 12 - O Caso Kleinfeld</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e12-o-caso-kleinfeld_l_m.jpg</image>
+  </programme>
+  <programme start="20261209100700 +0000" stop="20261209102900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Samantha quer um vestido que mostre sua tatuagem, mas a mãe fará de tudo para escondê-la; Vanessa quer um vestido dos anos 1930 para o casamento temático; Aja faz a última prova antes do casamento.</desc>
+    <category lang="pt">Temporada 11 Episódio 16 - Mãe Sufocante</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e16-m-e-sufocante_l_m.jpg</image>
+  </programme>
+  <programme start="20261209102900 +0000" stop="20261209105100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Amy quer um vestido brilhante que destaque sua silhueta após emagrecer 44 quilos. Nellie está noiva pela primeira vez e quer um vestido de renda mais bonito que o do casamento anterior.</desc>
+    <category lang="pt">Temporada 1 Episódio 19 - Da Segunda Vez</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e19_l_m.jpg</image>
+  </programme>
+  <programme start="20261209105100 +0000" stop="20261209111300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Emma procura um vestido de contos de fadas à altura do casamento de seus sonhos, mas seu pai e David não chegam a um acordo. Emma sai de sua zona de conforto e experimenta seu primeiro vestido.</desc>
+    <category lang="pt">Temporada 1 Episódio 20 - Noivos &amp; Pais</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e20_l_m.jpg</image>
+  </programme>
+  <programme start="20261209111300 +0000" stop="20261209115700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Karen está pronta para um casamento cigano perfeito. O único problema é que ela vai se casar com o ex-marido da própria irmã; quando Selena decide abandonar a tradição cigana, sua mãe prepara uma surpresa.</desc>
+    <category lang="pt">Temporada 6 Episódio 8 - Traição Entre Irmãs</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s06e08-traic-o-entre-irm-s_l_m.jpg</image>
+  </programme>
+  <programme start="20261209115700 +0000" stop="20261209124100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Irmãs Ciganas</title>
+    <desc lang="pt">As garotas viajam para Nova Orleans para comemorar o aniversário de Mellie e Kayla. Elas exploram a cultura da cidade, fazem compras e se divertem à noite com os locais.</desc>
+    <category lang="pt">Temporada 2 Episódio 3 - Diversão em Nova Orleans</category>
+    <image>https://cdn.mitvstatic.com/programs/br_irm-s-ciganas-s02e03-divers-o-em-nova-orleans_l_m.jpg</image>
+  </programme>
+  <programme start="20261209124100 +0000" stop="20261209132500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Viciadas em Casamento</title>
+    <desc lang="pt">A falta de progresso de Joe em relação ao noivado irrita Shae; a mãe de Amy a visita e questiona se ela vai acertar desta vez; Kecia e Ernst brigam.</desc>
+    <category lang="pt">Temporada 1 Episódio 4 - A Pergunta de Milhões</category>
+    <image>https://cdn.mitvstatic.com/programs/br_viciadas-em-casamento-s01e04-a-pergunta-de-milh-es_l_m.jpg</image>
+  </programme>
+  <programme start="20261209132500 +0000" stop="20261209140800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Ai, Ai, Ai do Sexo</title>
+    <desc lang="pt">Um casal fogoso enlouquece na cozinha e acaba no pronto-socorro; um médico precisa descobrir por que seu paciente chegou inconsciente e sem respirar; depois de uma noite de amor, um casal é operado.</desc>
+    <category lang="pt">Temporada 3 Episódio 13 - Maratona do Amor</category>
+    <image>https://cdn.mitvstatic.com/programs/br_ai-ai-ai-do-sexo-s03e13-maratona-do-amor_l_m.jpg</image>
+  </programme>
+  <programme start="20261209140800 +0000" stop="20261209145200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Ai, Ai, Ai do Sexo</title>
+    <desc lang="pt">Dois roqueiros decidem fazer sexo no avião e provocam um pouso de emergência; o novo visual de uma mulher irrita a ex de seu namorado; um universitário se machuca ajudando um vizinho idoso.</desc>
+    <category lang="pt">Temporada 3 Episódio 5 - Enrascada nas Alturas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_ai-ai-ai-do-sexo-s03e05-enrascada-nas-alturas_l_m.jpg</image>
+  </programme>
+  <programme start="20261209145200 +0000" stop="20261209153600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">4 Mulheres e 1 Marido</title>
+    <desc lang="pt">Janelle comemora a venda de Coyote Pass em Nova Orleans com amigos; Meri sai da zona de conforto e vai a um evento de encontros em Las Vegas; Kody reconhece seu mau comportamento e decide pedir desculpas a cada uma das ex-esposas.</desc>
+    <category lang="pt">Temporada 20 Episódio 10 - Um Gesto de Paz</category>
+    <image>https://cdn.mitvstatic.com/programs/br_4-mulheres-e-1-marido-s20e10-um-gesto-de-paz_l_m.jpg</image>
+  </programme>
+  <programme start="20261209153600 +0000" stop="20261209162000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Depois de encontrar um ex-namorado, Whitney se pergunta se está pronta para superar Chase; ela fura o isolamento para fazer uma viagem de fim de semana, mas acaba descobrindo que Buddy está escondendo uma nova namorada.</desc>
+    <category lang="pt">Temporada 8 Episódio 7 - Sexo, Mentiras e Sanduíches</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e07-sexo-mentiras-e-sanduiches_l_m.jpg</image>
+  </programme>
+  <programme start="20261209162000 +0000" stop="20261209170400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Durante uma viagem de fim de semana, Whitney e Ryan entram em atrito e seus amigos imploram para que ela volte para Greensboro; quando a nova namorada de Buddy entra em cena, Whitney teme perder seu "marido de quarentena".</desc>
+    <category lang="pt">Temporada 8 Episódio 8 - Afundar ou Nadar</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e08-afundar-ou-nadar_l_m.jpg</image>
+  </programme>
+  <programme start="20261209170400 +0000" stop="20261209174700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">Tammy se recupera na reabilitação após chegar perto da morte, mas um novo susto ameaça sua vida; uma surpresa de Amy deixa todo mundo em choque.</desc>
+    <category lang="pt">Temporada 4 Episódio 1 - Vida Agridoce</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s04e01-vida-agridoce_l_m.jpg</image>
+  </programme>
+  <programme start="20261209174700 +0000" stop="20261209183100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">O progresso de Tammy inspira uma visita de sua irmã Amy, reunindo as irmãs pela primeira vez em meses. Amanda inicia um novo capítulo em sua vida. Amy descobre que pode ter complicações graves se não controlar a alimentação.</desc>
+    <category lang="pt">Temporada 4 Episódio 2 - Pé na Jaca</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s04e02-pe-na-jaca_l_m.jpg</image>
+  </programme>
+  <programme start="20261209183100 +0000" stop="20261209191500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">A família compra fantasias, abóboras e prepara a casa nova para a primeira festa de Halloween das meninas; os Busbys precisam tomar uma decisão definitiva sobre um investimento de 100 mil dólares.</desc>
+    <category lang="pt">Temporada 2 Episódio 7 - Halloween em Família</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e07_l_m.jpg</image>
+  </programme>
+  <programme start="20261209191500 +0000" stop="20261209195900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">Nas primeiras férias das quíntuplas, as crianças ficam agitadas e dão muito trabalho a Adam e Danielle; Adam receia contar a seu cunhado e chefe o novo negócio que está começando.</desc>
+    <category lang="pt">Temporada 2 Episódio 8 - Férias?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e08_l_m.jpg</image>
+  </programme>
+  <programme start="20261209195900 +0000" stop="20261209204300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">A família faz uma festa para comemorar os 21 anos de Liz; após notícias surpreendentes do nutricionista, Trent precisa fazer um exame; Anna fala sobre sua terapia; os Johnstons comemoram o Natal.</desc>
+    <category lang="pt">Temporada 13 Episódio 9 - A Lenha de Trent</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s13e09-entrando-em-forma_l_m.jpg</image>
+  </programme>
+  <programme start="20261209204300 +0000" stop="20261209212700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">Os Johnstons se reúnem em uma quadra para jogarem basquete; Trent e Amber comemoram a perda de peso de Trent com uma sessão de fotos; Liz tem uma conversa franca com Amber sobre seu relacionamento com Brice.</desc>
+    <category lang="pt">Temporada 13 Episódio 10 - Namorando ou Morando?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s13e10-a-lenha-de-trent_l_m.jpg</image>
+  </programme>
+  <programme start="20261209212700 +0000" stop="20261209215000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Carolina é editora do programa e quer escolher o vestido em primeira mão; Danielle, amiga íntima de Dorothy, tem uma surpresa para ela; A consultora Katie gosta muito de se tornar cliente por um dia.</desc>
+    <category lang="pt">Temporada 11 Episódio 12 - O Caso Kleinfeld</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e12-o-caso-kleinfeld_l_m.jpg</image>
+  </programme>
+  <programme start="20261209215000 +0000" stop="20261209221200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Samantha quer um vestido que mostre sua tatuagem, mas a mãe fará de tudo para escondê-la; Vanessa quer um vestido dos anos 1930 para o casamento temático; Aja faz a última prova antes do casamento.</desc>
+    <category lang="pt">Temporada 11 Episódio 16 - Mãe Sufocante</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e16-m-e-sufocante_l_m.jpg</image>
+  </programme>
+  <programme start="20261209221200 +0000" stop="20261209223300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Madrinhas</title>
+    <desc lang="pt">O pai mandão de uma noiva controla a escolha do vestido ao vetar modelo após modelo.</desc>
+    <category lang="pt">Temporada 2 Episódio 17 - O Papai Não Conhece as Madrinhas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-madrinhas-s02e17_l_m.jpg</image>
+  </programme>
+  <programme start="20261209223300 +0000" stop="20261209225500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Estrela do West End londrino, Michelle procura um vestido atemporal para seu sofisticado casamento na Catedral de St Paul; a dramática Lois procura um vestido ousado e teatral.</desc>
+    <category lang="pt">Temporada 1 Episódio 33 - Um Vestido para uma Atriz</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e33-um-vestido-para-uma-atriz_l_m.jpg</image>
+  </programme>
+  <programme start="20261209225500 +0000" stop="20261209233900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">90 Dias para Casar - Reino Unido</title>
+    <desc lang="pt">Surpresas no casamento, um pedido de casamento na praia e o perdão da família. Ebrima prova seu compromisso com Zena.</desc>
+    <category lang="pt">Temporada 4 Episódio 10 - O Jogo Está Quase Acabando, Não É?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_90-dias-para-casar-reino-unido-s04e10-o-jogo-esta-quase-acabando-n-o-e_l_m.jpg</image>
+  </programme>
+  <programme start="20261209233900 +0000" stop="20261210004100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades - Como Eles Estão Agora?</title>
+    <desc lang="pt">A grande surpresa de Derek para Monique é ameaçada pelo agente de condicional dele. Michael discute com seu gerente. Chance mente para Tayler. A irmã de Cameron impõe regras. Lindsey se recusa a falar com Blaine.</desc>
+    <category lang="pt">Temporada 4 Episódio 46 - Sem Aliança</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-como-eles-est-o-agora-s04e46-sem-alianca_l_m.jpg</image>
+  </programme>
+  <programme start="20261210004100 +0000" stop="20261210014300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades - Como Eles Estão Agora?</title>
+    <desc lang="pt">Monique espiona Derek e estraga a reconciliação deles. Lindsey se descontrola. Aris e Cameron anunciam uma grande novidade. Tayler e Chance discutem quando ela acessa o celular dele. As tensões aumentam entre Amber e Puppy.</desc>
+    <category lang="pt">Temporada 4 Episódio 47 - Rosas e Espinhos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-como-eles-est-o-agora-s04e47-rosas-e-espinhos_l_m.jpg</image>
+  </programme>
+  <programme start="20261210014300 +0000" stop="20261210024400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades - Como Eles Estão Agora?</title>
+    <desc lang="pt">Shawn enfrenta o ex de Sara; a noite de Monique e Derek acaba mal; Tayler localiza Chance em um bar; Justine questiona Michael por ter tirado a aliança; Lindsey e Blaine chegam a um impasse; Amber tem um ataque de fúria.</desc>
+    <category lang="pt">Temporada 4 Episódio 48 - O Amor Não Basta</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-como-eles-est-o-agora-s04e48-o-amor-n-o-basta_l_m.jpg</image>
+  </programme>
+  <programme start="20261210024400 +0000" stop="20261210030700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Michelle viaja somente para provar vestidos de noiva da estilista Pnina Tornai; Kiki é uma sulista descendente de gregos, que adora uma boa barganha; Audrey e Randy trabalham duro para encontrar o vestido perfeito para Lillian.</desc>
+    <category lang="pt">Temporada 6 Episódio 7 - Vestidos Essenciais</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s06e07-vestidos-essenciais_l_m.jpg</image>
+  </programme>
+  <programme start="20261210030700 +0000" stop="20261210035100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Durante as comemorações natalinas, os Roloffs se reúnem em casa para comemorar, porém sentem a mudança no clima da casa. Matt se muda da casa principal, na expectativa de dar espaço para que ele e Amy resolvam suas questões.</desc>
+    <category lang="pt">Temporada 13 Episódio 1 - Especiais: Ano Novo, Vida Nova</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s13e01-especiais-ano-novo-vida-nova_l_m.jpg</image>
+  </programme>
+  <programme start="20261210035100 +0000" stop="20261210043500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">A primavera chegou e, com ela, grandes mudanças. Matt e Amy mantêm as aparências durante a formatura de Jeremy. Amy quer investir num negócio próprio, enquanto Jeremy decide pedir Audrey em casamento.</desc>
+    <category lang="pt">Temporada 13 Episódio 2 - A Proposta</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s13e02-a-proposta_l_m.jpg</image>
+  </programme>
+  <programme start="20261210043500 +0000" stop="20261210051900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Com os planos do casamento de Jeremy e Audrey a todo vapor, Matt e Amy são obrigados a encarar os problemas de seu relacionamento. A família decide viajar no fim de semana para reforçar os vínculos.</desc>
+    <category lang="pt">Temporada 13 Episódio 3 - Família Unida</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s13e03-familia-unida_l_m.jpg</image>
+  </programme>
+  <programme start="20261210051900 +0000" stop="20261210061900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Depois de encontrar um ex-namorado, Whitney se pergunta se está pronta para superar Chase; ela fura o isolamento para fazer uma viagem de fim de semana, mas acaba descobrindo que Buddy está escondendo uma nova namorada.</desc>
+    <category lang="pt">Temporada 8 Episódio 7 - Sexo, Mentiras e Sanduíches</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e07-sexo-mentiras-e-sanduiches_l_m.jpg</image>
   </programme>
 </tv>

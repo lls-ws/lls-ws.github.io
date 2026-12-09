@@ -76,7 +76,7 @@ IPTV-org#ElyTV (360p)#ElyTV.br@SD
 IPTV-org#ESPN (Brazil) (1080p)#ESPN.br@SD
 IPTV-org#ESPN 3 (1080p)#ESPN3.br@SD
 IPTV-org#ESPN 4 (1080p)#ESPN4.br@SD
-IPTV-org#EUTV (720p)#EUTV.br@SD
+IPTV-org#EUTV (1080p)#EUTV.br@SD
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
 IPTV-org#Fala Litoral (480p)#FalaLitoral.br@SD
 IPTV-org#FIFA+ Portuguese (720p)#FIFAPlus.uk@Portuguese
