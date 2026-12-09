@@ -21,7 +21,6 @@ IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
 IPTV-org#TLC Latin America Brazil (720p)#Diversos
-IPTV-org#Tooncast Brazil (720p)#NOGROUP
 LG#161 Sony One Emoções#Sony
 LG#900 Dark Matter TV Brazil#Suspense
 LG#901 Pluto TV Cine Sucessos#Pluto
