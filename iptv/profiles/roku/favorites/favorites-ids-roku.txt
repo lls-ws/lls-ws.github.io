@@ -2,37 +2,36 @@ IPTV-org#+MaisUm (720p)#PlusMaisUm.br@HD
 IPTV-org#AMC Latin America Brazil (720p)#AMCLatinAmerica.us@Brazil
 IPTV-org#Bob Esponja Calca Quadrada (720p)#BobEsponjaCalcaQuadrada.us@BR
 IPTV-org#Cartoon Network Latin America Brazil#CartoonNetworkLatinAmerica.us@Brazil
-IPTV-org#Catve2 (720p)#Catve2.br@SD
 IPTV-org#CazeTV (1080p)#
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
-IPTV-org#Globoplay Novelas (1080p)#GloboplayNovelas.br@SD
-IPTV-org#GNT (1080p)#GNT.br@SD
+IPTV-org#Gloob (576p)#Gloob.br@SD
 IPTV-org#iCarly#iCarly.us@BR
 IPTV-org#Lifetime Latin America Brazil (720p)#LifetimeLatinAmerica.us@Brazil
 IPTV-org#MacGyver#MacGyver.us@BR
 IPTV-org#MyTime Movie Network (Brazil) (720p)#MyTimeMovieNetwork.br@SD
 IPTV-org#NCIS#NCIS.us@BR
+IPTV-org#Nick Jr. Club (United States) BR (720p)#NickJrClub.us@BR
+IPTV-org#Nickelodeon (Brazil) (480p)#Nickelodeon.br@SD
+IPTV-org#Nickelodeon Classico (720p)#NickelodeonClassico.us@BR
 IPTV-org#Nickelodeon Teen (720p)#NickelodeonTeen.us@BR
 IPTV-org#Nickelodeon Toons (720p)#NickelodeonToons.us@BR
 IPTV-org#Numbers#Numbers.us@BR
+IPTV-org#O Encantador de Caes#OEncantadordeCaes.us@Brazil
+IPTV-org#Petlovers TV (720p)#PetloversTV.br@SD
 IPTV-org#Pluto TV Cine Crime#PlutoTVCineCrime.us@BR
 IPTV-org#Pluto TV Cine Inspiracao#PlutoTVCineInspiracao.us@BR
 IPTV-org#Pluto TV Filmes Aventura#PlutoTVFilmesAventura.us@BR
 IPTV-org#Pluto TV Filmes de Luta#PlutoTVFilmesdeLuta.us@BR
 IPTV-org#Pluto TV Terror Trash#PlutoTVTerrorTrash.us@BR
-IPTV-org#Retro Cartoon (720p)#RetroCartoon.br@SD
 IPTV-org#Smithsonian Channel Pluto TV#SmithsonianChannelPlutoTV.us@BR
 IPTV-org#Sony Channel (Brazil) (720p)#SonyChannel.br@SD
 IPTV-org#Sony Movies (Brazil) (720p)#SonyMovies.br@SD
-IPTV-org#TCM 10 HD (1080p)#TCM10HD.br@SD
 IPTV-org#Telecine Cult#TelecineCult.br@SD
 IPTV-org#Telecine Fun#TelecineFun.br@SD
 IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
 IPTV-org#The Pet Collective Brazil (720p)#ThePetCollective.us@Brazil
-IPTV-org#TikTok Radio Brasil (1080p)#TikTokRadioBrasil.br@HD
-IPTV-org#TLC Latin America Brazil (720p)#TLCLatinAmerica.us@Brazil
-IPTV-org#WooHoo (720p)#WooHoo.br@SD
+IPTV-org#Tokusato#Tokusato.us@Brazil
 LG#897 Xumo Filmes Grátis#
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
 LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR

@@ -2,37 +2,36 @@ IPTV-org#+MaisUm (720p)#https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fund
 IPTV-org#AMC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
 IPTV-org#Bob Esponja Calca Quadrada (720p)#https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png
 IPTV-org#Cartoon Network Latin America Brazil#https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
-IPTV-org#Catve2 (720p)#https://i.imgur.com/qiVfsfB.png
 IPTV-org#CazeTV (1080p)#https://d3bd0tgyk368z1.cloudfront.net/feeds/livemode_cazetv/LOGO_LG.png
 IPTV-org#FailArmy Brazil#https://i.imgur.com/VIpQJxL.png
-IPTV-org#Globoplay Novelas (1080p)#https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png
-IPTV-org#GNT (1080p)#https://i.imgur.com/XymcvMy.png
+IPTV-org#Gloob (576p)#https://i.imgur.com/N1BUULh.png
 IPTV-org#iCarly#https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png
 IPTV-org#Lifetime Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
 IPTV-org#MacGyver#https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://i.imgur.com/aiGQtzI.png
 IPTV-org#NCIS#https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png
+IPTV-org#Nick Jr. Club (United States) BR (720p)#https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png
+IPTV-org#Nickelodeon (Brazil) (480p)#https://i.imgur.com/E84jnP8.png
+IPTV-org#Nickelodeon Classico (720p)#https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png
 IPTV-org#Nickelodeon Teen (720p)#https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png
 IPTV-org#Nickelodeon Toons (720p)#https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png
 IPTV-org#Numbers#https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png
+IPTV-org#O Encantador de Caes#https://i.imgur.com/sQn6vvh.png
+IPTV-org#Petlovers TV (720p)#https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png
 IPTV-org#Pluto TV Cine Crime#https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png
 IPTV-org#Pluto TV Cine Inspiracao#https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png
 IPTV-org#Pluto TV Filmes Aventura#https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png
 IPTV-org#Pluto TV Filmes de Luta#https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png
 IPTV-org#Pluto TV Terror Trash#https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png
-IPTV-org#Retro Cartoon (720p)#https://i.imgur.com/hIlEfhl.png
 IPTV-org#Smithsonian Channel Pluto TV#https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png
 IPTV-org#Sony Channel (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png
 IPTV-org#Sony Movies (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png
-IPTV-org#TCM 10 HD (1080p)#https://i.imgur.com/aMuMVvB.png
 IPTV-org#Telecine Cult#https://i.imgur.com/6GuHXnr.png
 IPTV-org#Telecine Fun#https://i.imgur.com/MO2Ynki.png
 IPTV-org#Telecine Premium#https://i.imgur.com/uVFgIr8.png
 IPTV-org#Telecine Touch#https://i.imgur.com/Nky0hRo.png
 IPTV-org#The Pet Collective Brazil (720p)#https://i.imgur.com/yH7n2dF.png
-IPTV-org#TikTok Radio Brasil (1080p)#https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg
-IPTV-org#TLC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png
-IPTV-org#WooHoo (720p)#https://i.imgur.com/me622pa.png
+IPTV-org#Tokusato#https://i.imgur.com/tWpjXtl.png
 LG#897 Xumo Filmes Grátis#https://image.xumo.com/v1/channels/channel/99992307/400x200.png?type=white_cropped
 LG#900 Dark Matter TV Brazil#https://image.xumo.com/v1/channels/channel/99992147/400x200.png?type=white_cropped
 LG#901 Pluto TV Cine Sucessos#https://images.pluto.tv/channels/5f120e94a5714d00074576a1/logoAlt_1785430166268.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png
