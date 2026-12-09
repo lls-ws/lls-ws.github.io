@@ -53,7 +53,7 @@ IPTV-org#Cartoon Network Latin America Brazil
 #IPTV-org#Cartoon Network Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#Catve FM (720p) [Not 24/7]
 #IPTV-org#Catve Master TV (720p) [Not 24/7]
-IPTV-org#Catve2 (720p)
+#IPTV-org#Catve2 (720p)
 IPTV-org#CazeTV (1080p)
 #IPTV-org#Chroma TV (480p)
 #IPTV-org#Cine Terror BR
@@ -94,10 +94,10 @@ IPTV-org#FailArmy Brazil
 #IPTV-org#Geekdot (720p)
 #IPTV-org#Ghost TV (712p) [Not 24/7]
 #IPTV-org#GloboNews (1080p)
-IPTV-org#Globoplay Novelas (1080p)
-#IPTV-org#Gloob (576p)
+#IPTV-org#Globoplay Novelas (1080p)
+IPTV-org#Gloob (576p)
 #IPTV-org#Gloob Web [Not 24/7]
-IPTV-org#GNT (1080p)
+#IPTV-org#GNT (1080p)
 #IPTV-org#Gospel Cartoon (360p)
 #IPTV-org#Gospel Movie TV (360p)
 #IPTV-org#History (Brazil) (720p)
@@ -146,9 +146,9 @@ IPTV-org#MyTime Movie Network (Brazil) (720p)
 #IPTV-org#N Sports (1080p)
 #IPTV-org#Naruto Brazil
 IPTV-org#NCIS
-#IPTV-org#Nick Jr. Club (United States) BR (720p)
-#IPTV-org#Nickelodeon (Brazil) (480p)
-#IPTV-org#Nickelodeon Classico (720p)
+IPTV-org#Nick Jr. Club (United States) BR (720p)
+IPTV-org#Nickelodeon (Brazil) (480p)
+IPTV-org#Nickelodeon Classico (720p)
 IPTV-org#Nickelodeon Teen (720p)
 IPTV-org#Nickelodeon Toons (720p)
 #IPTV-org#NickOnline Bob Esponja [Not 24/7]
@@ -159,12 +159,12 @@ IPTV-org#Nickelodeon Toons (720p)
 IPTV-org#Numbers
 #IPTV-org#Numbers (United States)
 #IPTV-org#O Dia TV (450p)
-#IPTV-org#O Encantador de Caes
+IPTV-org#O Encantador de Caes
 #IPTV-org#O Reino Infantil
 #IPTV-org#Oggy e as Baratas Tontas
 #IPTV-org#One Piece BR
 #IPTV-org#Petlovers TV
-#IPTV-org#Petlovers TV (720p)
+IPTV-org#Petlovers TV (720p)
 #IPTV-org#Play TV (Brazil) (720p)
 #IPTV-org#Plena TV (720p)
 #IPTV-org#Plenitude TV
@@ -243,7 +243,7 @@ IPTV-org#Numbers
 #IPTV-org#Rede Vida (720p)
 #IPTV-org#RedeTV! Parana
 #IPTV-org#RedeTV! Parana (1080p)
-IPTV-org#Retro Cartoon (720p)
+#IPTV-org#Retro Cartoon (720p)
 #IPTV-org#RIT TV (1080p)
 #IPTV-org#Santa Cecilia TV (1080p)
 #IPTV-org#SBT Cuiaba (818p)
@@ -272,17 +272,17 @@ IPTV-org#Sony Movies (Brazil) (720p)
 #IPTV-org#Studio Universal Latin America Brazil (720p)
 #IPTV-org#STZ TV (1080p)
 #IPTV-org#Tastemade Brasil (720p)
-IPTV-org#TCM 10 HD (1080p)
+#IPTV-org#TCM 10 HD (1080p)
 #IPTV-org#TELE 6 (1080p)
 #IPTV-org#TELE 6 (720p)
 #IPTV-org#Telecine Action (1080p)
 #IPTV-org#Terra Viva (720p)
 IPTV-org#The Pet Collective Brazil (720p)
-IPTV-org#TikTok Radio Brasil (1080p)
+#IPTV-org#TikTok Radio Brasil (1080p)
 #IPTV-org#Times Brasil (720p)
-IPTV-org#TLC Latin America Brazil (720p)
+#IPTV-org#TLC Latin America Brazil (720p)
 #IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]
-#IPTV-org#Tokusato
+IPTV-org#Tokusato
 #IPTV-org#Tooncast Brazil (720p)
 #IPTV-org#Trace Brazuca HD (1080p)
 #IPTV-org#Travel Box Brazil (720p)
@@ -396,7 +396,7 @@ IPTV-org#TLC Latin America Brazil (720p)
 #IPTV-org#UniTV Porto Alegre (480p)
 #IPTV-org#VEJA+ TV (1080p)
 #IPTV-org#VRT Channel (720p)
-IPTV-org#WooHoo (720p)
+#IPTV-org#WooHoo (720p)
 #LG#126 Veja+
 #LG#127 Jovem Pan
 #LG#129 Bloomberg TV+
