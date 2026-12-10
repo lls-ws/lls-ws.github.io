@@ -696,7 +696,7 @@ Movieark#Malhação Fast
 #Movieark#Record News
 #Movieark#Red Bull TV
 #Movieark#Rede Vida
-#Movieark#Romance Channel
+Movieark#Romance Channel
 #Movieark#Rookie Blue
 #Movieark#Runtime Ação
 #Movieark#Runtime Comédia
@@ -730,9 +730,9 @@ Movieark#Malhação Fast
 #Movieark#Teletubbies
 #Movieark#That's 80s
 #Movieark#That's ROCK
-Movieark#TikTok Radio Brasil
+#Movieark#TikTok Radio Brasil
 #Movieark#Times Brasil | CNBC
-Movieark#Toon Goggles Brasil
+#Movieark#Toon Goggles Brasil
 #Movieark#Topa ou Não Topa EUA
 #Movieark#Trace Brazuca
 #Movieark#Trace Latina
@@ -1612,7 +1612,7 @@ Movieark#Toon Goggles Brasil
 #WhaleTVPlus#FailArmy
 #WhaleTVPlus#Feliz7Play
 #WhaleTVPlus#FIFA+
-#WhaleTVPlus#Filmzie
+WhaleTVPlus#Filmzie
 #WhaleTVPlus#Food ON
 #WhaleTVPlus#France 24
 #WhaleTVPlus#FreeTV Crime
@@ -1659,7 +1659,7 @@ Movieark#Toon Goggles Brasil
 #WhaleTVPlus#Red Bull TV
 #WhaleTVPlus#Revry Global
 #WhaleTVPlus#Revry Her
-#WhaleTVPlus#Scifi World
+WhaleTVPlus#Scifi World
 #WhaleTVPlus#Sessão Trash
 #WhaleTVPlus#SHIFT
 #WhaleTVPlus#SKWAD
