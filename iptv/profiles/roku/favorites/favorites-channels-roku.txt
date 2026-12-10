@@ -644,7 +644,7 @@ LG#897 Xumo Filmes Grátis
 #Movieark#Fatos Desconhecidos
 #Movieark#FIFA+
 #Movieark#Film Plus Shorts
-#Movieark#Filmelier TV Paixão
+Movieark#Filmelier TV Paixão
 #Movieark#FilmRise Séries Gratuitas
 #Movieark#FitDance
 #Movieark#FREETV CRIME
@@ -662,7 +662,7 @@ LG#897 Xumo Filmes Grátis
 #Movieark#Jesus
 #Movieark#JoJo’s Bizarre Adventure
 #Movieark#Jovem Pan News
-#Movieark#Malhação Fast
+Movieark#Malhação Fast
 #Movieark#Manual do Mundo
 #Movieark#MasterChef Brasil
 #Movieark#Metropoles
@@ -730,9 +730,9 @@ LG#897 Xumo Filmes Grátis
 #Movieark#Teletubbies
 #Movieark#That's 80s
 #Movieark#That's ROCK
-#Movieark#TikTok Radio Brasil
+Movieark#TikTok Radio Brasil
 #Movieark#Times Brasil | CNBC
-#Movieark#Toon Goggles Brasil
+Movieark#Toon Goggles Brasil
 #Movieark#Topa ou Não Topa EUA
 #Movieark#Trace Brazuca
 #Movieark#Trace Latina
