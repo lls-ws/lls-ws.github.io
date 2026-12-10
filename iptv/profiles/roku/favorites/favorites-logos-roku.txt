@@ -2,7 +2,6 @@ IPTV-org#+MaisUm (720p)#https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fund
 IPTV-org#AMC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
 IPTV-org#Bob Esponja Calca Quadrada (720p)#https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png
 IPTV-org#Cartoon Network Latin America Brazil#https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
-IPTV-org#CazeTV (1080p)#https://d3bd0tgyk368z1.cloudfront.net/feeds/livemode_cazetv/LOGO_LG.png
 IPTV-org#Comedy Central Brasil (480p)#https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png
 IPTV-org#FailArmy Brazil#https://i.imgur.com/VIpQJxL.png
 IPTV-org#iCarly#https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png
@@ -53,9 +52,13 @@ Movieark#Film Plus Emotion#https://yt3.googleusercontent.com/eGjUuYEUojgg-i0PY8k
 Movieark#Film Plus Family#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-5-1024x576.jpg
 Movieark#Filmelier TV#https://yt3.googleusercontent.com/_vATl2NPfiD7rocQVCzaUFilT83YPW7-VHASIhs_6yVgY2jlFUmd6j89jARhfbLaKy-JQkuD9g=s160-c-k-c0x00ffffff-no-rj
 Movieark#Filmelier TV Esperança#https://yt3.googleusercontent.com/hLEshhWnDH-pwrFJbRTv2pJ6wQH7rdv2BR2TKHs8yS4kBYkBRWz--UNi1E-m0FMOGq5rgKoC=s160-c-k-c0x00ffffff-no-rj
+Movieark#Filmelier TV Paixão#https://preview-amagicloud-sofa-automation-sofa.cloudport.amagi.tv/Images/S3/paxiao_Logo700x200.png
 Movieark#Filmelier TV Vida Real#https://yt3.googleusercontent.com/OAwx_vwElWh-0lXjYKYTCa9x-7dA1jE90QogEdoV5vGtN537NhHi4hokXvHb_I27bngP7rrtsA=s160-c-k-c0x00ffffff-no-rj
+Movieark#Malhação Fast#
 Movieark#Medo TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGay7mqY6LQSqwVNzii1aORvT7auOJBYEWpQ&s
 Movieark#Netmovies#https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png
+Movieark#TikTok Radio Brasil#https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg
+Movieark#Toon Goggles Brasil#
 Redeitv#TOP MIX TV CANAL 4 FILMES#https://s3minio.webativa.com.br/redeitv/top-mix-tv-canal-4-filmes.png
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png

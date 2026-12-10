@@ -2,7 +2,6 @@ IPTV-org#+MaisUm (720p)#https://stream.ichibansys.com:3230/hybrid/play.m3u8
 IPTV-org#AMC Latin America Brazil (720p)#http://170.83.49.66:8083/AMCHD/index.m3u8
 IPTV-org#Bob Esponja Calca Quadrada (720p)#https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 IPTV-org#Cartoon Network Latin America Brazil#https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
-IPTV-org#CazeTV (1080p)#
 IPTV-org#Comedy Central Brasil (480p)#https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 IPTV-org#FailArmy Brazil#https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
 IPTV-org#iCarly#https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
@@ -53,9 +52,13 @@ Movieark#Film Plus Emotion#https://ssai2-ads.api.leiniao.com/global-adinsertion-
 Movieark#Film Plus Family#https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ad9587541ca94b08aefe8b63f11537fa/playlist.m3u8
 Movieark#Filmelier TV#https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/59df292b969c470fb6201c8c99dc02de/playlist.m3u8
 Movieark#Filmelier TV Esperança#https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/d8c82ef3962a4866bbff81317936d8cf/playlist.m3u8
+Movieark#Filmelier TV Paixão#https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/a7ca4eafcd6d46528c96254bc06836f5/playlist.m3u8
 Movieark#Filmelier TV Vida Real#https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/565cfbea4dd84fe9af37cf67e9036de7/playlist.m3u8
+Movieark#Malhação Fast#https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f46d6f4717bc41758662e8c6700c1d68/playlist.m3u8
 Movieark#Medo TV#https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa9ee9e90f4e11dd42ea/bunnycontent_main.m3u8
 Movieark#Netmovies#https://ffalconnow.api.leiniao.com/media-channel-api/ffalcon/RestreamLive/v1/6a731cc3056f7bc47781e9fc/main.m3u8
+Movieark#TikTok Radio Brasil#https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/0fabf47f68dc4f97932c5a04c5a2ae09/playlist.m3u8
+Movieark#Toon Goggles Brasil#https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/pipAd/f0b823ee756a475d96c661596195e21e/playlist.m3u8
 Redeitv#TOP MIX TV CANAL 4 FILMES#https://video01.logicahost.com.br/topmixtvfilmes/topmixtvfilmes/playlist.m3u8
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/playlist.m3u8
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#https://amg00740-sofa-amg00740c15-tcl-us-8747.playouts.now.amagi.tv/playlist.m3u8

@@ -2,7 +2,6 @@ IPTV-org#+MaisUm (720p)#PlusMaisUm.br@HD
 IPTV-org#AMC Latin America Brazil (720p)#AMCLatinAmerica.us@Brazil
 IPTV-org#Bob Esponja Calca Quadrada (720p)#BobEsponjaCalcaQuadrada.us@BR
 IPTV-org#Cartoon Network Latin America Brazil#CartoonNetworkLatinAmerica.us@Brazil
-IPTV-org#CazeTV (1080p)#
 IPTV-org#Comedy Central Brasil (480p)#ComedyCentralBrasil.br@SD
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
 IPTV-org#iCarly#iCarly.us@BR
@@ -53,9 +52,13 @@ Movieark#Film Plus Emotion#
 Movieark#Film Plus Family#
 Movieark#Filmelier TV#FilmelierTV.us@BR
 Movieark#Filmelier TV Esperança#
+Movieark#Filmelier TV Paixão#
 Movieark#Filmelier TV Vida Real#
+Movieark#Malhação Fast#
 Movieark#Medo TV#
 Movieark#Netmovies#PlutoTVNetmovies.us@BR
+Movieark#TikTok Radio Brasil#
+Movieark#Toon Goggles Brasil#
 Redeitv#TOP MIX TV CANAL 4 FILMES#
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#AdrenalinaPuraTV.us@Brazil
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#
