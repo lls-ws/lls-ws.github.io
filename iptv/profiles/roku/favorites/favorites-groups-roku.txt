@@ -57,9 +57,10 @@ Movieark#Filmelier TV Vida Real#Filmelier
 Movieark#Malhação Fast#Ação
 Movieark#Medo TV#Terror
 Movieark#Netmovies#Top
-Movieark#TikTok Radio Brasil#NOGROUP
-Movieark#Toon Goggles Brasil#NOGROUP
+Movieark#Romance Channel#NOGROUP
 Redeitv#TOP MIX TV CANAL 4 FILMES#Ação
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2732 Moviesphere (BR)#Top
+WhaleTVPlus#Filmzie#NOGROUP
+WhaleTVPlus#Scifi World#Ficção
