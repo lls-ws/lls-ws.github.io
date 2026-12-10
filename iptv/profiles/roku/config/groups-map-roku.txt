@@ -2,11 +2,11 @@ OFF#AMC Latin America Brazil
 Telecine#Telecine
 Sony#Sony|Sony One Cinema
 Adrenalina#Adrenalina
-Top#Cindie|Moviesphere|Netmovies|AMC|Sessao Trash
+Top#Cindie|Moviesphere|Netmovies|AMC|Sessao Trash|Xumo
 Film Plus#Film Plus
 Filmelier#Filmelier
-Pluto#Pluto
-Runtime#Runtime
+Pluto#Pluto|Filmes Suspense
+Runtime#Runtime|CinEspanto
 Clássicos#Clássicos|Cult
 Terror#Terror|Espanto|Trash|Medo|Booh!|Dark Matter
 Suspense#Suspense|Crime
@@ -15,6 +15,7 @@ Comédia#Comédia|Comedia|Fun
 Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca|MyTime
 Família#Familia|Família|Family|Aventura|Cine Familia
 Ação#Ação|Acao|Action|Luta|Ação Total|TOP MIX
-Diversos#Cartoon|FailArmy|Pet|iCarly|Bob|Lifetime|NCIS
-Nickelodeon#Nickelodeon
+Nickelodeon#Nickelodeon|NickOnline
+Diversos#Cartoon|FailArmy|Pet|iCarly|Bob|Lifetime|NCIS|Comedy Central|+MaisUm
+
 
