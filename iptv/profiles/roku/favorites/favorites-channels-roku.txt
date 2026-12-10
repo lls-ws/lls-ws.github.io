@@ -141,13 +141,13 @@ IPTV-org#Lifetime Latin America Brazil (720p)
 #IPTV-org#MTV Reality (United States) (720p)
 #IPTV-org#MTV Rocks
 #IPTV-org#MTV Shore
-#IPTV-org#Music Box Brazil (720p)
+IPTV-org#Music Box Brazil (720p)
 IPTV-org#MyTime Movie Network (Brazil) (720p)
 #IPTV-org#N Sports (1080p)
 #IPTV-org#Naruto Brazil
 IPTV-org#NCIS
 #IPTV-org#Nick Jr. Club (United States) BR (720p)
-IPTV-org#Nickelodeon (Brazil) (480p)
+#IPTV-org#Nickelodeon (Brazil) (480p)
 IPTV-org#Nickelodeon Classico (720p)
 IPTV-org#Nickelodeon Teen (720p)
 IPTV-org#Nickelodeon Toons (720p)
@@ -280,7 +280,7 @@ IPTV-org#NickOnline HD (720p)
 IPTV-org#The Pet Collective Brazil (720p)
 #IPTV-org#TikTok Radio Brasil (1080p)
 #IPTV-org#Times Brasil (720p)
-#IPTV-org#TLC Latin America Brazil (720p)
+IPTV-org#TLC Latin America Brazil (720p)
 #IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#Tokusato
 #IPTV-org#Tooncast Brazil (720p)
