@@ -1,19 +1,19 @@
-IPTV-org#+MaisUm (720p)#NOGROUP
+IPTV-org#+MaisUm (720p)#Diversos
 IPTV-org#AMC Latin America Brazil (720p)#OFF
 IPTV-org#Bob Esponja Calca Quadrada (720p)#Diversos
 IPTV-org#Cartoon Network Latin America Brazil#Diversos
 IPTV-org#CazeTV (1080p)#NOGROUP
-IPTV-org#Comedy Central Brasil (480p)#NOGROUP
+IPTV-org#Comedy Central Brasil (480p)#Diversos
 IPTV-org#FailArmy Brazil#Diversos
 IPTV-org#iCarly#Diversos
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
+IPTV-org#Music Box Brazil (720p)#NOGROUP
 IPTV-org#MyTime Movie Network (Brazil) (720p)#Drama
 IPTV-org#NCIS#Diversos
-IPTV-org#Nickelodeon (Brazil) (480p)#Nickelodeon
 IPTV-org#Nickelodeon Classico (720p)#Nickelodeon
 IPTV-org#Nickelodeon Teen (720p)#Nickelodeon
 IPTV-org#Nickelodeon Toons (720p)#Nickelodeon
-IPTV-org#NickOnline HD (720p)#NOGROUP
+IPTV-org#NickOnline HD (720p)#Nickelodeon
 IPTV-org#Pluto TV Cine Crime#Pluto
 IPTV-org#Pluto TV Cine Inspiracao#Pluto
 IPTV-org#Pluto TV Filmes Aventura#Pluto
@@ -25,19 +25,20 @@ IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
 IPTV-org#The Pet Collective Brazil (720p)#Diversos
-LG#897 Xumo Filmes Grátis#NOGROUP
+IPTV-org#TLC Latin America Brazil (720p)#NOGROUP
+LG#897 Xumo Filmes Grátis#Top
 LG#900 Dark Matter TV Brazil#Terror
 LG#901 Pluto TV Cine Sucessos#Pluto
 LG#902 Pluto TV Filmes Ação#Pluto
 LG#903 Pluto TV Cine Comédia#Pluto
 LG#904 Pluto TV Cine Drama#Pluto
 LG#905 Pluto TV Cine Terror#Pluto
-LG#906 Filmes Suspense#Suspense
+LG#906 Filmes Suspense#Pluto
 LG#908 Pluto TV Cine Clássicos#Pluto
 LG#912 Pluto TV Ficção Científica#Pluto
 LG#913 Pluto TV Cine Família#Pluto
 LG#915 Runtime#Runtime
-LG#916 CinEspanto#Terror
+LG#916 CinEspanto#Runtime
 LG#917 Runtime Crime#Runtime
 LG#919 Runtime Familia#Runtime
 LG#920 Runtime Comédia#Runtime

@@ -20,6 +20,10 @@
     <display-name>Telecine Touch</display-name>
     <icon src="https://i.imgur.com/Nky0hRo.png" />
   </channel>
+  <channel id="TLCLatinAmerica.us@Brazil">
+    <display-name>TLC</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" />
+  </channel>
   <channel id="LifetimeLatinAmerica.us@Brazil">
     <display-name>Lifetime Brazil</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" />
@@ -11686,5 +11690,491 @@
     <desc lang="pt">Jean Charles de Menezes, um brasileiro modesto que se muda para a Inglaterra em busca de uma vida melhor, é acidentalmente morto pela polícia durante a perseguição a um terrorista.</desc>
     <category lang="pt">Biography / 2009 / 6.3</category>
     <image>https://cdn.mitvstatic.com/programs/br_jean-charles-2009_l_m.jpg</image>
+  </programme>
+  <programme start="20261209053600 +0000" stop="20261209062000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Após meses de quarentena e lutando contra ataques de pânico, Whitney continua se recuperando após descobrir que Chase vai ter um bebê com outra mulher.</desc>
+    <category lang="pt">Temporada 8 Episódio 5 - Coração Partido</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e05-corac-o-partido_l_m.jpg</image>
+  </programme>
+  <programme start="20261209062000 +0000" stop="20261209070300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Whitney finalmente fica cara a cara com Chase, buscando o desfecho de que precisa desesperadamente. Depois que Buddy se aproxima para consolar Whitney, ele se vê afastado por outro homem de seu passado.</desc>
+    <category lang="pt">Temporada 8 Episódio 6 - Whitney Confronta Chase</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e06-whitney-confronta-chase_l_m.jpg</image>
+  </programme>
+  <programme start="20261209070300 +0000" stop="20261209072500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">Todd Moriarty é obcecado por preservar o valor de seus bens. Para tentar deixar sua casa como nova, ele embrulha tudo, do carro ao banheiro, em plástico.</desc>
+    <category lang="pt">Temporada 3 Episódio 3 - Mania de Embrulhar</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s03e03-muquiranas_l_m.jpg</image>
+  </programme>
+  <programme start="20261209072500 +0000" stop="20261209074700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">A comissária de bordo Steffanie leva seu namorado ao setor de achados e perdidos para convencê-lo a casar. RJ Andrews se livrou do aluguel cuidando da casa dos outros.</desc>
+    <category lang="pt">Temporada 3 Episódio 4 - É Agora ou Nunca</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s03e04-muquiranas_l_m.jpg</image>
+  </programme>
+  <programme start="20261209074700 +0000" stop="20261209080900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Melissa vai ao hospital com a tia pensando que está sofrendo um aborto, mas dá à luz no estacionamento do hospital.</desc>
+    <category lang="pt">Temporada 4 Episódio 11 - Bebê no Carro</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e11-bebe-no-carro-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261209080900 +0000" stop="20261209083100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Jenna descobre que está grávida e em trabalho de parto já no hospital, quinze anos após a sua última gravidez.</desc>
+    <category lang="pt">Temporada 4 Episódio 4 - 15 Anos Depois</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e04-15-anos-depois-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261209083100 +0000" stop="20261209090000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Cake Boss</title>
+    <desc lang="pt">Buddy prepara um bolo para o aniversário de um ano de seu filho. Enquanto isso, Marissa aprende o que significa trabalhar em equipe. Grace perde a paciência com o atraso de Mary e as coisas ficam complicadas.</desc>
+    <category lang="pt">Temporada 7 Episódio 1 - Aniversário</category>
+    <image>https://cdn.mitvstatic.com/programs/br_cake-boss-s07e01-o-velho-e-o-novo-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209093000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Matt fica frustrado quando seu filho Zach deixa passar a chance de conhecer e conversar com algumas meninas anãs e vai jogar futebol com os amigos.</desc>
+    <category lang="pt">Temporada 1 Episódio 15 - O Interessa Mais</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e15-o-interessa-mais_l_m.jpg</image>
+  </programme>
+  <programme start="20261209093000 +0000" stop="20261209095200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">O casal anão, Matt e Amy, faz uma pausa na vida atribulada e parte para um cruzeiro de uma semana.</desc>
+    <category lang="pt">Temporada 1 Episódio 16 - Calma e Caos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e16-calma-e-caos_l_m.jpg</image>
+  </programme>
+  <programme start="20261209095200 +0000" stop="20261209101400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Carolina é editora do programa e quer escolher o vestido em primeira mão; Danielle, amiga íntima de Dorothy, tem uma surpresa para ela; A consultora Katie gosta muito de se tornar cliente por um dia.</desc>
+    <category lang="pt">Temporada 11 Episódio 12 - O Caso Kleinfeld</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e12-o-caso-kleinfeld_l_m.jpg</image>
+  </programme>
+  <programme start="20261209101400 +0000" stop="20261209103600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Samantha quer um vestido que mostre sua tatuagem, mas a mãe fará de tudo para escondê-la; Vanessa quer um vestido dos anos 1930 para o casamento temático; Aja faz a última prova antes do casamento.</desc>
+    <category lang="pt">Temporada 11 Episódio 16 - Mãe Sufocante</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e16-m-e-sufocante_l_m.jpg</image>
+  </programme>
+  <programme start="20261209103600 +0000" stop="20261209105800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Amy quer um vestido brilhante que destaque sua silhueta após emagrecer 44 quilos. Nellie está noiva pela primeira vez e quer um vestido de renda mais bonito que o do casamento anterior.</desc>
+    <category lang="pt">Temporada 1 Episódio 19 - Da Segunda Vez</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e19_l_m.jpg</image>
+  </programme>
+  <programme start="20261209105800 +0000" stop="20261209112000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Emma procura um vestido de contos de fadas à altura do casamento de seus sonhos, mas seu pai e David não chegam a um acordo. Emma sai de sua zona de conforto e experimenta seu primeiro vestido.</desc>
+    <category lang="pt">Temporada 1 Episódio 20 - Noivos &amp; Pais</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e20_l_m.jpg</image>
+  </programme>
+  <programme start="20261209112000 +0000" stop="20261209120300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Karen está pronta para um casamento cigano perfeito. O único problema é que ela vai se casar com o ex-marido da própria irmã; quando Selena decide abandonar a tradição cigana, sua mãe prepara uma surpresa.</desc>
+    <category lang="pt">Temporada 6 Episódio 8 - Traição Entre Irmãs</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s06e08-traic-o-entre-irm-s_l_m.jpg</image>
+  </programme>
+  <programme start="20261209120300 +0000" stop="20261209124700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Irmãs Ciganas</title>
+    <desc lang="pt">As garotas viajam para Nova Orleans para comemorar o aniversário de Mellie e Kayla. Elas exploram a cultura da cidade, fazem compras e se divertem à noite com os locais.</desc>
+    <category lang="pt">Temporada 2 Episódio 3 - Diversão em Nova Orleans</category>
+    <image>https://cdn.mitvstatic.com/programs/br_irm-s-ciganas-s02e03-divers-o-em-nova-orleans_l_m.jpg</image>
+  </programme>
+  <programme start="20261209124700 +0000" stop="20261209133000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Viciadas em Casamento</title>
+    <desc lang="pt">A falta de progresso de Joe em relação ao noivado irrita Shae; a mãe de Amy a visita e questiona se ela vai acertar desta vez; Kecia e Ernst brigam.</desc>
+    <category lang="pt">Temporada 1 Episódio 4 - A Pergunta de Milhões</category>
+    <image>https://cdn.mitvstatic.com/programs/br_viciadas-em-casamento-s01e04-a-pergunta-de-milh-es_l_m.jpg</image>
+  </programme>
+  <programme start="20261209133000 +0000" stop="20261209141300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Ai, Ai, Ai do Sexo</title>
+    <desc lang="pt">Um casal fogoso enlouquece na cozinha e acaba no pronto-socorro; um médico precisa descobrir por que seu paciente chegou inconsciente e sem respirar; depois de uma noite de amor, um casal é operado.</desc>
+    <category lang="pt">Temporada 3 Episódio 13 - Maratona do Amor</category>
+    <image>https://cdn.mitvstatic.com/programs/br_ai-ai-ai-do-sexo-s03e13-maratona-do-amor_l_m.jpg</image>
+  </programme>
+  <programme start="20261209141300 +0000" stop="20261209145600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Ai, Ai, Ai do Sexo</title>
+    <desc lang="pt">Dois roqueiros decidem fazer sexo no avião e provocam um pouso de emergência; o novo visual de uma mulher irrita a ex de seu namorado; um universitário se machuca ajudando um vizinho idoso.</desc>
+    <category lang="pt">Temporada 3 Episódio 5 - Enrascada nas Alturas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_ai-ai-ai-do-sexo-s03e05-enrascada-nas-alturas_l_m.jpg</image>
+  </programme>
+  <programme start="20261209145600 +0000" stop="20261209154000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">4 Mulheres e 1 Marido</title>
+    <desc lang="pt">Janelle comemora a venda de Coyote Pass em Nova Orleans com amigos; Meri sai da zona de conforto e vai a um evento de encontros em Las Vegas; Kody reconhece seu mau comportamento e decide pedir desculpas a cada uma das ex-esposas.</desc>
+    <category lang="pt">Temporada 20 Episódio 10 - Um Gesto de Paz</category>
+    <image>https://cdn.mitvstatic.com/programs/br_4-mulheres-e-1-marido-s20e10-um-gesto-de-paz_l_m.jpg</image>
+  </programme>
+  <programme start="20261209154000 +0000" stop="20261209162300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Depois de encontrar um ex-namorado, Whitney se pergunta se está pronta para superar Chase; ela fura o isolamento para fazer uma viagem de fim de semana, mas acaba descobrindo que Buddy está escondendo uma nova namorada.</desc>
+    <category lang="pt">Temporada 8 Episódio 7 - Sexo, Mentiras e Sanduíches</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e07-sexo-mentiras-e-sanduiches_l_m.jpg</image>
+  </programme>
+  <programme start="20261209162300 +0000" stop="20261209170700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Durante uma viagem de fim de semana, Whitney e Ryan entram em atrito e seus amigos imploram para que ela volte para Greensboro; quando a nova namorada de Buddy entra em cena, Whitney teme perder seu "marido de quarentena".</desc>
+    <category lang="pt">Temporada 8 Episódio 8 - Afundar ou Nadar</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e08-afundar-ou-nadar_l_m.jpg</image>
+  </programme>
+  <programme start="20261209170700 +0000" stop="20261209175000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">Tammy se recupera na reabilitação após chegar perto da morte, mas um novo susto ameaça sua vida; uma surpresa de Amy deixa todo mundo em choque.</desc>
+    <category lang="pt">Temporada 4 Episódio 1 - Vida Agridoce</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s04e01-vida-agridoce_l_m.jpg</image>
+  </programme>
+  <programme start="20261209175000 +0000" stop="20261209183300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">O progresso de Tammy inspira uma visita de sua irmã Amy, reunindo as irmãs pela primeira vez em meses. Amanda inicia um novo capítulo em sua vida. Amy descobre que pode ter complicações graves se não controlar a alimentação.</desc>
+    <category lang="pt">Temporada 4 Episódio 2 - Pé na Jaca</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s04e02-pe-na-jaca_l_m.jpg</image>
+  </programme>
+  <programme start="20261209183300 +0000" stop="20261209191700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">A família compra fantasias, abóboras e prepara a casa nova para a primeira festa de Halloween das meninas; os Busbys precisam tomar uma decisão definitiva sobre um investimento de 100 mil dólares.</desc>
+    <category lang="pt">Temporada 2 Episódio 7 - Halloween em Família</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e07_l_m.jpg</image>
+  </programme>
+  <programme start="20261209191700 +0000" stop="20261209200000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">Nas primeiras férias das quíntuplas, as crianças ficam agitadas e dão muito trabalho a Adam e Danielle; Adam receia contar a seu cunhado e chefe o novo negócio que está começando.</desc>
+    <category lang="pt">Temporada 2 Episódio 8 - Férias?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e08_l_m.jpg</image>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209204300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">A família faz uma festa para comemorar os 21 anos de Liz; após notícias surpreendentes do nutricionista, Trent precisa fazer um exame; Anna fala sobre sua terapia; os Johnstons comemoram o Natal.</desc>
+    <category lang="pt">Temporada 13 Episódio 9 - A Lenha de Trent</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s13e09-entrando-em-forma_l_m.jpg</image>
+  </programme>
+  <programme start="20261209204300 +0000" stop="20261209212700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">Os Johnstons se reúnem em uma quadra para jogarem basquete; Trent e Amber comemoram a perda de peso de Trent com uma sessão de fotos; Liz tem uma conversa franca com Amber sobre seu relacionamento com Brice.</desc>
+    <category lang="pt">Temporada 13 Episódio 10 - Namorando ou Morando?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s13e10-a-lenha-de-trent_l_m.jpg</image>
+  </programme>
+  <programme start="20261209212700 +0000" stop="20261209214900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Carolina é editora do programa e quer escolher o vestido em primeira mão; Danielle, amiga íntima de Dorothy, tem uma surpresa para ela; A consultora Katie gosta muito de se tornar cliente por um dia.</desc>
+    <category lang="pt">Temporada 11 Episódio 12 - O Caso Kleinfeld</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e12-o-caso-kleinfeld_l_m.jpg</image>
+  </programme>
+  <programme start="20261209214900 +0000" stop="20261209221100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Samantha quer um vestido que mostre sua tatuagem, mas a mãe fará de tudo para escondê-la; Vanessa quer um vestido dos anos 1930 para o casamento temático; Aja faz a última prova antes do casamento.</desc>
+    <category lang="pt">Temporada 11 Episódio 16 - Mãe Sufocante</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e16-m-e-sufocante_l_m.jpg</image>
+  </programme>
+  <programme start="20261209221100 +0000" stop="20261209223200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Madrinhas</title>
+    <desc lang="pt">O pai mandão de uma noiva controla a escolha do vestido ao vetar modelo após modelo.</desc>
+    <category lang="pt">Temporada 2 Episódio 17 - O Papai Não Conhece as Madrinhas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-madrinhas-s02e17_l_m.jpg</image>
+  </programme>
+  <programme start="20261209223200 +0000" stop="20261209225300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Estrela do West End londrino, Michelle procura um vestido atemporal para seu sofisticado casamento na Catedral de St Paul; a dramática Lois procura um vestido ousado e teatral.</desc>
+    <category lang="pt">Temporada 1 Episódio 33 - Um Vestido para uma Atriz</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e33-um-vestido-para-uma-atriz_l_m.jpg</image>
+  </programme>
+  <programme start="20261209225300 +0000" stop="20261209233600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">90 Dias para Casar - Reino Unido</title>
+    <desc lang="pt">Surpresas no casamento, um pedido de casamento na praia e o perdão da família. Ebrima prova seu compromisso com Zena.</desc>
+    <category lang="pt">Temporada 4 Episódio 10 - O Jogo Está Quase Acabando, Não É?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_90-dias-para-casar-reino-unido-s04e10-o-jogo-esta-quase-acabando-n-o-e_l_m.jpg</image>
+  </programme>
+  <programme start="20261209233600 +0000" stop="20261210003800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades - Como Eles Estão Agora?</title>
+    <desc lang="pt">A grande surpresa de Derek para Monique é ameaçada pelo agente de condicional dele. Michael discute com seu gerente. Chance mente para Tayler. A irmã de Cameron impõe regras. Lindsey se recusa a falar com Blaine.</desc>
+    <category lang="pt">Temporada 4 Episódio 46 - Sem Aliança</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-como-eles-est-o-agora-s04e46-sem-alianca_l_m.jpg</image>
+  </programme>
+  <programme start="20261210003800 +0000" stop="20261210014000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades - Como Eles Estão Agora?</title>
+    <desc lang="pt">Monique espiona Derek e estraga a reconciliação deles. Lindsey se descontrola. Aris e Cameron anunciam uma grande novidade. Tayler e Chance discutem quando ela acessa o celular dele. As tensões aumentam entre Amber e Puppy.</desc>
+    <category lang="pt">Temporada 4 Episódio 47 - Rosas e Espinhos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-como-eles-est-o-agora-s04e47-rosas-e-espinhos_l_m.jpg</image>
+  </programme>
+  <programme start="20261210014000 +0000" stop="20261210024000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades - Como Eles Estão Agora?</title>
+    <desc lang="pt">Shawn enfrenta o ex de Sara; a noite de Monique e Derek acaba mal; Tayler localiza Chance em um bar; Justine questiona Michael por ter tirado a aliança; Lindsey e Blaine chegam a um impasse; Amber tem um ataque de fúria.</desc>
+    <category lang="pt">Temporada 4 Episódio 48 - O Amor Não Basta</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-como-eles-est-o-agora-s04e48-o-amor-n-o-basta_l_m.jpg</image>
+  </programme>
+  <programme start="20261210024000 +0000" stop="20261210030200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Michelle viaja somente para provar vestidos de noiva da estilista Pnina Tornai; Kiki é uma sulista descendente de gregos, que adora uma boa barganha; Audrey e Randy trabalham duro para encontrar o vestido perfeito para Lillian.</desc>
+    <category lang="pt">Temporada 6 Episódio 7 - Vestidos Essenciais</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s06e07-vestidos-essenciais_l_m.jpg</image>
+  </programme>
+  <programme start="20261210030200 +0000" stop="20261210034600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Durante as comemorações natalinas, os Roloffs se reúnem em casa para comemorar, porém sentem a mudança no clima da casa. Matt se muda da casa principal, na expectativa de dar espaço para que ele e Amy resolvam suas questões.</desc>
+    <category lang="pt">Temporada 13 Episódio 1 - Especiais: Ano Novo, Vida Nova</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s13e01-especiais-ano-novo-vida-nova_l_m.jpg</image>
+  </programme>
+  <programme start="20261210034600 +0000" stop="20261210043000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">A primavera chegou e, com ela, grandes mudanças. Matt e Amy mantêm as aparências durante a formatura de Jeremy. Amy quer investir num negócio próprio, enquanto Jeremy decide pedir Audrey em casamento.</desc>
+    <category lang="pt">Temporada 13 Episódio 2 - A Proposta</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s13e02-a-proposta_l_m.jpg</image>
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210051300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Com os planos do casamento de Jeremy e Audrey a todo vapor, Matt e Amy são obrigados a encarar os problemas de seu relacionamento. A família decide viajar no fim de semana para reforçar os vínculos.</desc>
+    <category lang="pt">Temporada 13 Episódio 3 - Família Unida</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s13e03-familia-unida_l_m.jpg</image>
+  </programme>
+  <programme start="20261210051300 +0000" stop="20261210055600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Depois de encontrar um ex-namorado, Whitney se pergunta se está pronta para superar Chase; ela fura o isolamento para fazer uma viagem de fim de semana, mas acaba descobrindo que Buddy está escondendo uma nova namorada.</desc>
+    <category lang="pt">Temporada 8 Episódio 7 - Sexo, Mentiras e Sanduíches</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e07-sexo-mentiras-e-sanduiches_l_m.jpg</image>
+  </programme>
+  <programme start="20261210055600 +0000" stop="20261210065600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Durante uma viagem de fim de semana, Whitney e Ryan entram em atrito e seus amigos imploram para que ela volte para Greensboro; quando a nova namorada de Buddy entra em cena, Whitney teme perder seu "marido de quarentena".</desc>
+    <category lang="pt">Temporada 8 Episódio 8 - Afundar ou Nadar</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e08-afundar-ou-nadar_l_m.jpg</image>
+  </programme>
+  <programme start="20261210055600 +0000" stop="20261210064000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Durante uma viagem de fim de semana, Whitney e Ryan entram em atrito e seus amigos imploram para que ela volte para Greensboro; quando a nova namorada de Buddy entra em cena, Whitney teme perder seu "marido de quarentena".</desc>
+    <category lang="pt">Temporada 8 Episódio 8 - Afundar ou Nadar</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e08-afundar-ou-nadar_l_m.jpg</image>
+  </programme>
+  <programme start="20261210064000 +0000" stop="20261210070200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">Kelly instala seu estúdio de pilates em casa e economiza 800 dólares por mês. Pelin precisa achar produtos baratos para sua festa de casamento.</desc>
+    <category lang="pt">Temporada 3 Episódio 5 - Pilates em Casa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s03e05-muquiranas_l_m.jpg</image>
+  </programme>
+  <programme start="20261210070200 +0000" stop="20261210072400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Muquiranas</title>
+    <desc lang="pt">Karen e Barry não suportam a ideia de gastar dinheiro. Seja preparando o café sobre o motor do carro ou extraindo um dente em casa, nenhuma tarefa é impossível e nenhuma economia é pequena.</desc>
+    <category lang="pt">Temporada 3 Episódio 2 - Na Saúde e na Doença</category>
+    <image>https://cdn.mitvstatic.com/programs/br_muquiranas-s03e02-muquiranas_l_m.jpg</image>
+  </programme>
+  <programme start="20261210072400 +0000" stop="20261210074600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Kaitlyn decide tomar um banho quente de banheira para aliviar suas cólicas e quando percebe já está dando à luz.</desc>
+    <category lang="pt">Temporada 4 Episódio 15 - Parto na Banheira</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e15-falha-no-teste-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261210074600 +0000" stop="20261210080800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Um ano e meio após o nascimento de seu filho, Emily teme estar com o apêndice rompido e vai com a mãe para o hospital. Porém, antes de entrar no carro, sente que sua calça está molhada e algo escorre por suas pernas.</desc>
+    <category lang="pt">Temporada 4 Episódio 8 - Não Era o Apêndice</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e08-n-o-era-o-apendice-2_l_m.jpg</image>
+  </programme>
+  <programme start="20261210080800 +0000" stop="20261210083000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Eu Não Sabia que Estava Grávida</title>
+    <desc lang="pt">Depois de cinco filhos, o marido de Dana faz uma vasectomia. Um dia, no trabalho, ela sente fortes dores abdominais. Os paramédicos chegam no momento em que ela está dando à luz a um bebê no estacionamento da loja.</desc>
+    <category lang="pt">Temporada 4 Episódio 1 - Parto no Trabalho</category>
+    <image>https://cdn.mitvstatic.com/programs/br_eu-n-o-sabia-que-estava-gravida-s04e01-surpresa-dupla-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261210083000 +0000" stop="20261210090000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Cake Boss</title>
+    <desc lang="pt">Buddy prepara um bolo temático do personagem Dr. Seuss com engrenagens e alavancas. A família faz uma surpresa para Buddy.</desc>
+    <category lang="pt">Temporada 7 Episódio 10 - Seuss e Surpresa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_cake-boss-s07e10-high-tea-and-hot-rods_l_m.jpg</image>
+  </programme>
+  <programme start="20261210090000 +0000" stop="20261210092200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Little People, Big World</title>
+    <desc lang="pt">Quando uma doença misteriosa atinge Zach, seus pais o levam para o pronto-socorro. Enquanto ele passa por uma cirurgia de emergência, todos esperam ansiosos.</desc>
+    <category lang="pt">Temporada 1 Episódio 17 - A Emergência de Zach</category>
+    <image>https://cdn.mitvstatic.com/programs/br_little-people-big-world-s01e17-a-emergencia-de-zach_l_m.jpg</image>
+  </programme>
+  <programme start="20261210092200 +0000" stop="20261210094400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">A Pequena Grande Família</title>
+    <desc lang="pt">Amy está insegura sobre o futuro e por isso Matt aceita um emprego em uma empresa de softwares. Mas ele acha difícil readaptar-se à rotina corporativa.</desc>
+    <category lang="pt">Temporada 1 Episódio 18 - O Emprego de Matt</category>
+    <image>https://cdn.mitvstatic.com/programs/br_a-pequena-grande-familia-s01e18-o-emprego-de-matt_l_m.jpg</image>
+  </programme>
+  <programme start="20261210094400 +0000" stop="20261210100600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Kristi vai se casar com um jogador de beisebol e quer um vestido à altura do seu estilo de vida luxuoso; Jenna quer um vestido de arrasar; Jennifer espera que sua chefe a ajude a escolher o melhor vestido.</desc>
+    <category lang="pt">Temporada 11 Episódio 6 - O Vestido que Serviu</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e06-o-vestido-que-serviu_l_m.jpg</image>
+  </programme>
+  <programme start="20261210100600 +0000" stop="20261210102800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Patti Ann procura o vestido perfeito para seu casamento nas Bahamas; Merav gosta de coisas caras, mas seu orçamento é baixo; Stephanie prova o vestido, mas é surpreendida por um convidado especial.</desc>
+    <category lang="pt">Temporada 11 Episódio 11 - Intervenção do Design</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e11-intervenc-o-do-design_l_m.jpg</image>
+  </programme>
+  <programme start="20261210102800 +0000" stop="20261210105000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Modelo glamourosa, Danielle Lloyd está se casando pela segunda vez e não quer repetir os erros do vestido anterior; Jade experimenta um vestido de princesa enorme, mas prefere um modelo mais sexy.</desc>
+    <category lang="pt">Temporada 1 Episódio 21 - Sensual Versus Princesa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e21_l_m.jpg</image>
+  </programme>
+  <programme start="20261210105000 +0000" stop="20261210111200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Nana é da realeza da Gana e tem pouco tempo para encontrar seu vestido de casamento; Claire procura um modelo simples, apesar de se casar no Castelo de Windsor.</desc>
+    <category lang="pt">Temporada 1 Episódio 22 - Perfeito para uma Noiva Princesa</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e22_l_m.jpg</image>
+  </programme>
+  <programme start="20261210111200 +0000" stop="20261210115600 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Uma futura noiva adolescente luta para cumprir as tradições e ser aceita em uma sociedade secreta; o clã Romanichal, da Virgínia Ocidental, prepara a chegada de um novo membro com um chá de bebê.</desc>
+    <category lang="pt">Temporada 1 Episódio 5 - O Vilarejo Secreto de Murphy</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s01e05_l_m.jpg</image>
+  </programme>
+  <programme start="20261210115600 +0000" stop="20261210123900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Irmãs Ciganas</title>
+    <desc lang="pt">Depois de sair à noite em Nova Orleans, as garotas passeiam pela cidade e visitam uma loja de produtos de vodu. Mas quando Mellie e Annie decidem ir mais cedo para os bares, os ânimos se exaltam.</desc>
+    <category lang="pt">Temporada 2 Episódio 4 - Vodu</category>
+    <image>https://cdn.mitvstatic.com/programs/br_irm-s-ciganas-s02e04-vodu_l_m.jpg</image>
+  </programme>
+  <programme start="20261210123900 +0000" stop="20261210134100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades</title>
+    <desc lang="pt">Skylar teme o pior quando Nathan desaparece; uma misteriosa perseguição de carro ameaça Monique e Derek; Ashley planeja um encontro romântico, mas mantém um segredo; o empresário musical de Michael irrita Justine; Cameron elabora um plano maluco.</desc>
+    <category lang="pt">Temporada 4 Episódio 35 - Criminosos para Sempre</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-s04e35_l_m.jpg</image>
+  </programme>
+  <programme start="20261210134100 +0000" stop="20261210144300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor Fora das Grades</title>
+    <desc lang="pt">Monique e Derek se envolvem em uma perseguição de carro; Nathan sente ciúme durante um jantar romântico com Skylar; Cameron choca as irmãs com uma revelação; Chris descobre o segredo de Gabby.</desc>
+    <category lang="pt">Temporada 4 Episódio 36 - Perseguição Infernal</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-fora-das-grades-s04e36_l_m.jpg</image>
+  </programme>
+  <programme start="20261210144300 +0000" stop="20261210152700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amor na Gringa</title>
+    <desc lang="pt">Mark vai para um encontro no deserto, mas teme estar em um momento de vida diferente de Soukaina; o estranho encontro de Stanika continua e a barreira linguística causa problemas; Susan sai com um músico bonito.</desc>
+    <category lang="pt">Temporada 1 Episódio 5 - Procure no Seu Livro</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amor-na-gringa-s01e05-procure-no-seu-livro_l_m.jpg</image>
+  </programme>
+  <programme start="20261210152700 +0000" stop="20261210161100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Com medo de ficar sozinha em Charlotte, Whitney convence Buddy a ir morar com ela. Mas a nova namorada de Buddy ocupa muito seu tempo, e Whitney se sente mais solitária do que nunca.</desc>
+    <category lang="pt">Temporada 8 Episódio 9 - Lábios Volumosos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e09-labios-volumosos_l_m.jpg</image>
+  </programme>
+  <programme start="20261210161100 +0000" stop="20261210165500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Com Chase fora de cena e Buddy indeciso sobre ficar com ela, Whitney pensa em desistir e ir para casa; quando Ryan fica sabendo, ele lhe dá um ultimato.</desc>
+    <category lang="pt">Temporada 8 Episódio 10 - O Grande Ultimato</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e10-o-grande-ultimato_l_m.jpg</image>
+  </programme>
+  <programme start="20261210165500 +0000" stop="20261210173900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">Tammy chega ao limite na reabilitação, e más notícias de casa a deixam desanimada; Chris sofre um choque de realidade durante uma consulta com o Dr. Smith; a família se despede de um membro querido.</desc>
+    <category lang="pt">Temporada 4 Episódio 3 - O Pão que o Diabo Amassou</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s04e03-o-p-o-que-o-diabo-amassou_l_m.jpg</image>
+  </programme>
+  <programme start="20261210173900 +0000" stop="20261210182300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Amy e Tammy - Irmãs Contra o Peso</title>
+    <desc lang="pt">Após descobrir que Tammy foi roubada, Misty e Amanda a visitam para dar a notícia pessoalmente. Chris segue para alcançar o objetivo da cirurgia. Amy tem um imprevisto e é levada para emergência. Tammy encara uma pesagem.</desc>
+    <category lang="pt">Temporada 4 Episódio 4 - Cereja do Bolo</category>
+    <image>https://cdn.mitvstatic.com/programs/br_amy-e-tammy-irm-s-contra-o-peso-s04e04-cereja-do-bolo_l_m.jpg</image>
+  </programme>
+  <programme start="20261210182300 +0000" stop="20261210190700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">Parentes e amigos comemoram com os Busbys o primeiro aniversário das quíntuplas; Adam e Danielle recordam os desafios do primeiro ano, com cenas inéditas de momentos marcantes.</desc>
+    <category lang="pt">Reality</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5_l_m.jpg</image>
+  </programme>
+  <programme start="20261210190700 +0000" stop="20261210195100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Busbys + 5</title>
+    <desc lang="pt">Adam e Danielle decidem receber 20 pessoas para um almoço de Ação de Graças, mas logo percebem que deram um passo maior do que a perna. Adam e Danielle incentivam Mimi a se mudar.</desc>
+    <category lang="pt">Temporada 2 Episódio 9 - O Milagre no Dia de Ação de Graças</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-busbys-5-s02e09_l_m.jpg</image>
+  </programme>
+  <programme start="20261210195100 +0000" stop="20261210203400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">Jonah e Anna testam suas habilidades atrás do volante; Alex é diagnosticado com apneia do sono e faz uma ressonância magnética para descobrir se precisa ser submetido a uma cirurgia cerebral.</desc>
+    <category lang="pt">Temporada 3 Episódio 1 - Licença para Dirigir</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s03e01-romance-adolescente_l_m.jpg</image>
+  </programme>
+  <programme start="20261210203400 +0000" stop="20261210211800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Os Pequenos Johnstons</title>
+    <desc lang="pt">Alex se prepara para a cirurgia cerebral e Amber decide lhe dar um novo corte de cabelo. Enquanto Alex está no hospital, Trent leva as outras crianças para ver os Harlem Globetrotters.</desc>
+    <category lang="pt">Temporada 3 Episódio 2 - A Cirurgia de Alex</category>
+    <image>https://cdn.mitvstatic.com/programs/br_os-pequenos-johnstons-s03e02-mam-e-corretora_l_m.jpg</image>
+  </programme>
+  <programme start="20261210211800 +0000" stop="20261210214000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Kristi vai se casar com um jogador de beisebol e quer um vestido à altura do seu estilo de vida luxuoso; Jenna quer um vestido de arrasar; Jennifer espera que sua chefe a ajude a escolher o melhor vestido.</desc>
+    <category lang="pt">Temporada 11 Episódio 6 - O Vestido que Serviu</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e06-o-vestido-que-serviu_l_m.jpg</image>
+  </programme>
+  <programme start="20261210214000 +0000" stop="20261210220200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">Patti Ann procura o vestido perfeito para seu casamento nas Bahamas; Merav gosta de coisas caras, mas seu orçamento é baixo; Stephanie prova o vestido, mas é surpreendida por um convidado especial.</desc>
+    <category lang="pt">Temporada 11 Episódio 11 - Intervenção do Design</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s11e11-intervenc-o-do-design_l_m.jpg</image>
+  </programme>
+  <programme start="20261210220200 +0000" stop="20261210222400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Madrinhas</title>
+    <desc lang="pt">Uma noiva discute com seu "padrinho honorário" para conseguir escolher seu vestido. Duas noivas do mesmo sexo não concordam com a cor do vestido.</desc>
+    <category lang="pt">Temporada 2 Episódio 18 - Diga Sim ao Vestido Curto</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-madrinhas-s02e18_l_m.jpg</image>
+  </programme>
+  <programme start="20261210222400 +0000" stop="20261210224700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal - Reino Unido</title>
+    <desc lang="pt">Gemma sonha com um vestido sexy para um casamento exótico na praia, mas suas amigas preferem um modelo estilo princesa; Fatema faz a prova final, mas não sabe se o vestido é modesto o suficiente.</desc>
+    <category lang="pt">Temporada 1 Episódio 34 - A Escolha É Minha!</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-reino-unido-s01e34-a-escolha-e-minha_l_m.jpg</image>
+  </programme>
+  <programme start="20261210224700 +0000" stop="20261210233100 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">90 Dias para Casar - Reino Unido</title>
+    <desc lang="pt">Comemorações de visto, um término cruel e um pedido de casamento que dá terrivelmente errado.</desc>
+    <category lang="pt">Temporada 4 Episódio 11 - Você Está Doente?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_90-dias-para-casar-reino-unido-s04e11-voce-esta-doente_l_m.jpg</image>
+  </programme>
+  <programme start="20261210233100 +0000" stop="20261211001500 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Meu Grande Casamento Cigano</title>
+    <desc lang="pt">Jett e Bubba se apressam para casar antes que ele receba sua sentença de prisão, mas a mãe de Jett está determinada a impedir a união; Mona Lisa decide dar uma festa de debutante para sua filha.</desc>
+    <category lang="pt">Temporada 6 Episódio 4 - Proteção Materna</category>
+    <image>https://cdn.mitvstatic.com/programs/br_meu-grande-casamento-cigano-s06e04-protec-o-materna_l_m.jpg</image>
+  </programme>
+  <programme start="20261211001500 +0000" stop="20261211005900 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Filhinho da Mamãe</title>
+    <desc lang="pt">Matt tenta ter um novo encontro, mas recebe muito mais do que esperava; a família de Janelle aumenta a pressão para ela se mudar, então Tina se sente "destronada"; Dia se sente desvalorizada após Shahid falar o que pensa.</desc>
+    <category lang="pt">Temporada 4 Episódio 7 - Um Novo Encontro</category>
+    <image>https://cdn.mitvstatic.com/programs/br_filhinho-da-mam-e-s04e07-um-novo-encontro_l_m.jpg</image>
+  </programme>
+  <programme start="20261211005900 +0000" stop="20261211014300 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Entre Mãe e Filha</title>
+    <desc lang="pt">Angie obriga Shay a se pesar; Cristina desabafa com Kathy; a atitude mandona de Lisa nos planos do chá de bebê faz Laura Leigh buscar seu próprio entretenimento; Samantha anda a cavalo com Cathy e Ashley.</desc>
+    <category lang="pt">Temporada 4 Episódio 7 - Entretenimento Adulto</category>
+    <image>https://cdn.mitvstatic.com/programs/br_entre-m-e-e-filha-s04e07-entretenimento-adulto_l_m.jpg</image>
+  </programme>
+  <programme start="20261211014300 +0000" stop="20261211022700 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Irmãs ao Extremo</title>
+    <desc lang="pt">Anna e Lucy tomam uma decisão profissional importante. Jordan propõe uma ideia radical para a lua de mel de Randi. Jessica e Christina recebem notícias bombásticas. A irmã e o irmão das trigêmeas conversam com Hannah.</desc>
+    <category lang="pt">Temporada 2 Episódio 8 - Você Tem Certeza?</category>
+    <image>https://cdn.mitvstatic.com/programs/br_irm-s-ao-extremo-s02e08-voce-tem-certeza_l_m.jpg</image>
+  </programme>
+  <programme start="20261211022700 +0000" stop="20261211031000 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">O Vestido Ideal</title>
+    <desc lang="pt">A noiva indecisa Jacqueline tem um desafio para Randy; uma médium do hip-hop, que vê pessoas mortas, quer um vestido preto; e uma noiva com um casamento em uma estufa.</desc>
+    <category lang="pt">Temporada 19 Episódio 9 - Esta É uma Situação Estranha</category>
+    <image>https://cdn.mitvstatic.com/programs/br_o-vestido-ideal-s19e09-esta-e-uma-situac-o-estranha_l_m.jpg</image>
+  </programme>
+  <programme start="20261211031000 +0000" stop="20261211035400 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Bem-Vindo à Família Plath</title>
+    <desc lang="pt">Os Plath vão surfar em Los Angeles; Barry e Ethan desabafam; Olivia viaja buscando entender melhor seu casamento; Moriah vai para o fim de semana dos meninos e encontra Ethan pela primeira vez em quase um ano; Ken faz pergunta inesperada para Kim.</desc>
+    <category lang="pt">Temporada 5 Episódio 13 - Se eu Perder Minha Honra, Eu me Perco</category>
+    <image>https://cdn.mitvstatic.com/programs/br_bem-vindo-a-familia-plath-s05e13-se-eu-perder-minha-honra-eu-me-perco_l_m.jpg</image>
+  </programme>
+  <programme start="20261211035400 +0000" stop="20261211043800 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Bem-Vindo à Família Plath</title>
+    <desc lang="pt">A rivalidade entre Ethan e Moriah acaba quando eles discutem sobre desentendimentos passados; Kim tira o restante de suas coisas da casa da família; Ethan e Olivia conversam honestamente sobre o futuro de seu relacionamento.</desc>
+    <category lang="pt">Temporada 5 Episódio 14 - Ser ou Não Ser...</category>
+    <image>https://cdn.mitvstatic.com/programs/br_bem-vindo-a-familia-plath-s05e14-ser-ou-n-o-ser_l_m.jpg</image>
+  </programme>
+  <programme start="20261211043800 +0000" stop="20261211052200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Bem-Vindo à Família Plath</title>
+    <desc lang="pt">Moriah deixa Tampa para trás; Kim joga a cautela ao vento e realiza um sonho de vida; Micah abandona sua vida agitada em Los Angeles quando uma garota misteriosa rouba seu coração.</desc>
+    <category lang="pt">Temporada 6 Episódio 1 - Você Manteve as Plantas Vivas</category>
+    <image>https://cdn.mitvstatic.com/programs/br_bem-vindo-a-familia-plath-s06e01_l_m.jpg</image>
+  </programme>
+  <programme start="20261211052200 +0000" stop="20261211062200 +0000" channel="TLCLatinAmerica.us@Brazil">
+    <title lang="pt">Uma Mulher de Peso</title>
+    <desc lang="pt">Com medo de ficar sozinha em Charlotte, Whitney convence Buddy a ir morar com ela. Mas a nova namorada de Buddy ocupa muito seu tempo, e Whitney se sente mais solitária do que nunca.</desc>
+    <category lang="pt">Temporada 8 Episódio 9 - Lábios Volumosos</category>
+    <image>https://cdn.mitvstatic.com/programs/br_uma-mulher-de-peso-s08e09-labios-volumosos_l_m.jpg</image>
   </programme>
 </tv>

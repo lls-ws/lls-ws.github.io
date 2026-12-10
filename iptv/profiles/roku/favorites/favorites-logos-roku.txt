@@ -7,9 +7,9 @@ IPTV-org#Comedy Central Brasil (480p)#https://comcastadvertising.com/wp-content/
 IPTV-org#FailArmy Brazil#https://i.imgur.com/VIpQJxL.png
 IPTV-org#iCarly#https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png
 IPTV-org#Lifetime Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
+IPTV-org#Music Box Brazil (720p)#https://i.imgur.com/CDPCF2X.png
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://i.imgur.com/aiGQtzI.png
 IPTV-org#NCIS#https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png
-IPTV-org#Nickelodeon (Brazil) (480p)#https://i.imgur.com/E84jnP8.png
 IPTV-org#Nickelodeon Classico (720p)#https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png
 IPTV-org#Nickelodeon Teen (720p)#https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png
 IPTV-org#Nickelodeon Toons (720p)#https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png
@@ -25,6 +25,7 @@ IPTV-org#Telecine Fun#https://i.imgur.com/MO2Ynki.png
 IPTV-org#Telecine Premium#https://i.imgur.com/uVFgIr8.png
 IPTV-org#Telecine Touch#https://i.imgur.com/Nky0hRo.png
 IPTV-org#The Pet Collective Brazil (720p)#https://i.imgur.com/yH7n2dF.png
+IPTV-org#TLC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png
 LG#897 Xumo Filmes Grátis#https://image.xumo.com/v1/channels/channel/99992307/400x200.png?type=white_cropped
 LG#900 Dark Matter TV Brazil#https://image.xumo.com/v1/channels/channel/99992147/400x200.png?type=white_cropped
 LG#901 Pluto TV Cine Sucessos#https://images.pluto.tv/channels/5f120e94a5714d00074576a1/logoAlt_1785430166268.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png
