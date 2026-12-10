@@ -7,7 +7,6 @@ IPTV-org#Comedy Central Brasil (480p)#ComedyCentralBrasil.br@SD
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
 IPTV-org#iCarly#iCarly.us@BR
 IPTV-org#Lifetime Latin America Brazil (720p)#LifetimeLatinAmerica.us@Brazil
-IPTV-org#Music Box Brazil (720p)#MusicBoxBrazil.br@SD
 IPTV-org#MyTime Movie Network (Brazil) (720p)#MyTimeMovieNetwork.br@SD
 IPTV-org#NCIS#NCIS.us@BR
 IPTV-org#Nickelodeon Classico (720p)#NickelodeonClassico.us@BR
@@ -25,7 +24,6 @@ IPTV-org#Telecine Fun#TelecineFun.br@SD
 IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
 IPTV-org#The Pet Collective Brazil (720p)#ThePetCollective.us@Brazil
-IPTV-org#TLC Latin America Brazil (720p)#TLCLatinAmerica.us@Brazil
 LG#897 Xumo Filmes Grátis#
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
 LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR
