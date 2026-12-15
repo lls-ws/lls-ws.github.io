@@ -10,10 +10,10 @@ Baixando: WhaleTVPlus...
 Baixando: IPTV-org...
 === 2. Extraindo metadados para temp/ ===
 === 3. Atualizando favorites/favorites-channels.txt ===
-Novos canais adicionados em favorites-channels.txt: 0
+Novos canais adicionados em favorites-channels.txt: 32
 Download e extração concluídos!
 === 1. Detectando novos canais para news-channels.log ===
-Nenhum canal inédito encontrado nesta verificação.
+Adicionados 32 novos canais no topo de /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
 === 2. Atualizando arquivos de favoritos [default] ===
 === 3. Herdando logos de canais semelhantes [default] ===
 Total de logos preenchidos por semelhança: 0
@@ -25,8 +25,7 @@ Arquivos sincronizados [default]:
   184 total
 === 2. Atualizando arquivos de favoritos [roku] ===
 === 3. Herdando logos de canais semelhantes [roku] ===
-  [LOGO HERDADO] Movieark#Romance Channel -> https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png
-Total de logos preenchidos por semelhança: 1
+Total de logos preenchidos por semelhança: 0
 Arquivos sincronizados [roku]:
    66 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-ids-roku.txt
    66 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-logos-roku.txt
@@ -63,5 +62,5 @@ Playlist ordenada com sucesso! (59 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
 Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 43)
 Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (36 total | 22 com EPG | 14 sem EPG)
-EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 936 programas)
-EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1289 programas)
+EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 967 programas)
+EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1256 programas)

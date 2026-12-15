@@ -44,12 +44,14 @@ IPTV-org#Canal Rural (720p)#CanalRural.br@SD
 IPTV-org#Canal Saude#CanalSaude.br@SD
 IPTV-org#Canal Sete (1080p)#CanalSete.br@SD
 IPTV-org#Canal UOL (1080p)#CanalUOL.br@SD
-IPTV-org#Cartoon Network Latin America Brazil#CartoonNetworkLatinAmerica.us@Brazil
+IPTV-org#Cartoon Network Latin America Brazil (720p)#CartoonNetworkLatinAmerica.us@Brazil
+IPTV-org#Cartoonito Latin America Brazil (720p)#CartoonitoLatinAmerica.us@Brazil
 IPTV-org#Catve FM (720p) [Not 24/7]#CatveFM.br@SD
 IPTV-org#Catve Master TV (720p) [Not 24/7]#CatveMasterTV.br@SD
 IPTV-org#Catve2 (720p)#Catve2.br@SD
 IPTV-org#Chroma TV (480p)#ChromaTV.br@SD
 IPTV-org#Cine Terror BR#CineTerror.us@BR
+IPTV-org#Cinemax (Brazil) (720p)#Cinemax.br@SD
 IPTV-org#Cinturao Verde#CinturaoVerde.br@SD
 IPTV-org#Classique TV (360p)#ClassiqueTV.br@SD
 IPTV-org#CNN Brasil (1080p)#CNNBrasil.br@SD
@@ -68,20 +70,27 @@ IPTV-org#Demais TV (720p)#DemaisTV.br@SD
 IPTV-org#Despertar TV (720p)#DespertarTV.br@HD
 IPTV-org#Detetives Medicos#DetetivesMedicos.us@BR
 IPTV-org#Diff'rent Strokes Arnold#DiffrentStrokesArnold.us@Brazil
-IPTV-org#Discovery Kids Latin America Brazil (720p) [Geo-blocked]#DiscoveryKidsLatinAmerica.us@Brazil
-IPTV-org#Discovery World Brazil (720p) [Geo-blocked]#DiscoveryWorld.us@Brazil
+IPTV-org#Discovery Channel Latin America Brazil (720p)#DiscoveryChannelLatinAmerica.us@Brazil
+IPTV-org#Discovery Kids Latin America Brazil (720p)#DiscoveryKidsLatinAmerica.us@Brazil
+IPTV-org#Discovery Science Latin America Brazil (720p)#DiscoveryScienceLatinAmerica.us@Brazil
+IPTV-org#Discovery Theater (720p)#DiscoveryTheater.br@SD
+IPTV-org#Discovery Turbo Latin America Brazil (720p)#DiscoveryTurboLatinAmerica.us@Brazil
+IPTV-org#Discovery World Brazil (720p)#DiscoveryWorld.us@Brazil
 IPTV-org#DumDum (720p)#DumDum.br@SD
 IPTV-org#Elemental Channel (1080p)#ElementalChannel.br@SD
 IPTV-org#ElyTV (360p)#ElyTV.br@SD
 IPTV-org#ESPN (Brazil) (1080p)#ESPN.br@SD
+IPTV-org#ESPN (Brazil) HD (720p)#ESPN.br@HD
 IPTV-org#ESPN 3 (1080p)#ESPN3.br@SD
+IPTV-org#ESPN 3 HD (720p)#ESPN3.br@HD
 IPTV-org#ESPN 4 (1080p)#ESPN4.br@SD
+IPTV-org#ESPN 4 HD (720p)#ESPN4.br@HD
 IPTV-org#EUTV (1080p)#EUTV.br@SD
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
 IPTV-org#Fala Litoral (480p)#FalaLitoral.br@SD
 IPTV-org#FIFA+ Portuguese (720p)#FIFAPlus.uk@Portuguese
 IPTV-org#Filmes Suspense#FilmesSuspense.us@BR
-IPTV-org#Fish TV (1080p)#FishTV.br@SD
+IPTV-org#Fish TV (720p)#FishTV.br@SD
 IPTV-org#Fonte TV#FonteTV.br@SD
 IPTV-org#Fora Tedio TV (720p)#ForaTedioTV.br@SD
 IPTV-org#Futura (720p)#Futura.br@SD
@@ -94,9 +103,18 @@ IPTV-org#Gloob Web [Not 24/7]#GloobWeb.br@SD
 IPTV-org#GNT (1080p)#GNT.br@SD
 IPTV-org#Gospel Cartoon (360p)#GospelCartoon.br@SD
 IPTV-org#Gospel Movie TV (360p)#GospelMovieTV.br@SD
+IPTV-org#HBO (Brazil) HD (720p)#HBO.br@HD
+IPTV-org#HBO 2 (Brazil) (720p)#HBO2.br@SD
+IPTV-org#HBO Family (720p)#HBOFamily.br@SD
+IPTV-org#HBO Mundi (720p)#HBOMundi.br@SD
+IPTV-org#HBO Pop (720p)#HBOPop.br@SD
+IPTV-org#HBO Signature (720p)#HBOSignature.br@SD
+IPTV-org#HBO+ (720p)#HBOPlus.br@SD
+IPTV-org#HGTV Latin America Brazil (720p)#HGTVLatinAmerica.us@Brazil
 IPTV-org#History (Brazil) (720p)#History.br@SD
 IPTV-org#History 2 Latin America Brazil (720p)#History2LatinAmerica.us@Brazil
 IPTV-org#iCarly#iCarly.us@BR
+IPTV-org#Investigation Discovery (Brazil) (720p)#InvestigationDiscovery.br@SD
 IPTV-org#ISTV (Brazil) (720p) [Not 24/7]#ISTV.br@SD
 IPTV-org#J3NEWS TV#J3NEWSTV.br@SD
 IPTV-org#Jornada nas Estrelas: A Nova Geracao#JornadanasEstrelasANovaGeracao.us@BR
@@ -115,7 +133,7 @@ IPTV-org#MacGyver#MacGyver.us@BR
 IPTV-org#MasterChef#MasterChef.us@Brazil
 IPTV-org#MBC Brasil TV#MBCBrasilTV.br@SD
 IPTV-org#MCM Pop#MCMPop.fr@SD
-IPTV-org#MCM Top (France)#MCMTop.fr@SD
+IPTV-org#MCM Top (France) (576p)#MCMTop.fr@SD
 IPTV-org#MKK Web TV (720p) [Not 24/7]#MKKWebTV.br@SD
 IPTV-org#MTV Are you the One?#MTVAreyoutheOne.us@BR
 IPTV-org#MTV Biggest Pop BR (1080p)#MTVBiggestPop.us@BR
@@ -133,13 +151,14 @@ IPTV-org#Music Box Brazil (720p)#MusicBoxBrazil.br@SD
 IPTV-org#MyTime Movie Network (Brazil) (720p)#MyTimeMovieNetwork.br@SD
 IPTV-org#N Sports (1080p)#NSports.br@SD
 IPTV-org#Naruto Brazil#Naruto.us@Brazil
+IPTV-org#NatureTime BR (720p)#NatureTime.ca@BR
 IPTV-org#NCIS#NCIS.us@BR
 IPTV-org#Nick Jr. Club (United States) BR (720p)#NickJrClub.us@BR
 IPTV-org#Nickelodeon (Brazil) (480p)#Nickelodeon.br@SD
 IPTV-org#Nickelodeon Classico (720p)#NickelodeonClassico.us@BR
 IPTV-org#Nickelodeon Teen (720p)#NickelodeonTeen.us@BR
 IPTV-org#Nickelodeon Toons (720p)#NickelodeonToons.us@BR
-IPTV-org#NickOnline Bob Esponja [Not 24/7]#NickOnlineBobEsponja.br@HD
+IPTV-org#NickOnline Bob Esponja (720p) [Not 24/7]#NickOnlineBobEsponja.br@HD
 IPTV-org#NickOnline HD (720p)#NickOnline.br@HD
 IPTV-org#Nova Era TV (1080p) [Not 24/7]#NovaEraTV.br@SD
 IPTV-org#Novo Tempo (720p)#NovoTempo.br@SD
@@ -223,6 +242,7 @@ IPTV-org#Rede NGT (1080p)#RedeNGT.br@SD
 IPTV-org#Rede RC (720p) [Not 24/7]#RedeRC.br@SD
 IPTV-org#Rede Seculo 21 (720p)#RedeSeculo21.br@SD
 IPTV-org#Rede SPTV (360p)#RedeSPTV.br@SD
+IPTV-org#Rede TV! (720p)#RedeTV.br@HD
 IPTV-org#Rede TV! Mais (720p)#RedeTVMais.br@SD
 IPTV-org#Rede TV! SD (720p)#RedeTV.br@SD
 IPTV-org#Rede Vida (720p)#RedeVida.br@SD
@@ -249,6 +269,7 @@ IPTV-org#South Park: Colecao Cartman#SouthParkColecaoCartman.us@BR
 IPTV-org#South Park: Colecao Kenny#SouthParkColecaoKenny.us@BR
 IPTV-org#South Park: Colecao Kyle#SouthParkColecaoKyle.us@BR
 IPTV-org#South Park: Colecao Stan#SouthParkColecaoStan.us@BR
+IPTV-org#Space Brazil (720p)#Space.ar@Brazil
 IPTV-org#SporTV 2 (1080p)#SporTV2.br@SD
 IPTV-org#SporTV 3 (1080p)#SporTV3.br@SD
 IPTV-org#Star Trek#StarTrek.us@BR
@@ -256,6 +277,7 @@ IPTV-org#Studio Universal Latin America Brazil (720p)#StudioUniversalLatinAmeric
 IPTV-org#STZ TV (1080p)#STZTV.br@SD
 IPTV-org#Tastemade Brasil (720p)#TastemadeBrasil.us@Brazil
 IPTV-org#TCM 10 HD (1080p)#TCM10HD.br@SD
+IPTV-org#TCM Latin America Brazil (720p)#TCMLatinAmerica.us@Brazil
 IPTV-org#TELE 6 (1080p)#TELE6.bo@SD
 IPTV-org#Telecine Action (1080p)#TelecineAction.br@SD
 IPTV-org#Telecine Cult#TelecineCult.br@SD
@@ -267,7 +289,9 @@ IPTV-org#The Pet Collective Brazil (720p)#ThePetCollective.us@Brazil
 IPTV-org#TikTok Radio Brasil (1080p)#TikTokRadioBrasil.br@HD
 IPTV-org#Times Brasil (720p)#TimesBrasil.br@SD
 IPTV-org#TLC Latin America Brazil (720p)#TLCLatinAmerica.us@Brazil
-IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]#TNTLatinAmerica.us@Brazil
+IPTV-org#TNT Latin America Brazil (720p)#TNTLatinAmerica.us@Brazil
+IPTV-org#TNT Novelas Brazil (720p)#TNTNovelas.us@Brazil
+IPTV-org#TNT Series Latin America Brazil (720p)#TNTSeriesLatinAmerica.us@Brazil
 IPTV-org#Tokusato#Tokusato.us@Brazil
 IPTV-org#Tooncast Brasil (480p)#TooncastBrasil.br@SD
 IPTV-org#Tooncast Brazil (720p)#Tooncast.us@Brazil
@@ -290,7 +314,6 @@ IPTV-org#TV Brasil (720p)#TVBrasil.br@SD
 IPTV-org#TV Brasil Oeste (720p)#TVBrasilOeste.br@SD
 IPTV-org#TV BRICS Portuguese (1080p)#TVBRICSPortuguese.br@SD
 IPTV-org#TV Brusque (720p)#TVBrusque.br@SD
-IPTV-org#TV CAJUI WEB (720p)#TVCAJUIWEB.br@HD
 IPTV-org#TV Camara (Brazil) (1080p)#TVCamara.br@SD
 IPTV-org#TV Camara 2 (1080p) [Not 24/7]#TVCamara2.br@SD
 IPTV-org#TV Camara Salvador (288p) [Not 24/7]#TVCamaraSalvador.br@SD
@@ -379,6 +402,7 @@ IPTV-org#Unisul TV (720p)#UnisulTV.br@SD
 IPTV-org#UniTV Porto Alegre (480p)#UniTVPortoAlegre.br@SD
 IPTV-org#VEJA+ TV (1080p)#VEJAPlusTV.br@HD
 IPTV-org#VRT Channel (720p)#VRTChannel.br@SD
+IPTV-org#Warner Channel Brazil (720p)#WarnerChannel.us@Brazil
 IPTV-org#WooHoo (720p)#WooHoo.br@SD
 LG#126 Veja+#
 LG#127 Jovem Pan#
