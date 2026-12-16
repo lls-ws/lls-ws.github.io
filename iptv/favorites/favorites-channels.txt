@@ -1815,4 +1815,4 @@ SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 SamsungTVPlus#2685 Cindie Lite Portuguese (BR)
 SamsungTVPlus#2732 Moviesphere (BR)
-WhaleTVPlus#CINDIE
+#WhaleTVPlus#CINDIE
