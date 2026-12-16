@@ -1314,7 +1314,7 @@ IPTV-org#Pluto TV Terror Trash
 #SamsungTVPlus#2640 Grjingo Filmes de Faroeste (BR)
 #SamsungTVPlus#2645 Runtime Ação (BR)
 #SamsungTVPlus#2645 Runtime Ação alt (BR)
-#SamsungTVPlus#2685 Cindie Lite Portuguese (BR)
+SamsungTVPlus#2685 Cindie Lite Portuguese (BR)
 #SamsungTVPlus#2695 MyTime Movie Network (BR)
 #SamsungTVPlus#2695 MyTime Movie Network alt (BR)
 #SamsungTVPlus#2697 Film Plus TV (BR)
@@ -1633,7 +1633,7 @@ IPTV-org#Pluto TV Terror Trash
 #WhaleTVPlus#China Travel
 #WhaleTVPlus#Chrono TV
 #WhaleTVPlus#Cigar TV
-#WhaleTVPlus#CINDIE
+WhaleTVPlus#CINDIE
 #WhaleTVPlus#Cirque Du Soleil
 #WhaleTVPlus#Clic
 #WhaleTVPlus#CNA Originals
@@ -1797,7 +1797,7 @@ LG#919 Runtime Familia
 LG#920 Runtime Comédia
 LG#921 Runtime Ação
 LG#923 Sessao Trash
-LG#924 Cindie TV
+#LG#924 Cindie TV
 LG#940 Sony One Cinema
 Movieark#Ação Total TV
 Movieark#Booh!
