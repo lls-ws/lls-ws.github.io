@@ -1,13 +1,15 @@
-OFF#Sony Channel|Dark Matter TV Brazil|Runtime|CinEspanto|Runtime Crime|Runtime Familia|Runtime Comédia|Runtime Ação|Sessao Trash|Cindie TV
-Premium#Premium
-Sony#Sony Channel|Series Acao
-Sem EPG#Sony One Cinema|Film Plus|Ação Total|Dark Matter|Halloween|Booh!|Medo|Esperança|Vida Real|Cine Familia|Sony One Emoções|TOP MIX
-Clássicos#Clássicos|Classicos|Classic|Classique|Cult|Channel Network
-Terror#Terror|Espanto|Trash
-Suspense#Suspense|Crime|Criminais
-Ficção#Sci-Fi|Ficção|Ficcao|Scifi
-Comédia#Comédia|Comedia|Fun
-Drama#Drama|Emotion|Touch|Inspiração|Inspiracao|Esperanca
-Família#Familia|Família|Family|Aventura
-Ação#Ação|Acao|Action|Luta
-Top#Adrenalina|Cindie|Filmelier|Runtime|Moviesphere|Netmovies|Sucessos
+OFF#AMC Latin America Brazil|History|History 2 Latin America Brazil|Sony Movies
+Telecine#Telecine
+HBO#HBO
+Sony#Sony
+Filmelier#Filmelier
+Adrenalina#Adrenalina
+Film Plus#Film Plus
+Runtime#Runtime|CinEspanto
+Pluto#Pluto|Filmes Suspense
+Premium#Cindie|Moviesphere|Netmovies|Ação Total|Cine Familia|TOP MIX|AMC
+Suspense#Booh!|Medo|Dark Matter|Sessao Trash
+Romance#Romance|Spark|MyTime
+Diversos#A&E|TLC|Lifetime|History|Cartoon|FailArmy|Warner|HGTV
+Discovery#Discovery|Investigation
+Plus#Cinemax|Space|TCM|TNT
