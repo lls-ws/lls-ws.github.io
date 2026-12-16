@@ -1,3 +1,4 @@
+IPTV-org#A&E Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png
 IPTV-org#AMC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
 IPTV-org#Animal Planet (Brazil) HD (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png
 IPTV-org#AXN (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
@@ -20,9 +21,7 @@ IPTV-org#History 2 Latin America Brazil (720p)#https://upload.wikimedia.org/wiki
 IPTV-org#Investigation Discovery (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png
 IPTV-org#L!ke (1080p)#https://i.imgur.com/chHsCzB.png
 IPTV-org#Lifetime Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
-IPTV-org#Loading (720p)#https://i.imgur.com/R0aflu1.png
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://i.imgur.com/aiGQtzI.png
-IPTV-org#Retro Cartoon (720p)#https://i.imgur.com/hIlEfhl.png
 IPTV-org#Sony Channel (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png
 IPTV-org#Sony Movies (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png
 IPTV-org#Space Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
@@ -34,7 +33,6 @@ IPTV-org#Telecine Premium#https://i.imgur.com/uVFgIr8.png
 IPTV-org#Telecine Touch#https://i.imgur.com/Nky0hRo.png
 IPTV-org#TLC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png
 IPTV-org#TNT Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
-IPTV-org#Urban Docs (720p)#https://i.imgur.com/hOSHO1T.png
 IPTV-org#Warner Channel Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png
 LG#161 Sony One Emoções#http://img.platform.wurl.dev/channel/1422/lg/01620a/LG-Logo-PNG-100x100_v2.png
 LG#900 Dark Matter TV Brazil#https://image.xumo.com/v1/channels/channel/99992147/400x200.png?type=white_cropped
@@ -64,8 +62,3 @@ SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#https://i.imgur.com/
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png
 SamsungTVPlus#2732 Moviesphere (BR)#https://static.wikia.nocookie.net/logopedia/images/3/3f/MovieSphere_2022_logo.svg/revision/latest/scale-to-width-down/200?cb=20250814091532
 TCL#1088 Watch Mojo (BR)#
-TCL#2125 Free TV Crime (BR)#
-WhaleTVPlus#Filmzie#
-WhaleTVPlus#FreeTV Crime#
-WhaleTVPlus#FreeTV Drama#
-WhaleTVPlus#Movie Mania#

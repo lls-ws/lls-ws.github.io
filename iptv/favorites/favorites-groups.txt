@@ -1,6 +1,7 @@
+IPTV-org#A&E Latin America Brazil (720p)#Diversos
 IPTV-org#AMC Latin America Brazil (720p)#OFF
-IPTV-org#Animal Planet (Brazil) HD (720p)#NOGROUP
-IPTV-org#AXN (Brazil) (720p)#NOGROUP
+IPTV-org#Animal Planet (Brazil) HD (720p)#Diversos
+IPTV-org#AXN (Brazil) (720p)#Diversos
 IPTV-org#Cinemax (Brazil) (720p)#Plus
 IPTV-org#Discovery Channel Latin America Brazil (720p)#Discovery
 IPTV-org#Discovery Science Latin America Brazil (720p)#Discovery
@@ -20,9 +21,7 @@ IPTV-org#History 2 Latin America Brazil (720p)#OFF
 IPTV-org#Investigation Discovery (Brazil) (720p)#Discovery
 IPTV-org#L!ke (1080p)#NOGROUP
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
-IPTV-org#Loading (720p)#NOGROUP
 IPTV-org#MyTime Movie Network (Brazil) (720p)#Romance
-IPTV-org#Retro Cartoon (720p)#Diversos
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Sony Movies (Brazil) (720p)#OFF
 IPTV-org#Space Brazil (720p)#Plus
@@ -34,7 +33,6 @@ IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
 IPTV-org#TLC Latin America Brazil (720p)#Diversos
 IPTV-org#TNT Latin America Brazil (720p)#Plus
-IPTV-org#Urban Docs (720p)#NOGROUP
 IPTV-org#Warner Channel Brazil (720p)#Diversos
 LG#161 Sony One Emoções#Sony
 LG#900 Dark Matter TV Brazil#Suspense
@@ -63,9 +61,4 @@ Redeitv#TOP MIX TV CANAL 4 FILMES#Premium
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2732 Moviesphere (BR)#Premium
-TCL#1088 Watch Mojo (BR)#NOGROUP
-TCL#2125 Free TV Crime (BR)#NOGROUP
-WhaleTVPlus#Filmzie#NOGROUP
-WhaleTVPlus#FreeTV Crime#NOGROUP
-WhaleTVPlus#FreeTV Drama#NOGROUP
-WhaleTVPlus#Movie Mania#NOGROUP
+TCL#1088 Watch Mojo (BR)#Diversos

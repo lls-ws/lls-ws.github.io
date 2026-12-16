@@ -1,6 +1,5 @@
 #IPTV-org#+MaisUm (720p)
 #IPTV-org#1001 Noites (480p)
-IPTV-org#A&E Latin America Brazil (720p)
 #IPTV-org#Adesso TV (720p)
 #IPTV-org#Adrenalina Pura TV Brazil
 #IPTV-org#AgroBrasil TV (720p) [Not 24/7]
@@ -126,6 +125,7 @@ IPTV-org#A&E Latin America Brazil (720p)
 #IPTV-org#Laboral TV (360p)
 #IPTV-org#Lamore Rock Show WebTV (720p)
 #IPTV-org#Lider TV (Brazil) (720p)
+#IPTV-org#Loading (720p)
 #IPTV-org#MacGyver
 #IPTV-org#MacGyver (United States)
 #IPTV-org#MasterChef
@@ -265,6 +265,7 @@ IPTV-org#A&E Latin America Brazil (720p)
 #IPTV-org#Rede Vida (720p)
 #IPTV-org#RedeTV! Parana
 #IPTV-org#RedeTV! Parana (1080p)
+#IPTV-org#Retro Cartoon (720p)
 #IPTV-org#RIT TV (1080p)
 #IPTV-org#Santa Cecilia TV (1080p)
 #IPTV-org#SBT Cuiaba (818p)
@@ -417,6 +418,7 @@ IPTV-org#A&E Latin America Brazil (720p)
 #IPTV-org#UMA TV
 #IPTV-org#Unisul TV (720p)
 #IPTV-org#UniTV Porto Alegre (480p)
+#IPTV-org#Urban Docs (720p)
 #IPTV-org#Urban Kids (720p)
 #IPTV-org#VEJA+ TV (1080p)
 #IPTV-org#VRT Channel (720p)
@@ -1568,6 +1570,7 @@ IPTV-org#A&E Latin America Brazil (720p)
 #TCL#1535 Stingray Music Hot Country
 #TCL#1569 Adrenalina Pura TV (BR)
 #TCL#157 Malhacao Fast (BR)
+#TCL#2125 Free TV Crime (BR)
 #TCL#2127 Pluto TV Rockie Blue (BR)
 #TCL#2175 Filmelier TV Esperança (BR)
 #TCL#2280 Filmelier TV Vida Real (BR)
@@ -1655,8 +1658,11 @@ IPTV-org#A&E Latin America Brazil (720p)
 #WhaleTVPlus#FailArmy
 #WhaleTVPlus#Feliz7Play
 #WhaleTVPlus#FIFA+
+#WhaleTVPlus#Filmzie
 #WhaleTVPlus#Food ON
 #WhaleTVPlus#France 24
+#WhaleTVPlus#FreeTV Crime
+#WhaleTVPlus#FreeTV Drama
 #WhaleTVPlus#FUEL TV
 #WhaleTVPlus#Global Biz
 #WhaleTVPlus#Goal TV
@@ -1675,6 +1681,7 @@ IPTV-org#A&E Latin America Brazil (720p)
 #WhaleTVPlus#Legacy
 #WhaleTVPlus#Loupe Art
 #WhaleTVPlus#Motorvision
+#WhaleTVPlus#Movie Mania
 #WhaleTVPlus#Movie Music
 #WhaleTVPlus#Mundo Series
 #WhaleTVPlus#NEGOCIOS TV
@@ -1745,6 +1752,7 @@ IPTV-org#A&E Latin America Brazil (720p)
 #WhaleTVPlus#World Poker Tour
 #WhaleTVPlus#Xtrem Sports
 #WhaleTVPlus#ZenLife
+IPTV-org#A&E Latin America Brazil (720p)
 IPTV-org#AMC Latin America Brazil (720p)
 IPTV-org#Animal Planet (Brazil) HD (720p)
 IPTV-org#AXN (Brazil) (720p)
@@ -1767,9 +1775,7 @@ IPTV-org#History 2 Latin America Brazil (720p)
 IPTV-org#Investigation Discovery (Brazil) (720p)
 IPTV-org#L!ke (1080p)
 IPTV-org#Lifetime Latin America Brazil (720p)
-#IPTV-org#Loading (720p)
 IPTV-org#MyTime Movie Network (Brazil) (720p)
-#IPTV-org#Retro Cartoon (720p)
 IPTV-org#Sony Channel (Brazil) (720p)
 IPTV-org#Sony Movies (Brazil) (720p)
 IPTV-org#Space Brazil (720p)
@@ -1781,7 +1787,6 @@ IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
 IPTV-org#TLC Latin America Brazil (720p)
 IPTV-org#TNT Latin America Brazil (720p)
-#IPTV-org#Urban Docs (720p)
 IPTV-org#Warner Channel Brazil (720p)
 LG#161 Sony One Emoções
 LG#900 Dark Matter TV Brazil
@@ -1811,8 +1816,3 @@ SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 SamsungTVPlus#2732 Moviesphere (BR)
 TCL#1088 Watch Mojo (BR)
-#TCL#2125 Free TV Crime (BR)
-#WhaleTVPlus#Filmzie
-#WhaleTVPlus#FreeTV Crime
-#WhaleTVPlus#FreeTV Drama
-#WhaleTVPlus#Movie Mania

@@ -1,3 +1,4 @@
+IPTV-org#A&E Latin America Brazil (720p)#AELatinAmerica.us@Brazil
 IPTV-org#AMC Latin America Brazil (720p)#AMCLatinAmerica.us@Brazil
 IPTV-org#Animal Planet (Brazil) HD (720p)#AnimalPlanet.br@HD
 IPTV-org#AXN (Brazil) (720p)#AXN.br@SD
@@ -20,9 +21,7 @@ IPTV-org#History 2 Latin America Brazil (720p)#History2LatinAmerica.us@Brazil
 IPTV-org#Investigation Discovery (Brazil) (720p)#InvestigationDiscovery.br@SD
 IPTV-org#L!ke (1080p)#Lke.br@SD
 IPTV-org#Lifetime Latin America Brazil (720p)#LifetimeLatinAmerica.us@Brazil
-IPTV-org#Loading (720p)#Loading.br@SD
 IPTV-org#MyTime Movie Network (Brazil) (720p)#MyTimeMovieNetwork.br@SD
-IPTV-org#Retro Cartoon (720p)#RetroCartoon.br@SD
 IPTV-org#Sony Channel (Brazil) (720p)#SonyChannel.br@SD
 IPTV-org#Sony Movies (Brazil) (720p)#SonyMovies.br@SD
 IPTV-org#Space Brazil (720p)#Space.ar@Brazil
@@ -34,7 +33,6 @@ IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
 IPTV-org#TLC Latin America Brazil (720p)#TLCLatinAmerica.us@Brazil
 IPTV-org#TNT Latin America Brazil (720p)#TNTLatinAmerica.us@Brazil
-IPTV-org#Urban Docs (720p)#UrbanDocs.br@SD
 IPTV-org#Warner Channel Brazil (720p)#WarnerChannel.us@Brazil
 LG#161 Sony One Emoções#SonyOneEmocoes.br@BR
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
@@ -64,8 +62,3 @@ SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#AdrenalinaPuraTV.us@
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#
 SamsungTVPlus#2732 Moviesphere (BR)#MovieSphere.us@BR
 TCL#1088 Watch Mojo (BR)#
-TCL#2125 Free TV Crime (BR)#
-WhaleTVPlus#Filmzie#filmzie
-WhaleTVPlus#FreeTV Crime#freetvcrime
-WhaleTVPlus#FreeTV Drama#freetvdrama_br
-WhaleTVPlus#Movie Mania#moviemania_en
