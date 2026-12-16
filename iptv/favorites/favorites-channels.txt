@@ -724,7 +724,7 @@ Movieark#Filmelier TV Paixão
 #Movieark#Record News
 #Movieark#Red Bull TV
 #Movieark#Rede Vida
-#Movieark#Romance Channel
+Movieark#Romance Channel
 #Movieark#Rookie Blue
 #Movieark#Runtime Ação
 #Movieark#Runtime Comédia
