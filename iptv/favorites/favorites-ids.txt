@@ -8,6 +8,8 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#DiscoveryScienceLatinAmer
 IPTV-org#Discovery Theater (720p)#DiscoveryTheater.br@SD
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#DiscoveryTurboLatinAmerica.us@Brazil
 IPTV-org#Discovery World Brazil (720p)#DiscoveryWorld.us@Brazil
+IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
+IPTV-org#Filmes Suspense#FilmesSuspense.us@BR
 IPTV-org#HBO (Brazil) HD (720p)#HBO.br@HD
 IPTV-org#HBO 2 (Brazil) (720p)#HBO2.br@SD
 IPTV-org#HBO Family (720p)#HBOFamily.br@SD
@@ -22,6 +24,23 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#InvestigationDiscovery.br@SD
 IPTV-org#L!ke (1080p)#Lke.br@SD
 IPTV-org#Lifetime Latin America Brazil (720p)#LifetimeLatinAmerica.us@Brazil
 IPTV-org#MyTime Movie Network (Brazil) (720p)#MyTimeMovieNetwork.br@SD
+IPTV-org#Pluto TV Aliens#PlutoTVAliens.us@BR
+IPTV-org#Pluto TV Bang Bang#PlutoTVBangBang.us@BR
+IPTV-org#Pluto TV Cine Classicos#PlutoTVCineClassicos.us@BR
+IPTV-org#Pluto TV Cine Comedia Romantica#PlutoTVCineComediaRomantica.us@BR
+IPTV-org#Pluto TV Cine Crime#PlutoTVCineCrime.us@BR
+IPTV-org#Pluto TV Cine Drama#PlutoTVCineDrama.us@BR
+IPTV-org#Pluto TV Cine Familia#PlutoTVCineFamilia.us@BR
+IPTV-org#Pluto TV Cine Inspiracao#PlutoTVCineInspiracao.us@BR
+IPTV-org#Pluto TV Cine Romance#PlutoTVCineRomance.us@BR
+IPTV-org#Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR
+IPTV-org#Pluto TV Desenhos Classicos#PlutoTVDesenhosClassicos.us@BR
+IPTV-org#Pluto TV Ficcao Cientifica#PlutoTVFiccaoCientifica.us@BR
+IPTV-org#Pluto TV Filmes Acao#PlutoTVFilmesAcao.us@BR
+IPTV-org#Pluto TV Filmes Aventura#PlutoTVFilmesAventura.us@BR
+IPTV-org#Pluto TV Filmes de Luta#PlutoTVFilmesdeLuta.us@BR
+IPTV-org#Pluto TV Filmes Nacionais#PlutoTVFilmesNacionais.us@BR
+IPTV-org#Pluto TV Terror Trash#PlutoTVTerrorTrash.us@BR
 IPTV-org#Sony Channel (Brazil) (720p)#SonyChannel.br@SD
 IPTV-org#Sony Movies (Brazil) (720p)#SonyMovies.br@SD
 IPTV-org#Space Brazil (720p)#Space.ar@Brazil
@@ -43,7 +62,6 @@ LG#919 Runtime Familia#RuntimeFamilia.br@BR
 LG#920 Runtime Comédia#RuntimeComedia.br@BR
 LG#921 Runtime Ação#RuntimeAcao.br@BR
 LG#923 Sessao Trash#SessaoTrash.br@BR
-LG#924 Cindie TV#CindieTV.br@BR
 LG#940 Sony One Cinema#SonyOneCinema.br@BR
 Movieark#Ação Total TV#
 Movieark#Booh!#
@@ -60,5 +78,6 @@ Movieark#Netmovies#PlutoTVNetmovies.us@BR
 Redeitv#TOP MIX TV CANAL 4 FILMES#
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#AdrenalinaPuraTV.us@Brazil
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#
+SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#
 SamsungTVPlus#2732 Moviesphere (BR)#MovieSphere.us@BR
-TCL#1088 Watch Mojo (BR)#
+WhaleTVPlus#CINDIE#cindie

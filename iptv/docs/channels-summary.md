@@ -9,20 +9,20 @@
 
 | Descrição | Total |
 | :-- | --: |
-| **Total de canais:** | **60** canais |
-| **Total com EPG** | **22** canais |
-| **Total sem EPG** | **38** canais |
+| **Total de canais:** | **79** canais |
+| **Total com EPG** | **34** canais |
+| **Total sem EPG** | **45** canais |
 
 ---
 #### Nota:
-* **60 canais de Filmes**
+* **79 canais de Filmes**
 * **0 canais de Séries**
 ---
 
-## Lista dos 38 Canais sem EPG
+## Lista dos 45 Canais sem EPG
 
 
-### IPTV-org (22 canais)
+### IPTV-org (28 canais)
 * Animal Planet
 * AXN
 * Cinemax
@@ -31,6 +31,8 @@
 * Discovery Theater
 * Discovery Turbo
 * Discovery World
+* FailArmy
+* Filmes Suspense
 * HBO
 * HBO 2
 * HBO Family
@@ -41,6 +43,10 @@
 * HGTV
 * Investigation Discovery
 * L!ke
+* Pluto Aliens
+* Pluto Bang Bang
+* Pluto Desenhos Classicos
+* Pluto Nacionais
 * Space
 * TCM
 * TNT
@@ -66,8 +72,9 @@
 ### Redeitv (1 canal)
 * Top Mix
 
-### SamsungTVPlus (1 canal)
+### SamsungTVPlus (2 canais)
 * `2670` Adrenalina Pura Halloween
+* `2685` Cindie Lite
 
-### TCL (1 canal)
-* `1088` Watch Mojo
+### WhaleTVPlus (1 canal)
+* Cindie

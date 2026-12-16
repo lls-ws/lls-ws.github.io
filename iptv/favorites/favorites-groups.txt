@@ -8,6 +8,8 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#Discovery
 IPTV-org#Discovery Theater (720p)#Discovery
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#Discovery
 IPTV-org#Discovery World Brazil (720p)#Discovery
+IPTV-org#FailArmy Brazil#Diversos
+IPTV-org#Filmes Suspense#Pluto
 IPTV-org#HBO (Brazil) HD (720p)#HBO
 IPTV-org#HBO 2 (Brazil) (720p)#HBO
 IPTV-org#HBO Family (720p)#HBO
@@ -19,9 +21,26 @@ IPTV-org#HGTV Latin America Brazil (720p)#Diversos
 IPTV-org#History (Brazil) (720p)#OFF
 IPTV-org#History 2 Latin America Brazil (720p)#OFF
 IPTV-org#Investigation Discovery (Brazil) (720p)#Discovery
-IPTV-org#L!ke (1080p)#NOGROUP
+IPTV-org#L!ke (1080p)#Diversos
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
 IPTV-org#MyTime Movie Network (Brazil) (720p)#Romance
+IPTV-org#Pluto TV Aliens#Pluto
+IPTV-org#Pluto TV Bang Bang#Pluto
+IPTV-org#Pluto TV Cine Classicos#Pluto
+IPTV-org#Pluto TV Cine Comedia Romantica#Pluto
+IPTV-org#Pluto TV Cine Crime#Pluto
+IPTV-org#Pluto TV Cine Drama#Pluto
+IPTV-org#Pluto TV Cine Familia#Pluto
+IPTV-org#Pluto TV Cine Inspiracao#Pluto
+IPTV-org#Pluto TV Cine Romance#Pluto
+IPTV-org#Pluto TV Cine Sucessos#Pluto
+IPTV-org#Pluto TV Desenhos Classicos#Pluto
+IPTV-org#Pluto TV Ficcao Cientifica#Pluto
+IPTV-org#Pluto TV Filmes Acao#Pluto
+IPTV-org#Pluto TV Filmes Aventura#Pluto
+IPTV-org#Pluto TV Filmes de Luta#Pluto
+IPTV-org#Pluto TV Filmes Nacionais#Pluto
+IPTV-org#Pluto TV Terror Trash#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Sony Movies (Brazil) (720p)#OFF
 IPTV-org#Space Brazil (720p)#Plus
@@ -43,7 +62,6 @@ LG#919 Runtime Familia#Runtime
 LG#920 Runtime Comédia#Runtime
 LG#921 Runtime Ação#Runtime
 LG#923 Sessao Trash#Suspense
-LG#924 Cindie TV#Premium
 LG#940 Sony One Cinema#Sony
 Movieark#Ação Total TV#Premium
 Movieark#Booh!#Suspense
@@ -60,5 +78,6 @@ Movieark#Netmovies#Premium
 Redeitv#TOP MIX TV CANAL 4 FILMES#Premium
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
+SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#Premium
 SamsungTVPlus#2732 Moviesphere (BR)#Premium
-TCL#1088 Watch Mojo (BR)#Diversos
+WhaleTVPlus#CINDIE#Premium

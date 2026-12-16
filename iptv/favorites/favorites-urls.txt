@@ -8,6 +8,8 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#https://streaming.sattvgo
 IPTV-org#Discovery Theater (720p)#https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
 IPTV-org#Discovery World Brazil (720p)#https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
+IPTV-org#FailArmy Brazil#https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
+IPTV-org#Filmes Suspense#https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 IPTV-org#HBO (Brazil) HD (720p)#https://streaming.sattvgo.com.br/HBO/playlist.m3u8
 IPTV-org#HBO 2 (Brazil) (720p)#https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
 IPTV-org#HBO Family (720p)#https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
@@ -22,6 +24,23 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#https://streaming.sattvgo.com.b
 IPTV-org#L!ke (1080p)#https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 IPTV-org#Lifetime Latin America Brazil (720p)#http://170.83.16.50/LIFETIME/index.m3u8
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+IPTV-org#Pluto TV Aliens#https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8
+IPTV-org#Pluto TV Bang Bang#https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
+IPTV-org#Pluto TV Cine Classicos#https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+IPTV-org#Pluto TV Cine Comedia Romantica#https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
+IPTV-org#Pluto TV Cine Crime#https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+IPTV-org#Pluto TV Cine Drama#https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+IPTV-org#Pluto TV Cine Familia#https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
+IPTV-org#Pluto TV Cine Inspiracao#https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
+IPTV-org#Pluto TV Cine Romance#https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
+IPTV-org#Pluto TV Cine Sucessos#https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
+IPTV-org#Pluto TV Desenhos Classicos#https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
+IPTV-org#Pluto TV Ficcao Cientifica#https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+IPTV-org#Pluto TV Filmes Acao#https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+IPTV-org#Pluto TV Filmes Aventura#https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
+IPTV-org#Pluto TV Filmes de Luta#https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
+IPTV-org#Pluto TV Filmes Nacionais#https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
+IPTV-org#Pluto TV Terror Trash#https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 IPTV-org#Sony Channel (Brazil) (720p)#http://170.83.16.50/SONY_CHANNEL/index.m3u8
 IPTV-org#Sony Movies (Brazil) (720p)#http://45.177.114.115/SONY_MOVIES/index.m3u8
 IPTV-org#Space Brazil (720p)#https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
@@ -43,7 +62,6 @@ LG#919 Runtime Familia#https://stream.ads.ottera.tv/playlist.m3u8?network_id=118
 LG#920 Runtime Comédia#https://stream.ads.ottera.tv/playlist.m3u8?network_id=13230&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_br&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 LG#921 Runtime Ação#https://stream.ads.ottera.tv/playlist.m3u8?network_id=13876&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_br&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 LG#923 Sessao Trash#https://amg00711-amg00711c11-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00711-amg00711c11-amgplt0026/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&channel_name=REPLACE_ME&coppa=0&network_name=REPLACE_ME
-LG#924 Cindie TV#https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=cindietv&channel_id=newid_rt077&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=d3f60e44-cb709537-6a6b3eaf-d9186bf8&live_type=retransmission&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.deviceModelNumber=[WEBOS_VERSION]
 LG#940 Sony One Cinema#https://030a58d4abe245219e65752f7f51ad25.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-br_SonyOneCinema/playlist.m3u8
 Movieark#Ação Total TV#https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa01e9e90f4e11dd3dee/bunnycontent_main.m3u8
 Movieark#Booh!#https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ae48d90078af4f5e960904810501e546/playlist.m3u8
@@ -60,5 +78,6 @@ Movieark#Netmovies#https://ffalconnow.api.leiniao.com/media-channel-api/ffalcon/
 Redeitv#TOP MIX TV CANAL 4 FILMES#https://video01.logicahost.com.br/topmixtvfilmes/topmixtvfilmes/playlist.m3u8
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/playlist.m3u8
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#https://amg00740-sofa-amg00740c15-tcl-us-8747.playouts.now.amagi.tv/playlist.m3u8
+SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 SamsungTVPlus#2732 Moviesphere (BR)#https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-moviespherebrazil-samsungbr/playlist.m3u8
-TCL#1088 Watch Mojo (BR)#https://watchmojo-1-br.tcl.wurl.tv/playlist.m3u8
+WhaleTVPlus#CINDIE#https://d3odceb9yi9vvo.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/ZEASN-MuxIP-CINDIELite/387.m3u8?ads.tag_id=138602&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.ic=IAB1&ads.url=&ads.channel_name=CINDIE&ads.wtv_channel_id=0532&ads.content_id=&ads.content_genre=Movies+and+Series&ads.content_title=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.language=&ads.dur=&ads.rating=12%2B&ads.content_producer_name=MuxIP_DigitalMediaDistribution_Cindie&ads.content_categories=IAB1-5%2CIAB19-29%2CIAB1-7&ads.content_custom_1_param=MuxIP&ads.content_custom_2_param=M%2CF&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tv_language=&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.device_model=&ads.tv_model=&ads.gdpr=0&ads.gdpr_consent=&ads.ua=&ads.ip=&ads.dnt=0&ads.lmt=&ads.coppa=0&ads.us_privacy=1YNN&ads.min_dur=5&ads.max_dur=30&ads.sid=df734d68-aa68-4834-a42c-3941ce45f76a&ads.h=&ads.w=&ads.content_livestream=&ads.placement=1&ads.ap=1&ads.mute=0&ads.skip=0
