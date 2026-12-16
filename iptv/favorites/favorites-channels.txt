@@ -181,7 +181,7 @@
 #IPTV-org#Pluto TV Anime Acao
 #IPTV-org#Pluto TV Anime BR
 #IPTV-org#Pluto TV Canal UOL (720p)
-#IPTV-org#Pluto TV Cine Comedia (United States) BR
+IPTV-org#Pluto TV Cine Comedia (United States) BR
 #IPTV-org#Pluto TV Cozinha
 #IPTV-org#Pluto TV Esportes
 #IPTV-org#Pluto TV Historia (United States)
@@ -278,7 +278,7 @@
 #IPTV-org#TELE 6 (1080p)
 #IPTV-org#TELE 6 (720p)
 #IPTV-org#Terra Viva (720p)
-#IPTV-org#The Pet Collective Brazil (720p)
+IPTV-org#The Pet Collective Brazil (720p)
 #IPTV-org#TikTok Radio Brasil (1080p)
 #IPTV-org#Times Brasil (720p)
 #IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]
