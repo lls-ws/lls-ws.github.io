@@ -2,20 +2,20 @@
 
 # Fontes M3U [apsattv](https://www.apsattv.com) | [iptv-org](https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md)
 
-Total: 73 canais
+Total: 71 canais
 
 ### Provedores M3U Utilizados
 
-* **LG Channels (20 Canais)**
+* **LG Channels (11 Canais)**
   * [brlg.m3u](https://www.apsattv.com/brlg.m3u)
 
-* **IPTV-org (37 Canais)**
+* **IPTV-org (38 Canais)**
   * [br.m3u](https://iptv-org.github.io/iptv/countries/br.m3u)
 
 * **Movieark (12 Canais)**
   * [moviearkbr.m3u](https://www.apsattv.com/moviearkbr.m3u)
 
-* **Whale TV Plus (0 Canais)**
+* **Whale TV Plus (4 Canais)**
   * [whaletvplus_br.m3u](https://www.apsattv.com/whaletvplus_br.m3u)
 
 * **Olhosnatv (0 Canais)**
@@ -27,7 +27,7 @@ Total: 73 canais
 * **Redeitv (1 Canal)**
   * [redeitv.m3u](https://www.apsattv.com/redeitv.m3u)
 
-* **TCL TV (0 Canais)**
+* **TCL TV (2 Canais)**
   * [tclbr.m3u](https://www.apsattv.com/tclbr.m3u)
 
 * **Soul TV (0 Canais)**

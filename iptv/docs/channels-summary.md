@@ -9,20 +9,22 @@
 
 | Descrição | Total |
 | :-- | --: |
-| **Total de canais:** | **63** canais |
-| **Total com EPG** | **28** canais |
-| **Total sem EPG** | **35** canais |
+| **Total de canais:** | **67** canais |
+| **Total com EPG** | **21** canais |
+| **Total sem EPG** | **46** canais |
 
 ---
 #### Nota:
-* **63 canais de Filmes**
+* **67 canais de Filmes**
 * **0 canais de Séries**
 ---
 
-## Lista dos 35 Canais sem EPG
+## Lista dos 46 Canais sem EPG
 
 
-### IPTV-org (21 canais)
+### IPTV-org (25 canais)
+* Animal Planet
+* AXN
 * Cinemax
 * Discovery Channel
 * Discovery Science
@@ -38,14 +40,17 @@
 * HBO+
 * HGTV
 * Investigation Discovery
-* Sony Movies
+* L!ke
+* Loading
+* Retro Cartoon
 * Space
-* Studio Universal
 * TCM
 * TNT
+* Urban Docs
 * Warner Channel
 
-### LG (2 canais)
+### LG (3 canais)
+* `900` Dark Matter
 * `940` Sony One Cinema
 * `161` Sony One Emoções
 
@@ -66,3 +71,13 @@
 
 ### SamsungTVPlus (1 canal)
 * `2670` Adrenalina Pura Halloween
+
+### TCL (2 canais)
+* `2125` Free Crime
+* `1088` Watch Mojo
+
+### WhaleTVPlus (4 canais)
+* Filmzie
+* Freetv Crime
+* Freetv Drama
+* Movie Mania

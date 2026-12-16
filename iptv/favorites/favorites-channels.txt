@@ -8,9 +8,7 @@
 #IPTV-org#AgroMais (720p)
 #IPTV-org#Alpha Channel (720p)
 #IPTV-org#Amazon Sat (1080p)
-IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#Angel TV Portuguese (720p)
-IPTV-org#Animal Planet (Brazil) HD (720p)
 #IPTV-org#Araruna TV
 #IPTV-org#Araruna TV (614p)
 #IPTV-org#Aratu On (1080p)
@@ -18,7 +16,6 @@ IPTV-org#Animal Planet (Brazil) HD (720p)
 #IPTV-org#Auge TV (720p)
 #IPTV-org#Avatar: A lenda de Aang
 #IPTV-org#AWTV (1080p) [Geo-blocked]
-IPTV-org#AXN (Brazil) (720p)
 #IPTV-org#BabyFirst Brazil
 #IPTV-org#Band (720p)
 #IPTV-org#Band Sports (1080p)
@@ -126,11 +123,9 @@ IPTV-org#AXN (Brazil) (720p)
 #IPTV-org#KpopTV Play (576p)
 #IPTV-org#KpopTV Play (720p)
 #IPTV-org#Kuriakos Kids (1080p)
-IPTV-org#L!ke (1080p)
 #IPTV-org#Laboral TV (360p)
 #IPTV-org#Lamore Rock Show WebTV (720p)
 #IPTV-org#Lider TV (Brazil) (720p)
-IPTV-org#Loading (720p)
 #IPTV-org#MacGyver
 #IPTV-org#MacGyver (United States)
 #IPTV-org#MasterChef
@@ -193,8 +188,10 @@ IPTV-org#Loading (720p)
 #IPTV-org#Pluto TV Cine Classicos
 #IPTV-org#Pluto TV Cine Comedia (United States) BR
 #IPTV-org#Pluto TV Cine Comedia Romantica
+#IPTV-org#Pluto TV Cine Crime
 #IPTV-org#Pluto TV Cine Drama
 #IPTV-org#Pluto TV Cine Familia
+#IPTV-org#Pluto TV Cine Inspiracao
 #IPTV-org#Pluto TV Cine Romance
 #IPTV-org#Pluto TV Cine Sucessos
 #IPTV-org#Pluto TV Cozinha
@@ -202,6 +199,8 @@ IPTV-org#Loading (720p)
 #IPTV-org#Pluto TV Esportes
 #IPTV-org#Pluto TV Ficcao Cientifica
 #IPTV-org#Pluto TV Filmes Acao
+#IPTV-org#Pluto TV Filmes Aventura
+#IPTV-org#Pluto TV Filmes de Luta
 #IPTV-org#Pluto TV Filmes Nacionais
 #IPTV-org#Pluto TV Historia (United States)
 #IPTV-org#Pluto TV Investigacao
@@ -227,6 +226,7 @@ IPTV-org#Loading (720p)
 #IPTV-org#Pluto TV Series Novelescas
 #IPTV-org#Pluto TV Series Sci-Fi
 #IPTV-org#Pluto TV Shows por Stingray (720p)
+#IPTV-org#Pluto TV Terror Trash
 #IPTV-org#Pluto TV Turbo
 #IPTV-org#Pluto TV Viagens
 #IPTV-org#Pluto TV Vida Real
@@ -265,7 +265,6 @@ IPTV-org#Loading (720p)
 #IPTV-org#Rede Vida (720p)
 #IPTV-org#RedeTV! Parana
 #IPTV-org#RedeTV! Parana (1080p)
-IPTV-org#Retro Cartoon (720p)
 #IPTV-org#RIT TV (1080p)
 #IPTV-org#Santa Cecilia TV (1080p)
 #IPTV-org#SBT Cuiaba (818p)
@@ -290,6 +289,7 @@ IPTV-org#Retro Cartoon (720p)
 #IPTV-org#SporTV 2 (1080p)
 #IPTV-org#SporTV 3 (1080p)
 #IPTV-org#Star Trek
+#IPTV-org#Studio Universal Latin America Brazil (720p)
 #IPTV-org#STZ TV (1080p)
 #IPTV-org#Tastemade Brasil (720p)
 #IPTV-org#TCM 10 HD (1080p)
@@ -417,7 +417,6 @@ IPTV-org#Retro Cartoon (720p)
 #IPTV-org#UMA TV
 #IPTV-org#Unisul TV (720p)
 #IPTV-org#UniTV Porto Alegre (480p)
-IPTV-org#Urban Docs (720p)
 #IPTV-org#Urban Kids (720p)
 #IPTV-org#VEJA+ TV (1080p)
 #IPTV-org#VRT Channel (720p)
@@ -620,10 +619,19 @@ IPTV-org#Urban Docs (720p)
 #LG#897 Xumo Filmes Grátis
 #LG#898 NEW KMOVIES
 #LG#899 American Classics
+#LG#901 Pluto TV Cine Sucessos
+#LG#902 Pluto TV Filmes Ação
+#LG#903 Pluto TV Cine Comédia
+#LG#904 Pluto TV Cine Drama
+#LG#905 Pluto TV Cine Terror
+#LG#906 Filmes Suspense
 #LG#907 Pluto TV Filmes Nacionais
+#LG#908 Pluto TV Cine Clássicos
 #LG#909 Pluto TV Cine Romance
 #LG#910 Spark TV Luz E Amor
 #LG#911 Pluto TV Cine Comédia Romântica
+#LG#912 Pluto TV Ficção Científica
+#LG#913 Pluto TV Cine Família
 #LG#918 Runtime Romance
 #LG#925 Filmelier TV Vida Real
 #LG#926 Filmelier TV Esperança
@@ -1527,7 +1535,6 @@ IPTV-org#Urban Docs (720p)
 #TCL#10775 Sabor Arte 2 (BR)
 #TCL#1082 Stingray Music Greatest Hits
 #TCL#1085 Ditty TV (BR)
-TCL#1088 Watch Mojo (BR)
 #TCL#1091 Fashion TV International (BR)
 #TCL#1094 Stingray Music Classic Rock
 #TCL#1103 Stingray Cmusic
@@ -1561,7 +1568,6 @@ TCL#1088 Watch Mojo (BR)
 #TCL#1535 Stingray Music Hot Country
 #TCL#1569 Adrenalina Pura TV (BR)
 #TCL#157 Malhacao Fast (BR)
-TCL#2125 Free TV Crime (BR)
 #TCL#2127 Pluto TV Rockie Blue (BR)
 #TCL#2175 Filmelier TV Esperança (BR)
 #TCL#2280 Filmelier TV Vida Real (BR)
@@ -1649,11 +1655,8 @@ TCL#2125 Free TV Crime (BR)
 #WhaleTVPlus#FailArmy
 #WhaleTVPlus#Feliz7Play
 #WhaleTVPlus#FIFA+
-WhaleTVPlus#Filmzie
 #WhaleTVPlus#Food ON
 #WhaleTVPlus#France 24
-WhaleTVPlus#FreeTV Crime
-WhaleTVPlus#FreeTV Drama
 #WhaleTVPlus#FUEL TV
 #WhaleTVPlus#Global Biz
 #WhaleTVPlus#Goal TV
@@ -1672,7 +1675,6 @@ WhaleTVPlus#FreeTV Drama
 #WhaleTVPlus#Legacy
 #WhaleTVPlus#Loupe Art
 #WhaleTVPlus#Motorvision
-WhaleTVPlus#Movie Mania
 #WhaleTVPlus#Movie Music
 #WhaleTVPlus#Mundo Series
 #WhaleTVPlus#NEGOCIOS TV
@@ -1743,6 +1745,9 @@ WhaleTVPlus#Movie Mania
 #WhaleTVPlus#World Poker Tour
 #WhaleTVPlus#Xtrem Sports
 #WhaleTVPlus#ZenLife
+IPTV-org#AMC Latin America Brazil (720p)
+IPTV-org#Animal Planet (Brazil) HD (720p)
+IPTV-org#AXN (Brazil) (720p)
 IPTV-org#Cinemax (Brazil) (720p)
 IPTV-org#Discovery Channel Latin America Brazil (720p)
 IPTV-org#Discovery Science Latin America Brazil (720p)
@@ -1760,17 +1765,14 @@ IPTV-org#HGTV Latin America Brazil (720p)
 IPTV-org#History (Brazil) (720p)
 IPTV-org#History 2 Latin America Brazil (720p)
 IPTV-org#Investigation Discovery (Brazil) (720p)
+IPTV-org#L!ke (1080p)
 IPTV-org#Lifetime Latin America Brazil (720p)
+IPTV-org#Loading (720p)
 IPTV-org#MyTime Movie Network (Brazil) (720p)
-#IPTV-org#Pluto TV Cine Crime
-#IPTV-org#Pluto TV Cine Inspiracao
-#IPTV-org#Pluto TV Filmes Aventura
-#IPTV-org#Pluto TV Filmes de Luta
-#IPTV-org#Pluto TV Terror Trash
+IPTV-org#Retro Cartoon (720p)
 IPTV-org#Sony Channel (Brazil) (720p)
 IPTV-org#Sony Movies (Brazil) (720p)
 IPTV-org#Space Brazil (720p)
-#IPTV-org#Studio Universal Latin America Brazil (720p)
 IPTV-org#TCM Latin America Brazil (720p)
 IPTV-org#Telecine Action (1080p)
 IPTV-org#Telecine Cult
@@ -1779,18 +1781,10 @@ IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
 IPTV-org#TLC Latin America Brazil (720p)
 IPTV-org#TNT Latin America Brazil (720p)
+IPTV-org#Urban Docs (720p)
 IPTV-org#Warner Channel Brazil (720p)
 LG#161 Sony One Emoções
 LG#900 Dark Matter TV Brazil
-#LG#901 Pluto TV Cine Sucessos
-#LG#902 Pluto TV Filmes Ação
-#LG#903 Pluto TV Cine Comédia
-#LG#904 Pluto TV Cine Drama
-#LG#905 Pluto TV Cine Terror
-#LG#906 Filmes Suspense
-#LG#908 Pluto TV Cine Clássicos
-#LG#912 Pluto TV Ficção Científica
-#LG#913 Pluto TV Cine Família
 LG#915 Runtime
 LG#916 CinEspanto
 LG#917 Runtime Crime
@@ -1816,3 +1810,9 @@ Redeitv#TOP MIX TV CANAL 4 FILMES
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 SamsungTVPlus#2732 Moviesphere (BR)
+TCL#1088 Watch Mojo (BR)
+TCL#2125 Free TV Crime (BR)
+WhaleTVPlus#Filmzie
+WhaleTVPlus#FreeTV Crime
+WhaleTVPlus#FreeTV Drama
+WhaleTVPlus#Movie Mania

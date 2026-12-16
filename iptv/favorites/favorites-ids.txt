@@ -1,3 +1,6 @@
+IPTV-org#AMC Latin America Brazil (720p)#AMCLatinAmerica.us@Brazil
+IPTV-org#Animal Planet (Brazil) HD (720p)#AnimalPlanet.br@HD
+IPTV-org#AXN (Brazil) (720p)#AXN.br@SD
 IPTV-org#Cinemax (Brazil) (720p)#Cinemax.br@SD
 IPTV-org#Discovery Channel Latin America Brazil (720p)#DiscoveryChannelLatinAmerica.us@Brazil
 IPTV-org#Discovery Science Latin America Brazil (720p)#DiscoveryScienceLatinAmerica.us@Brazil
@@ -15,17 +18,14 @@ IPTV-org#HGTV Latin America Brazil (720p)#HGTVLatinAmerica.us@Brazil
 IPTV-org#History (Brazil) (720p)#History.br@SD
 IPTV-org#History 2 Latin America Brazil (720p)#History2LatinAmerica.us@Brazil
 IPTV-org#Investigation Discovery (Brazil) (720p)#InvestigationDiscovery.br@SD
+IPTV-org#L!ke (1080p)#Lke.br@SD
 IPTV-org#Lifetime Latin America Brazil (720p)#LifetimeLatinAmerica.us@Brazil
+IPTV-org#Loading (720p)#Loading.br@SD
 IPTV-org#MyTime Movie Network (Brazil) (720p)#MyTimeMovieNetwork.br@SD
-IPTV-org#Pluto TV Cine Crime#PlutoTVCineCrime.us@BR
-IPTV-org#Pluto TV Cine Inspiracao#PlutoTVCineInspiracao.us@BR
-IPTV-org#Pluto TV Filmes Aventura#PlutoTVFilmesAventura.us@BR
-IPTV-org#Pluto TV Filmes de Luta#PlutoTVFilmesdeLuta.us@BR
-IPTV-org#Pluto TV Terror Trash#PlutoTVTerrorTrash.us@BR
+IPTV-org#Retro Cartoon (720p)#RetroCartoon.br@SD
 IPTV-org#Sony Channel (Brazil) (720p)#SonyChannel.br@SD
 IPTV-org#Sony Movies (Brazil) (720p)#SonyMovies.br@SD
 IPTV-org#Space Brazil (720p)#Space.ar@Brazil
-IPTV-org#Studio Universal Latin America Brazil (720p)#StudioUniversalLatinAmerica.us@Brazil
 IPTV-org#TCM Latin America Brazil (720p)#TCMLatinAmerica.us@Brazil
 IPTV-org#Telecine Action (1080p)#TelecineAction.br@SD
 IPTV-org#Telecine Cult#TelecineCult.br@SD
@@ -34,18 +34,10 @@ IPTV-org#Telecine Premium#TelecinePremium.br@SD
 IPTV-org#Telecine Touch#TelecineTouch.br@SD
 IPTV-org#TLC Latin America Brazil (720p)#TLCLatinAmerica.us@Brazil
 IPTV-org#TNT Latin America Brazil (720p)#TNTLatinAmerica.us@Brazil
+IPTV-org#Urban Docs (720p)#UrbanDocs.br@SD
 IPTV-org#Warner Channel Brazil (720p)#WarnerChannel.us@Brazil
 LG#161 Sony One Emoções#SonyOneEmocoes.br@BR
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
-LG#901 Pluto TV Cine Sucessos#PlutoTVCineSucessos.us@BR
-LG#902 Pluto TV Filmes Ação#PlutoTVFilmesAcao.us@BR
-LG#903 Pluto TV Cine Comédia#PlutoTVCineComedia.us@BR
-LG#904 Pluto TV Cine Drama#PlutoTVCineDrama.us@BR
-LG#905 Pluto TV Cine Terror#CineTerror.us@BR
-LG#906 Filmes Suspense#FilmesSuspense.us@Brazil
-LG#908 Pluto TV Cine Clássicos#PlutoTVCineClassicos.us@BR
-LG#912 Pluto TV Ficção Científica#PlutoTVFiccaoCientifica.us@BR
-LG#913 Pluto TV Cine Família#PlutoTVCineFamilia.us@BR
 LG#915 Runtime#Runtime.us@SD
 LG#916 CinEspanto#CinEspanto.br@BR
 LG#917 Runtime Crime#RuntimeCrimen.es@SD
@@ -71,3 +63,9 @@ Redeitv#TOP MIX TV CANAL 4 FILMES#
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#AdrenalinaPuraTV.us@Brazil
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#
 SamsungTVPlus#2732 Moviesphere (BR)#MovieSphere.us@BR
+TCL#1088 Watch Mojo (BR)#
+TCL#2125 Free TV Crime (BR)#
+WhaleTVPlus#Filmzie#filmzie
+WhaleTVPlus#FreeTV Crime#freetvcrime
+WhaleTVPlus#FreeTV Drama#freetvdrama_br
+WhaleTVPlus#Movie Mania#moviemania_en
