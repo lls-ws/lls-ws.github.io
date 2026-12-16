@@ -671,7 +671,7 @@ IPTV-org#The Pet Collective Brazil (720p)
 #Movieark#Fatos Desconhecidos
 #Movieark#FIFA+
 #Movieark#Film Plus Shorts
-#Movieark#Filmelier TV Paixão
+Movieark#Filmelier TV Paixão
 #Movieark#FilmRise Séries Gratuitas
 #Movieark#FitDance
 #Movieark#FREETV CRIME
@@ -1744,7 +1744,7 @@ IPTV-org#Discovery Theater (720p)
 IPTV-org#Discovery Turbo Latin America Brazil (720p)
 IPTV-org#Discovery World Brazil (720p)
 IPTV-org#FailArmy Brazil
-IPTV-org#Filmes Suspense
+#IPTV-org#Filmes Suspense
 IPTV-org#HBO (Brazil) HD (720p)
 IPTV-org#HBO 2 (Brazil) (720p)
 IPTV-org#HBO Family (720p)
