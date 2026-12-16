@@ -16,6 +16,13 @@
   <channel site="mi.tv" site_id="br#h2" lang="pt" xmltv_id="History2LatinAmerica.us@Brazil">History 2</channel>
   <channel site="mi.tv" site_id="br#history-channel" lang="pt" xmltv_id="History.br@SD">History Channel</channel>
 
+  <channel site="mi.tv" site_id="br#hbo" lang="pt" xmltv_id="HBO.br@SD">HBO</channel>
+  <channel site="mi.tv" site_id="br#hbo2" lang="pt" xmltv_id="HBO2.br@SD">HBO2</channel>
+  <channel site="mi.tv" site_id="br#hbo-family-hd" lang="pt" xmltv_id="HBOFamily.br@SD">HBO Family HD</channel>
+  <channel site="mi.tv" site_id="br#hbo-plus-brasil-hd" lang="pt" xmltv_id="HBOPlus.br@SD">HBO Plus HD</channel>
+  <channel site="mi.tv" site_id="br#hbo-signature" lang="pt" xmltv_id="HBOSignature.br@SD">HBO Signature</channel>
+  <channel site="mi.tv" site_id="br#hgtv" lang="pt" xmltv_id="HGTVLatinAmerica.us@Brazil">HGTV</channel>
+
   <!-- 12 Canais via Plex TV (plex.tv) -->
   <channel site="plex.tv" site_id="6685ad945ffde3f71a3977d5" lang="pt" xmltv_id="CindieTV.br@BR">Cindie TV</channel>
   <channel site="plex.tv" site_id="6683faa4cd6f1d394094114b" lang="pt" xmltv_id="CinEspanto.br@BR">CinEspanto</channel>
