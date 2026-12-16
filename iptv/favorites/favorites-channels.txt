@@ -10,6 +10,7 @@
 #IPTV-org#Amazon Sat (1080p)
 #IPTV-org#AMC Latin America Brazil (720p)
 #IPTV-org#Angel TV Portuguese (720p)
+#IPTV-org#Animal Planet (Brazil) HD (720p)
 #IPTV-org#Araruna TV
 #IPTV-org#Araruna TV (614p)
 #IPTV-org#Aratu On (1080p)
@@ -61,7 +62,6 @@
 #IPTV-org#CazeTV (1080p)
 #IPTV-org#Chroma TV (480p)
 #IPTV-org#Cine Terror BR
-IPTV-org#Cinemax (Brazil) (720p)
 #IPTV-org#Cinturao Verde
 #IPTV-org#Classique TV (360p)
 #IPTV-org#CNN Brasil (1080p)
@@ -80,13 +80,8 @@ IPTV-org#Cinemax (Brazil) (720p)
 #IPTV-org#Despertar TV (720p)
 #IPTV-org#Detetives Medicos
 #IPTV-org#Diff'rent Strokes Arnold
-IPTV-org#Discovery Channel Latin America Brazil (720p)
 #IPTV-org#Discovery Kids Latin America Brazil (720p)
 #IPTV-org#Discovery Kids Latin America Brazil (720p) [Geo-blocked]
-IPTV-org#Discovery Science Latin America Brazil (720p)
-IPTV-org#Discovery Theater (720p)
-IPTV-org#Discovery Turbo Latin America Brazil (720p)
-IPTV-org#Discovery World Brazil (720p)
 #IPTV-org#Discovery World Brazil (720p) [Geo-blocked]
 #IPTV-org#DumDum (720p)
 #IPTV-org#Elemental Channel (1080p)
@@ -119,19 +114,8 @@ IPTV-org#Discovery World Brazil (720p)
 #IPTV-org#GNT (1080p)
 #IPTV-org#Gospel Cartoon (360p)
 #IPTV-org#Gospel Movie TV (360p)
-IPTV-org#HBO (Brazil) HD (720p)
-IPTV-org#HBO 2 (Brazil) (720p)
-IPTV-org#HBO Family (720p)
-IPTV-org#HBO Mundi (720p)
-IPTV-org#HBO Pop (720p)
-IPTV-org#HBO Signature (720p)
-IPTV-org#HBO+ (720p)
-IPTV-org#HGTV Latin America Brazil (720p)
-IPTV-org#History (Brazil) (720p)
-IPTV-org#History 2 Latin America Brazil (720p)
 #IPTV-org#iCarly
 #IPTV-org#iCarly (United States)
-IPTV-org#Investigation Discovery (Brazil) (720p)
 #IPTV-org#ISTV (Brazil) (720p) [Not 24/7]
 #IPTV-org#J3NEWS TV
 #IPTV-org#Jornada nas Estrelas: A Nova Geracao
@@ -146,7 +130,6 @@ IPTV-org#Investigation Discovery (Brazil) (720p)
 #IPTV-org#Laboral TV (360p)
 #IPTV-org#Lamore Rock Show WebTV (720p)
 #IPTV-org#Lider TV (Brazil) (720p)
-IPTV-org#Lifetime Latin America Brazil (720p)
 #IPTV-org#Loading (720p)
 #IPTV-org#MacGyver
 #IPTV-org#MacGyver (United States)
@@ -172,7 +155,6 @@ IPTV-org#Lifetime Latin America Brazil (720p)
 #IPTV-org#MTV Rocks
 #IPTV-org#MTV Shore
 #IPTV-org#Music Box Brazil (720p)
-IPTV-org#MyTime Movie Network (Brazil) (720p)
 #IPTV-org#N Sports (1080p)
 #IPTV-org#Naruto Brazil
 #IPTV-org#NatureTime BR (720p)
@@ -299,31 +281,24 @@ IPTV-org#MyTime Movie Network (Brazil) (720p)
 #IPTV-org#Show do Milhao (1080p) [Geo-blocked]
 #IPTV-org#SIC TV (720p)
 #IPTV-org#Smithsonian Channel Pluto TV
-IPTV-org#Sony Movies (Brazil) (720p)
 #IPTV-org#SOU TV
 #IPTV-org#SOU TV (720p)
 #IPTV-org#South Park: Colecao Cartman
 #IPTV-org#South Park: Colecao Kenny
 #IPTV-org#South Park: Colecao Kyle
 #IPTV-org#South Park: Colecao Stan
-IPTV-org#Space Brazil (720p)
 #IPTV-org#SporTV 2 (1080p)
 #IPTV-org#SporTV 3 (1080p)
 #IPTV-org#Star Trek
-IPTV-org#Studio Universal Latin America Brazil (720p)
 #IPTV-org#STZ TV (1080p)
 #IPTV-org#Tastemade Brasil (720p)
 #IPTV-org#TCM 10 HD (1080p)
-IPTV-org#TCM Latin America Brazil (720p)
 #IPTV-org#TELE 6 (1080p)
 #IPTV-org#TELE 6 (720p)
-IPTV-org#Telecine Action (1080p)
 #IPTV-org#Terra Viva (720p)
 #IPTV-org#The Pet Collective Brazil (720p)
 #IPTV-org#TikTok Radio Brasil (1080p)
 #IPTV-org#Times Brasil (720p)
-IPTV-org#TLC Latin America Brazil (720p)
-IPTV-org#TNT Latin America Brazil (720p)
 #IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#TNT Novelas Brazil (720p)
 #IPTV-org#TNT Series Latin America Brazil (720p)
@@ -371,6 +346,7 @@ IPTV-org#TNT Latin America Brazil (720p)
 #IPTV-org#TV Digital Birigui (640p)
 #IPTV-org#TV Empire (720p)
 #IPTV-org#TV Encontro das Aguas
+#IPTV-org#TV Escola (720p)
 #IPTV-org#TV Evangelizar (720p)
 #IPTV-org#TV Fronteira (480i)
 #IPTV-org#TV Futuro (1080p)
@@ -441,9 +417,10 @@ IPTV-org#TNT Latin America Brazil (720p)
 #IPTV-org#UMA TV
 #IPTV-org#Unisul TV (720p)
 #IPTV-org#UniTV Porto Alegre (480p)
+#IPTV-org#Urban Docs (720p)
+#IPTV-org#Urban Kids (720p)
 #IPTV-org#VEJA+ TV (1080p)
 #IPTV-org#VRT Channel (720p)
-IPTV-org#Warner Channel Brazil (720p)
 #IPTV-org#WooHoo (720p)
 #LG#126 Veja+
 #LG#127 Jovem Pan
@@ -456,6 +433,7 @@ IPTV-org#Warner Channel Brazil (720p)
 #LG#135 Bandeirantes
 #LG#137 TIME
 #LG#138 Pluto TV Record News
+#LG#138 Record News
 #LG#140 Euronews Português
 #LG#141 USA TODAY News
 #LG#142 CBS News 24/7
@@ -584,6 +562,7 @@ IPTV-org#Warner Channel Brazil (720p)
 #LG#657 Death Note
 #LG#658 Tokusato
 #LG#660 Boruto: Naruto Next Generations
+#LG#661 SATO+
 #LG#800 GE TV
 #LG#801 N Sports
 #LG#802 Desimpedidos
@@ -619,13 +598,18 @@ IPTV-org#Warner Channel Brazil (720p)
 #LG#853 Stingray Pop Adult
 #LG#854 Stingray Hip Hop
 #LG#855 Stingray Exitos del Momento
+#LG#855 Stingray Today's Latin Pop
 #LG#856 Stingray Hit List
 #LG#857 Stingray Greatest Hits
+#LG#857 Stingray Greatest Holiday Hits
 #LG#858 Stingray Hot Country
 #LG#859 Stingray Soul Storm
+#LG#860 Stingray Remember the 80's
 #LG#860 Stingray Remember the 80s
+#LG#861 Tik Tok Radio By Stingray Brasil
 #LG#861 TikTok Radio Brasil
 #LG#862 Qello Concerts by Stingray
+#LG#862 Qello Concerts By Stingray (International)
 #LG#863 ZenLIFE by Stingray
 #LG#883 Minha Vênus
 #LG#884 Friendly Rivalry
@@ -650,6 +634,7 @@ IPTV-org#Warner Channel Brazil (720p)
 #LG#939 Moviesphere
 #Movieark#3 Palavrinhas
 #Movieark#Acelerados
+#Movieark#Adicionado Kwai
 #Movieark#Adoro Cinema
 #Movieark#Adrenalina Pura TV
 #Movieark#Adrenalina Pura TV Halloween
@@ -732,6 +717,7 @@ IPTV-org#Warner Channel Brazil (720p)
 #Movieark#Novelíssima
 #Movieark#NOW 70s
 #Movieark#NSports
+#Movieark#O Show do Garfield
 #Movieark#Os Arquivos do FBI
 #Movieark#Os Smurfs
 #Movieark#PFL MMA
@@ -800,6 +786,7 @@ IPTV-org#Warner Channel Brazil (720p)
 #Movieark#Wedotv Amor Pele Selvagem
 #Movieark#Western Bound em Portugês
 #Movieark#WhE Play
+#Movieark#WhE Play+
 #Movieark#Woohoo Surf
 #Movieark#World Poker Tour Portuguese
 #Movieark#X Sports
@@ -1756,16 +1743,43 @@ IPTV-org#Warner Channel Brazil (720p)
 #WhaleTVPlus#World Poker Tour
 #WhaleTVPlus#Xtrem Sports
 #WhaleTVPlus#ZenLife
+IPTV-org#Cinemax (Brazil) (720p)
+IPTV-org#Discovery Channel Latin America Brazil (720p)
+IPTV-org#Discovery Science Latin America Brazil (720p)
+IPTV-org#Discovery Theater (720p)
+IPTV-org#Discovery Turbo Latin America Brazil (720p)
+IPTV-org#Discovery World Brazil (720p)
+IPTV-org#HBO (Brazil) HD (720p)
+IPTV-org#HBO 2 (Brazil) (720p)
+IPTV-org#HBO Family (720p)
+IPTV-org#HBO Mundi (720p)
+IPTV-org#HBO Pop (720p)
+IPTV-org#HBO Signature (720p)
+IPTV-org#HBO+ (720p)
+IPTV-org#HGTV Latin America Brazil (720p)
+IPTV-org#History (Brazil) (720p)
+IPTV-org#History 2 Latin America Brazil (720p)
+IPTV-org#Investigation Discovery (Brazil) (720p)
+IPTV-org#Lifetime Latin America Brazil (720p)
+IPTV-org#MyTime Movie Network (Brazil) (720p)
 IPTV-org#Pluto TV Cine Crime
 IPTV-org#Pluto TV Cine Inspiracao
 IPTV-org#Pluto TV Filmes Aventura
 IPTV-org#Pluto TV Filmes de Luta
 IPTV-org#Pluto TV Terror Trash
 IPTV-org#Sony Channel (Brazil) (720p)
+IPTV-org#Sony Movies (Brazil) (720p)
+IPTV-org#Space Brazil (720p)
+IPTV-org#Studio Universal Latin America Brazil (720p)
+IPTV-org#TCM Latin America Brazil (720p)
+IPTV-org#Telecine Action (1080p)
 IPTV-org#Telecine Cult
 IPTV-org#Telecine Fun
 IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
+IPTV-org#TLC Latin America Brazil (720p)
+IPTV-org#TNT Latin America Brazil (720p)
+IPTV-org#Warner Channel Brazil (720p)
 LG#161 Sony One Emoções
 LG#900 Dark Matter TV Brazil
 LG#901 Pluto TV Cine Sucessos

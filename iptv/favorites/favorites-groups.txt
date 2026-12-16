@@ -1,13 +1,40 @@
+IPTV-org#Cinemax (Brazil) (720p)#NOGROUP
+IPTV-org#Discovery Channel Latin America Brazil (720p)#NOGROUP
+IPTV-org#Discovery Science Latin America Brazil (720p)#NOGROUP
+IPTV-org#Discovery Theater (720p)#NOGROUP
+IPTV-org#Discovery Turbo Latin America Brazil (720p)#NOGROUP
+IPTV-org#Discovery World Brazil (720p)#NOGROUP
+IPTV-org#HBO (Brazil) HD (720p)#NOGROUP
+IPTV-org#HBO 2 (Brazil) (720p)#NOGROUP
+IPTV-org#HBO Family (720p)#Família
+IPTV-org#HBO Mundi (720p)#NOGROUP
+IPTV-org#HBO Pop (720p)#NOGROUP
+IPTV-org#HBO Signature (720p)#NOGROUP
+IPTV-org#HBO+ (720p)#NOGROUP
+IPTV-org#HGTV Latin America Brazil (720p)#NOGROUP
+IPTV-org#History (Brazil) (720p)#NOGROUP
+IPTV-org#History 2 Latin America Brazil (720p)#NOGROUP
+IPTV-org#Investigation Discovery (Brazil) (720p)#NOGROUP
+IPTV-org#Lifetime Latin America Brazil (720p)#NOGROUP
+IPTV-org#MyTime Movie Network (Brazil) (720p)#NOGROUP
 IPTV-org#Pluto TV Cine Crime#Suspense
 IPTV-org#Pluto TV Cine Inspiracao#Drama
 IPTV-org#Pluto TV Filmes Aventura#Família
 IPTV-org#Pluto TV Filmes de Luta#Ação
 IPTV-org#Pluto TV Terror Trash#Terror
 IPTV-org#Sony Channel (Brazil) (720p)#OFF
+IPTV-org#Sony Movies (Brazil) (720p)#NOGROUP
+IPTV-org#Space Brazil (720p)#NOGROUP
+IPTV-org#Studio Universal Latin America Brazil (720p)#NOGROUP
+IPTV-org#TCM Latin America Brazil (720p)#NOGROUP
+IPTV-org#Telecine Action (1080p)#Ação
 IPTV-org#Telecine Cult#Clássicos
 IPTV-org#Telecine Fun#Comédia
 IPTV-org#Telecine Premium#Premium
 IPTV-org#Telecine Touch#Drama
+IPTV-org#TLC Latin America Brazil (720p)#NOGROUP
+IPTV-org#TNT Latin America Brazil (720p)#NOGROUP
+IPTV-org#Warner Channel Brazil (720p)#NOGROUP
 LG#161 Sony One Emoções#Sem EPG
 LG#900 Dark Matter TV Brazil#OFF
 LG#901 Pluto TV Cine Sucessos#Top

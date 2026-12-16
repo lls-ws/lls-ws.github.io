@@ -10,6 +10,7 @@ IPTV-org#Alpha Channel (720p)
 IPTV-org#Amazon Sat (1080p)
 IPTV-org#AMC Latin America Brazil (720p)
 IPTV-org#Angel TV Portuguese (720p)
+IPTV-org#Animal Planet (Brazil) HD (720p)
 IPTV-org#Araruna TV (614p)
 IPTV-org#Aratu On (1080p)
 IPTV-org#Arte 1 (720p)
@@ -293,7 +294,6 @@ IPTV-org#TNT Latin America Brazil (720p)
 IPTV-org#TNT Novelas Brazil (720p)
 IPTV-org#TNT Series Latin America Brazil (720p)
 IPTV-org#Tokusato
-IPTV-org#Tooncast Brasil (480p)
 IPTV-org#Tooncast Brazil (720p)
 IPTV-org#Trace Brazuca HD (1080p)
 IPTV-org#Travel Box Brazil (720p)
@@ -333,6 +333,7 @@ IPTV-org#TV Difusora Leste (1080p)
 IPTV-org#TV Digital Birigui (640p)
 IPTV-org#TV Empire (720p)
 IPTV-org#TV Encontro das Aguas
+IPTV-org#TV Escola (720p)
 IPTV-org#TV Evangelizar (720p)
 IPTV-org#TV Fronteira (480i)
 IPTV-org#TV Futuro (1080p)
@@ -400,6 +401,8 @@ IPTV-org#TVNBN (720p)
 IPTV-org#UMA TV
 IPTV-org#Unisul TV (720p)
 IPTV-org#UniTV Porto Alegre (480p)
+IPTV-org#Urban Docs (720p)
+IPTV-org#Urban Kids (720p)
 IPTV-org#VEJA+ TV (1080p)
 IPTV-org#VRT Channel (720p)
 IPTV-org#Warner Channel Brazil (720p)
@@ -414,7 +417,7 @@ LG#133 CNN MONEY
 LG#134 Times Brasil
 LG#135 Bandeirantes
 LG#137 TIME
-LG#138 Pluto TV Record News
+LG#138 Record News
 LG#140 Euronews Português
 LG#141 USA TODAY News
 LG#142 CBS News 24/7
@@ -444,7 +447,7 @@ LG#192 DiaTV
 LG#193 Podpah
 LG#194 TV Flow
 LG#195 Manual do Mundo
-LG#198 CARAS+
+LG#198 Caras+
 LG#205 IA Channel
 LG#206 Canal Like+
 LG#209 TVPS
@@ -544,6 +547,7 @@ LG#656 Naruto
 LG#657 Death Note
 LG#658 Tokusato
 LG#660 Boruto: Naruto Next Generations
+LG#661 SATO+
 LG#800 GE TV
 LG#801 N Sports
 LG#802 Desimpedidos
@@ -564,7 +568,6 @@ LG#822 SFT Combat
 LG#824 World Billiards TV
 LG#825 Billiard TV
 LG#826 Waypoint TV
-LG#827 Nitro Circus
 LG#829 GLORY Kickboxing
 LG#837 YG TV
 LG#838 Mubeat
@@ -575,17 +578,17 @@ LG#845 Show Champion
 LG#846 @K-MUSIC
 LG#847 K-ASMR
 LG#848 essential;
-LG#852 Stingray Hinos de futebol
+LG#852 Stingray Hinos de Futebol
 LG#853 Stingray Pop Adult
 LG#854 Stingray Hip Hop
-LG#855 Stingray Exitos del Momento
+LG#855 Stingray Today's Latin Pop
 LG#856 Stingray Hit List
-LG#857 Stingray Greatest Hits
+LG#857 Stingray Greatest Holiday Hits
 LG#858 Stingray Hot Country
 LG#859 Stingray Soul Storm
-LG#860 Stingray Remember the 80s
-LG#861 TikTok Radio Brasil
-LG#862 Qello Concerts by Stingray
+LG#860 Stingray Remember the 80's
+LG#861 Tik Tok Radio By Stingray Brasil
+LG#862 Qello Concerts By Stingray (International)
 LG#863 ZenLIFE by Stingray
 LG#883 Minha Vênus
 LG#884 Friendly Rivalry
@@ -629,6 +632,7 @@ LG#939 Moviesphere
 LG#940 Sony One Cinema
 Movieark#3 Palavrinhas
 Movieark#Acelerados
+Movieark#Adicionado Kwai
 Movieark#Adoro Cinema
 Movieark#Adrenalina Pura TV
 Movieark#Adrenalina Pura TV Halloween
@@ -723,6 +727,7 @@ Movieark#Novela Jesus
 Movieark#Novelíssima
 Movieark#NOW 70s
 Movieark#NSports
+Movieark#O Show do Garfield
 Movieark#Os Arquivos do FBI
 Movieark#Os Smurfs
 Movieark#PFL MMA
@@ -790,7 +795,7 @@ Movieark#UBISOFT TV Brasil
 Movieark#Veja+
 Movieark#Wedotv Amor Pele Selvagem
 Movieark#Western Bound em Portugês
-Movieark#WhE Play
+Movieark#WhE Play+
 Movieark#Woohoo Surf
 Movieark#World Poker Tour Portuguese
 Movieark#X Sports

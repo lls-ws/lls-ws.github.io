@@ -9,18 +9,41 @@
 
 | Descrição | Total |
 | :-- | --: |
-| **Total de canais:** | **36** canais |
-| **Total com EPG** | **22** canais |
-| **Total sem EPG** | **14** canais |
+| **Total de canais:** | **63** canais |
+| **Total com EPG** | **28** canais |
+| **Total sem EPG** | **35** canais |
 
 ---
 #### Nota:
-* **36 canais de Filmes**
+* **63 canais de Filmes**
 * **0 canais de Séries**
 ---
 
-## Lista dos 14 Canais sem EPG
+## Lista dos 35 Canais sem EPG
 
+
+### IPTV-org (21 canais)
+* Cinemax
+* Discovery Channel
+* Discovery Science
+* Discovery Theater
+* Discovery Turbo
+* Discovery World
+* HBO
+* HBO 2
+* HBO Family
+* HBO Mundi
+* HBO Pop
+* HBO Signature
+* HBO+
+* HGTV
+* Investigation Discovery
+* Sony Movies
+* Space
+* Studio Universal
+* TCM
+* TNT
+* Warner Channel
 
 ### LG (2 canais)
 * `940` Sony One Cinema
