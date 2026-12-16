@@ -1811,7 +1811,7 @@ SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 SamsungTVPlus#2732 Moviesphere (BR)
 TCL#1088 Watch Mojo (BR)
-TCL#2125 Free TV Crime (BR)
+#TCL#2125 Free TV Crime (BR)
 #WhaleTVPlus#Filmzie
 #WhaleTVPlus#FreeTV Crime
 #WhaleTVPlus#FreeTV Drama
