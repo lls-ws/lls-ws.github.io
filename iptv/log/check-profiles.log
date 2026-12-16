@@ -1,67 +1,71 @@
 === Verificando canais ativos (incluindo OFF) [roku] ===
-[001/062] Testando: IPTV-org#+MaisUm (720p)             -> [OK]
-[002/062] Testando: IPTV-org#AMC Latin America Brazil (720p) -> [FALHA: TIMEOUT / SEM RESPOSTA]
-[003/062] Testando: IPTV-org#Bob Esponja Calca Quadrada (720p) -> [OK]
-[004/062] Testando: IPTV-org#Cartoon Network Latin America Brazil -> [OK]
-[005/062] Testando: IPTV-org#Comedy Central Brasil (480p) -> [OK]
-[006/062] Testando: IPTV-org#FailArmy Brazil            -> [OK]
-[007/062] Testando: IPTV-org#iCarly                     -> [OK]
-[008/062] Testando: IPTV-org#Lifetime Latin America Brazil (720p) -> [OK]
-[009/062] Testando: IPTV-org#MyTime Movie Network (Brazil) (720p) -> [OK]
-[010/062] Testando: IPTV-org#NCIS                       -> [OK]
-[011/062] Testando: IPTV-org#Nickelodeon (Brazil) (480p) -> [OK]
-[012/062] Testando: IPTV-org#Nickelodeon Classico (720p) -> [OK]
-[013/062] Testando: IPTV-org#Nickelodeon Teen (720p)    -> [OK]
-[014/062] Testando: IPTV-org#Nickelodeon Toons (720p)   -> [OK]
-[015/062] Testando: IPTV-org#NickOnline HD (720p)       -> [FALHA: HTTP 218]
-[016/062] Testando: IPTV-org#The Pet Collective Brazil (720p) -> [OK]
-[017/062] Testando: LG#897 Xumo Filmes Grátis          -> [OK]
-[018/062] Testando: IPTV-org#Pluto TV Cine Crime        -> [OK]
-[019/062] Testando: IPTV-org#Pluto TV Cine Inspiracao   -> [OK]
-[020/062] Testando: IPTV-org#Pluto TV Filmes Aventura   -> [OK]
-[021/062] Testando: IPTV-org#Pluto TV Filmes de Luta    -> [OK]
-[022/062] Testando: IPTV-org#Pluto TV Terror Trash      -> [OK]
-[023/062] Testando: IPTV-org#Sony Channel (Brazil) (720p) -> [OK]
-[024/062] Testando: IPTV-org#Telecine Cult              -> [OK]
-[025/062] Testando: IPTV-org#Telecine Fun               -> [OK]
-[026/062] Testando: IPTV-org#Telecine Premium           -> [OK]
-[027/062] Testando: IPTV-org#Telecine Touch             -> [OK]
-[028/062] Testando: LG#900 Dark Matter TV Brazil        -> [OK]
-[029/062] Testando: LG#901 Pluto TV Cine Sucessos       -> [OK]
-[030/062] Testando: LG#902 Pluto TV Filmes Ação       -> [OK]
-[031/062] Testando: LG#903 Pluto TV Cine Comédia       -> [OK]
-[032/062] Testando: LG#904 Pluto TV Cine Drama          -> [OK]
-[033/062] Testando: LG#905 Pluto TV Cine Terror         -> [OK]
-[034/062] Testando: LG#906 Filmes Suspense              -> [OK]
-[035/062] Testando: LG#908 Pluto TV Cine Clássicos     -> [OK]
-[036/062] Testando: LG#912 Pluto TV Ficção Científica -> [OK]
-[037/062] Testando: LG#913 Pluto TV Cine Família       -> [OK]
-[038/062] Testando: LG#915 Runtime                      -> [OK]
-[039/062] Testando: LG#916 CinEspanto                   -> [OK]
-[040/062] Testando: LG#917 Runtime Crime                -> [OK]
-[041/062] Testando: LG#919 Runtime Familia              -> [OK]
-[042/062] Testando: LG#920 Runtime Comédia             -> [OK]
-[043/062] Testando: LG#921 Runtime Ação               -> [OK]
-[044/062] Testando: LG#923 Sessao Trash                 -> [OK]
-[045/062] Testando: LG#924 Cindie TV                    -> [OK]
-[046/062] Testando: LG#940 Sony One Cinema              -> [OK]
-[047/062] Testando: Movieark#Ação Total TV            -> [OK]
-[048/062] Testando: Movieark#Booh!                      -> [OK]
-[049/062] Testando: Movieark#Cine Familia               -> [OK]
-[050/062] Testando: Movieark#Film Plus                  -> [OK]
-[051/062] Testando: Movieark#Film Plus Action           -> [OK]
-[052/062] Testando: Movieark#Film Plus Emotion          -> [OK]
-[053/062] Testando: Movieark#Film Plus Family           -> [OK]
-[054/062] Testando: Movieark#Filmelier TV               -> [OK]
-[055/062] Testando: Movieark#Filmelier TV Esperança    -> [OK]
-[056/062] Testando: Movieark#Filmelier TV Vida Real     -> [OK]
-[057/062] Testando: Movieark#Medo TV                    -> [OK]
-[058/062] Testando: Movieark#Netmovies                  -> [OK]
-[059/062] Testando: Redeitv#TOP MIX TV CANAL 4 FILMES   -> [OK]
-[060/062] Testando: SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL) -> [OK]
-[061/062] Testando: SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL) -> [OK]
-[062/062] Testando: SamsungTVPlus#2732 Moviesphere (BR) -> [OK]
-Resumo [roku]: 62 testados | 2 com problema
+[001/066] Testando: IPTV-org#+MaisUm (720p)             -> [OK]
+[002/066] Testando: IPTV-org#AMC Latin America Brazil (720p) -> [FALHA: TIMEOUT / SEM RESPOSTA]
+[003/066] Testando: IPTV-org#Bob Esponja Calca Quadrada (720p) -> [OK]
+[004/066] Testando: IPTV-org#Cartoon Network Latin America Brazil -> [OK]
+[005/066] Testando: IPTV-org#Comedy Central Brasil (480p) -> [OK]
+[006/066] Testando: IPTV-org#FailArmy Brazil            -> [OK]
+[007/066] Testando: IPTV-org#iCarly                     -> [OK]
+[008/066] Testando: IPTV-org#Lifetime Latin America Brazil (720p) -> [OK]
+[009/066] Testando: IPTV-org#MyTime Movie Network (Brazil) (720p) -> [OK]
+[010/066] Testando: IPTV-org#NCIS                       -> [OK]
+[011/066] Testando: IPTV-org#Nickelodeon Classico (720p) -> [OK]
+[012/066] Testando: IPTV-org#Nickelodeon Teen (720p)    -> [OK]
+[013/066] Testando: IPTV-org#Nickelodeon Toons (720p)   -> [OK]
+[014/066] Testando: IPTV-org#NickOnline HD (720p)       -> [FALHA: HTTP 218]
+[015/066] Testando: IPTV-org#The Pet Collective Brazil (720p) -> [OK]
+[016/066] Testando: LG#897 Xumo Filmes Grátis          -> [OK]
+[017/066] Testando: Movieark#Filmelier TV Paixão       -> [OK]
+[018/066] Testando: Movieark#Malhação Fast            -> [OK]
+[019/066] Testando: Movieark#Romance Channel            -> [OK]
+[020/066] Testando: WhaleTVPlus#Filmzie                 -> [OK]
+[021/066] Testando: WhaleTVPlus#Scifi World             -> [OK]
+[022/066] Testando: IPTV-org#Pluto TV Cine Crime        -> [OK]
+[023/066] Testando: IPTV-org#Pluto TV Cine Inspiracao   -> [OK]
+[024/066] Testando: IPTV-org#Pluto TV Filmes Aventura   -> [OK]
+[025/066] Testando: IPTV-org#Pluto TV Filmes de Luta    -> [OK]
+[026/066] Testando: IPTV-org#Pluto TV Terror Trash      -> [OK]
+[027/066] Testando: IPTV-org#Sony Channel (Brazil) (720p) -> [OK]
+[028/066] Testando: IPTV-org#Telecine Cult              -> [OK]
+[029/066] Testando: IPTV-org#Telecine Fun               -> [OK]
+[030/066] Testando: IPTV-org#Telecine Premium           -> [OK]
+[031/066] Testando: IPTV-org#Telecine Touch             -> [OK]
+[032/066] Testando: LG#900 Dark Matter TV Brazil        -> [OK]
+[033/066] Testando: LG#901 Pluto TV Cine Sucessos       -> [OK]
+[034/066] Testando: LG#902 Pluto TV Filmes Ação       -> [OK]
+[035/066] Testando: LG#903 Pluto TV Cine Comédia       -> [OK]
+[036/066] Testando: LG#904 Pluto TV Cine Drama          -> [OK]
+[037/066] Testando: LG#905 Pluto TV Cine Terror         -> [OK]
+[038/066] Testando: LG#906 Filmes Suspense              -> [OK]
+[039/066] Testando: LG#908 Pluto TV Cine Clássicos     -> [OK]
+[040/066] Testando: LG#912 Pluto TV Ficção Científica -> [OK]
+[041/066] Testando: LG#913 Pluto TV Cine Família       -> [OK]
+[042/066] Testando: LG#915 Runtime                      -> [OK]
+[043/066] Testando: LG#916 CinEspanto                   -> [OK]
+[044/066] Testando: LG#917 Runtime Crime                -> [OK]
+[045/066] Testando: LG#919 Runtime Familia              -> [OK]
+[046/066] Testando: LG#920 Runtime Comédia             -> [OK]
+[047/066] Testando: LG#921 Runtime Ação               -> [OK]
+[048/066] Testando: LG#923 Sessao Trash                 -> [OK]
+[049/066] Testando: LG#924 Cindie TV                    -> [OK]
+[050/066] Testando: LG#940 Sony One Cinema              -> [OK]
+[051/066] Testando: Movieark#Ação Total TV            -> [OK]
+[052/066] Testando: Movieark#Booh!                      -> [OK]
+[053/066] Testando: Movieark#Cine Familia               -> [OK]
+[054/066] Testando: Movieark#Film Plus                  -> [OK]
+[055/066] Testando: Movieark#Film Plus Action           -> [OK]
+[056/066] Testando: Movieark#Film Plus Emotion          -> [OK]
+[057/066] Testando: Movieark#Film Plus Family           -> [OK]
+[058/066] Testando: Movieark#Filmelier TV               -> [OK]
+[059/066] Testando: Movieark#Filmelier TV Esperança    -> [OK]
+[060/066] Testando: Movieark#Filmelier TV Vida Real     -> [OK]
+[061/066] Testando: Movieark#Medo TV                    -> [OK]
+[062/066] Testando: Movieark#Netmovies                  -> [OK]
+[063/066] Testando: Redeitv#TOP MIX TV CANAL 4 FILMES   -> [OK]
+[064/066] Testando: SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL) -> [OK]
+[065/066] Testando: SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL) -> [OK]
+[066/066] Testando: SamsungTVPlus#2732 Moviesphere (BR) -> [OK]
+Resumo [roku]: 66 testados | 2 com problema
 Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/broken-links-roku.log
 
 === Verificando canais ativos (incluindo OFF) [samsung] ===
@@ -132,7 +136,6 @@ Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/lo
 [062/063] Testando: SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL) -> [OK]
 [063/063] Testando: SamsungTVPlus#2732 Moviesphere (BR) -> [OK]
 Resumo [samsung]: 63 testados | 5 com problema
-  [OFF -> samsung] Movidos para OFF (TIMEOUT): Sony Movies
 Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/broken-links-samsung.log
 
 === 1. Detectando novos canais para news-channels.log ===
@@ -141,20 +144,20 @@ Nenhum canal inédito encontrado nesta verificação.
 === 3. Herdando logos de canais semelhantes [default] ===
 Total de logos preenchidos por semelhança: 0
 Arquivos sincronizados [default]:
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-urls.txt
-   46 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-groups.txt
-  184 total
+   73 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
+   73 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt
+   73 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-urls.txt
+   73 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-groups.txt
+  292 total
 === 2. Atualizando arquivos de favoritos [roku] ===
 === 3. Herdando logos de canais semelhantes [roku] ===
 Total de logos preenchidos por semelhança: 0
 Arquivos sincronizados [roku]:
-   63 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-ids-roku.txt
-   63 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-logos-roku.txt
-   63 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-urls-roku.txt
-   63 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-groups-roku.txt
-  252 total
+   66 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-ids-roku.txt
+   66 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-logos-roku.txt
+   66 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-urls-roku.txt
+   66 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/favorites/favorites-groups-roku.txt
+  264 total
 === 2. Atualizando arquivos de favoritos [samsung] ===
 === 3. Herdando logos de canais semelhantes [samsung] ===
 Total de logos preenchidos por semelhança: 0
@@ -165,18 +168,17 @@ Arquivos sincronizados [samsung]:
    63 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/favorites/favorites-groups-samsung.txt
   252 total
 === Gerando playlist final [default]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/LLS_TV.m3u ===
-Playlist gerada com sucesso! Total de canais: 36
+Playlist gerada com sucesso! Total de canais: 63
 Limpando tags, números e palavras configuradas em clean-words.txt [default]...
 Formatando nomes configurados em format-names.txt [default]...
 Ordenando playlist por prioridade de grupos (groups-map-order.txt) [default]...
-Playlist ordenada com sucesso! (36 canais organizados)
+Playlist ordenada com sucesso! (63 canais organizados)
 === Gerando playlist final [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/LLS_TV-roku.m3u ===
-[AVISO] Canal sem URL http válida ignorado: CazeTV (1080p) (IPTV-org)
-Playlist gerada com sucesso! Total de canais: 61
+Playlist gerada com sucesso! Total de canais: 65
 Limpando tags, números e palavras configuradas em clean-words.txt [roku]...
 Formatando nomes configurados em format-names.txt [roku]...
 Ordenando playlist por prioridade de grupos (groups-map-order-roku.txt) [roku]...
-Playlist ordenada com sucesso! (61 canais organizados)
+Playlist ordenada com sucesso! (65 canais organizados)
 === Gerando playlist final [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/LLS_TV-samsung.m3u ===
 Playlist gerada com sucesso! Total de canais: 59
 Limpando tags, números e palavras configuradas em clean-words.txt [samsung]...
@@ -185,6 +187,6 @@ Ordenando playlist por prioridade de grupos (groups-map-order-samsung.txt) [sams
 Playlist ordenada com sucesso! (59 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
 Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 43)
-Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (36 total | 22 com EPG | 14 sem EPG)
-EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (48 canais | 936 programas)
-EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1289 programas)
+Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (63 total | 28 com EPG | 35 sem EPG)
+EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 922 programas)
+EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1205 programas)
