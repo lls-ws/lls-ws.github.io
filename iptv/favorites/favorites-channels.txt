@@ -1781,7 +1781,7 @@ IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
 IPTV-org#TLC Latin America Brazil (720p)
 IPTV-org#TNT Latin America Brazil (720p)
-IPTV-org#Urban Docs (720p)
+#IPTV-org#Urban Docs (720p)
 IPTV-org#Warner Channel Brazil (720p)
 LG#161 Sony One Emoções
 LG#900 Dark Matter TV Brazil
@@ -1812,7 +1812,7 @@ SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 SamsungTVPlus#2732 Moviesphere (BR)
 TCL#1088 Watch Mojo (BR)
 TCL#2125 Free TV Crime (BR)
-WhaleTVPlus#Filmzie
-WhaleTVPlus#FreeTV Crime
-WhaleTVPlus#FreeTV Drama
+#WhaleTVPlus#Filmzie
+#WhaleTVPlus#FreeTV Crime
+#WhaleTVPlus#FreeTV Drama
 WhaleTVPlus#Movie Mania
