@@ -9,7 +9,6 @@ IPTV-org#Discovery Theater (720p)#Discovery
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#Discovery
 IPTV-org#Discovery World Brazil (720p)#Discovery
 IPTV-org#FailArmy Brazil#Diversos
-IPTV-org#Filmes Suspense#Pluto
 IPTV-org#HBO (Brazil) HD (720p)#HBO
 IPTV-org#HBO 2 (Brazil) (720p)#HBO
 IPTV-org#HBO Family (720p)#HBO
@@ -24,23 +23,7 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#Discovery
 IPTV-org#L!ke (1080p)#Diversos
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
 IPTV-org#MyTime Movie Network (Brazil) (720p)#Romance
-IPTV-org#Pluto TV Aliens#Pluto
-IPTV-org#Pluto TV Bang Bang#Pluto
-IPTV-org#Pluto TV Cine Classicos#Pluto
-IPTV-org#Pluto TV Cine Comedia Romantica#Pluto
-IPTV-org#Pluto TV Cine Crime#Pluto
-IPTV-org#Pluto TV Cine Drama#Pluto
-IPTV-org#Pluto TV Cine Familia#Pluto
-IPTV-org#Pluto TV Cine Inspiracao#Pluto
-IPTV-org#Pluto TV Cine Romance#Pluto
-IPTV-org#Pluto TV Cine Sucessos#Pluto
-IPTV-org#Pluto TV Desenhos Classicos#Pluto
-IPTV-org#Pluto TV Ficcao Cientifica#Pluto
-IPTV-org#Pluto TV Filmes Acao#Pluto
-IPTV-org#Pluto TV Filmes Aventura#Pluto
-IPTV-org#Pluto TV Filmes de Luta#Pluto
-IPTV-org#Pluto TV Filmes Nacionais#Pluto
-IPTV-org#Pluto TV Terror Trash#Pluto
+IPTV-org#Pluto TV Cine Comedia (United States) BR#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Sony Movies (Brazil) (720p)#OFF
 IPTV-org#Space Brazil (720p)#Plus
@@ -50,10 +33,10 @@ IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
+IPTV-org#The Pet Collective Brazil (720p)#NOGROUP
 IPTV-org#TLC Latin America Brazil (720p)#Diversos
 IPTV-org#TNT Latin America Brazil (720p)#Plus
 IPTV-org#Warner Channel Brazil (720p)#Diversos
-LG#161 Sony One Emoções#Sony
 LG#900 Dark Matter TV Brazil#Suspense
 LG#915 Runtime#Runtime
 LG#916 CinEspanto#Runtime
@@ -72,12 +55,13 @@ Movieark#Film Plus Emotion#Film Plus
 Movieark#Film Plus Family#Film Plus
 Movieark#Filmelier TV#Filmelier
 Movieark#Filmelier TV Esperança#Filmelier
+Movieark#Filmelier TV Paixão#Filmelier
 Movieark#Filmelier TV Vida Real#Filmelier
 Movieark#Medo TV#Suspense
 Movieark#Netmovies#Premium
+Movieark#Romance Channel#Romance
 Redeitv#TOP MIX TV CANAL 4 FILMES#Premium
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#Premium
 SamsungTVPlus#2732 Moviesphere (BR)#Premium
-WhaleTVPlus#CINDIE#Premium

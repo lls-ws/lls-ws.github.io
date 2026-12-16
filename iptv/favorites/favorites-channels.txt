@@ -94,6 +94,7 @@
 #IPTV-org#EUTV (720p)
 #IPTV-org#Fala Litoral (480p)
 #IPTV-org#FIFA+ Portuguese (720p)
+#IPTV-org#Filmes Suspense
 #IPTV-org#Fish TV (1080p)
 #IPTV-org#Fish TV (720p)
 #IPTV-org#Fonte TV
@@ -177,13 +178,28 @@
 #IPTV-org#Plena TV (720p)
 #IPTV-org#Plenitude TV
 #IPTV-org#Plenitude TV (1080p)
+#IPTV-org#Pluto TV Aliens
 #IPTV-org#Pluto TV Animais
 #IPTV-org#Pluto TV Anime Acao
 #IPTV-org#Pluto TV Anime BR
+#IPTV-org#Pluto TV Bang Bang
 #IPTV-org#Pluto TV Canal UOL (720p)
-IPTV-org#Pluto TV Cine Comedia (United States) BR
+#IPTV-org#Pluto TV Cine Classicos
+#IPTV-org#Pluto TV Cine Comedia Romantica
+#IPTV-org#Pluto TV Cine Crime
+#IPTV-org#Pluto TV Cine Drama
+#IPTV-org#Pluto TV Cine Familia
+#IPTV-org#Pluto TV Cine Inspiracao
+#IPTV-org#Pluto TV Cine Romance
+#IPTV-org#Pluto TV Cine Sucessos
 #IPTV-org#Pluto TV Cozinha
+#IPTV-org#Pluto TV Desenhos Classicos
 #IPTV-org#Pluto TV Esportes
+#IPTV-org#Pluto TV Ficcao Cientifica
+#IPTV-org#Pluto TV Filmes Acao
+#IPTV-org#Pluto TV Filmes Aventura
+#IPTV-org#Pluto TV Filmes de Luta
+#IPTV-org#Pluto TV Filmes Nacionais
 #IPTV-org#Pluto TV Historia (United States)
 #IPTV-org#Pluto TV Investigacao
 #IPTV-org#Pluto TV Junior
@@ -208,6 +224,7 @@ IPTV-org#Pluto TV Cine Comedia (United States) BR
 #IPTV-org#Pluto TV Series Novelescas
 #IPTV-org#Pluto TV Series Sci-Fi
 #IPTV-org#Pluto TV Shows por Stingray (720p)
+#IPTV-org#Pluto TV Terror Trash
 #IPTV-org#Pluto TV Turbo
 #IPTV-org#Pluto TV Viagens
 #IPTV-org#Pluto TV Vida Real
@@ -278,7 +295,6 @@ IPTV-org#Pluto TV Cine Comedia (United States) BR
 #IPTV-org#TELE 6 (1080p)
 #IPTV-org#TELE 6 (720p)
 #IPTV-org#Terra Viva (720p)
-IPTV-org#The Pet Collective Brazil (720p)
 #IPTV-org#TikTok Radio Brasil (1080p)
 #IPTV-org#Times Brasil (720p)
 #IPTV-org#TNT Latin America Brazil (720p) [Geo-blocked]
@@ -431,6 +447,7 @@ IPTV-org#The Pet Collective Brazil (720p)
 #LG#158 The Chosen
 #LG#159 Malhacao
 #LG#160 The Walking Dead by AMC
+#LG#161 Sony One Emoções
 #LG#162 FilmRise Séries Gratuitas
 #LG#163 Z Nation Brazil
 #LG#164 Misty
@@ -671,7 +688,6 @@ IPTV-org#The Pet Collective Brazil (720p)
 #Movieark#Fatos Desconhecidos
 #Movieark#FIFA+
 #Movieark#Film Plus Shorts
-Movieark#Filmelier TV Paixão
 #Movieark#FilmRise Séries Gratuitas
 #Movieark#FitDance
 #Movieark#FREETV CRIME
@@ -724,7 +740,6 @@ Movieark#Filmelier TV Paixão
 #Movieark#Record News
 #Movieark#Red Bull TV
 #Movieark#Rede Vida
-Movieark#Romance Channel
 #Movieark#Rookie Blue
 #Movieark#Runtime Ação
 #Movieark#Runtime Comédia
@@ -1615,6 +1630,7 @@ Movieark#Romance Channel
 #WhaleTVPlus#China Travel
 #WhaleTVPlus#Chrono TV
 #WhaleTVPlus#Cigar TV
+#WhaleTVPlus#CINDIE
 #WhaleTVPlus#Cirque Du Soleil
 #WhaleTVPlus#Clic
 #WhaleTVPlus#CNA Originals
@@ -1744,7 +1760,6 @@ IPTV-org#Discovery Theater (720p)
 IPTV-org#Discovery Turbo Latin America Brazil (720p)
 IPTV-org#Discovery World Brazil (720p)
 IPTV-org#FailArmy Brazil
-#IPTV-org#Filmes Suspense
 IPTV-org#HBO (Brazil) HD (720p)
 IPTV-org#HBO 2 (Brazil) (720p)
 IPTV-org#HBO Family (720p)
@@ -1759,23 +1774,7 @@ IPTV-org#Investigation Discovery (Brazil) (720p)
 IPTV-org#L!ke (1080p)
 IPTV-org#Lifetime Latin America Brazil (720p)
 IPTV-org#MyTime Movie Network (Brazil) (720p)
-#IPTV-org#Pluto TV Aliens
-#IPTV-org#Pluto TV Bang Bang
-#IPTV-org#Pluto TV Cine Classicos
-#IPTV-org#Pluto TV Cine Comedia Romantica
-#IPTV-org#Pluto TV Cine Crime
-#IPTV-org#Pluto TV Cine Drama
-#IPTV-org#Pluto TV Cine Familia
-#IPTV-org#Pluto TV Cine Inspiracao
-#IPTV-org#Pluto TV Cine Romance
-#IPTV-org#Pluto TV Cine Sucessos
-#IPTV-org#Pluto TV Desenhos Classicos
-#IPTV-org#Pluto TV Ficcao Cientifica
-#IPTV-org#Pluto TV Filmes Acao
-#IPTV-org#Pluto TV Filmes Aventura
-#IPTV-org#Pluto TV Filmes de Luta
-#IPTV-org#Pluto TV Filmes Nacionais
-#IPTV-org#Pluto TV Terror Trash
+IPTV-org#Pluto TV Cine Comedia (United States) BR
 IPTV-org#Sony Channel (Brazil) (720p)
 IPTV-org#Sony Movies (Brazil) (720p)
 IPTV-org#Space Brazil (720p)
@@ -1785,10 +1784,10 @@ IPTV-org#Telecine Cult
 IPTV-org#Telecine Fun
 IPTV-org#Telecine Premium
 IPTV-org#Telecine Touch
+IPTV-org#The Pet Collective Brazil (720p)
 IPTV-org#TLC Latin America Brazil (720p)
 IPTV-org#TNT Latin America Brazil (720p)
 IPTV-org#Warner Channel Brazil (720p)
-#LG#161 Sony One Emoções
 LG#900 Dark Matter TV Brazil
 LG#915 Runtime
 LG#916 CinEspanto
@@ -1807,12 +1806,13 @@ Movieark#Film Plus Emotion
 Movieark#Film Plus Family
 Movieark#Filmelier TV
 Movieark#Filmelier TV Esperança
+Movieark#Filmelier TV Paixão
 Movieark#Filmelier TV Vida Real
 Movieark#Medo TV
 Movieark#Netmovies
+Movieark#Romance Channel
 Redeitv#TOP MIX TV CANAL 4 FILMES
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 SamsungTVPlus#2685 Cindie Lite Portuguese (BR)
 SamsungTVPlus#2732 Moviesphere (BR)
-#WhaleTVPlus#CINDIE

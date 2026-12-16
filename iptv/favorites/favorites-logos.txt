@@ -9,7 +9,6 @@ IPTV-org#Discovery Theater (720p)#https://i.imgur.com/T07gvEb.png
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#https://i.imgur.com/1pQPxu3.png
 IPTV-org#Discovery World Brazil (720p)#https://i.imgur.com/yNFmUkE.png
 IPTV-org#FailArmy Brazil#https://i.imgur.com/VIpQJxL.png
-IPTV-org#Filmes Suspense#https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png
 IPTV-org#HBO (Brazil) HD (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png
 IPTV-org#HBO 2 (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png
 IPTV-org#HBO Family (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png
@@ -24,23 +23,7 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#https://upload.wikimedia.org/wi
 IPTV-org#L!ke (1080p)#https://i.imgur.com/chHsCzB.png
 IPTV-org#Lifetime Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://i.imgur.com/aiGQtzI.png
-IPTV-org#Pluto TV Aliens#https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png
-IPTV-org#Pluto TV Bang Bang#https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png
-IPTV-org#Pluto TV Cine Classicos#https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png
-IPTV-org#Pluto TV Cine Comedia Romantica#https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png
-IPTV-org#Pluto TV Cine Crime#https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png
-IPTV-org#Pluto TV Cine Drama#https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png
-IPTV-org#Pluto TV Cine Familia#https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png
-IPTV-org#Pluto TV Cine Inspiracao#https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png
-IPTV-org#Pluto TV Cine Romance#https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png
-IPTV-org#Pluto TV Cine Sucessos#https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG.png
-IPTV-org#Pluto TV Desenhos Classicos#https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png
-IPTV-org#Pluto TV Ficcao Cientifica#https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png
-IPTV-org#Pluto TV Filmes Acao#https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png
-IPTV-org#Pluto TV Filmes Aventura#https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png
-IPTV-org#Pluto TV Filmes de Luta#https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png
-IPTV-org#Pluto TV Filmes Nacionais#https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoPNG_1732044719987.png
-IPTV-org#Pluto TV Terror Trash#https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png
+IPTV-org#Pluto TV Cine Comedia (United States) BR#https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png
 IPTV-org#Sony Channel (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png
 IPTV-org#Sony Movies (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png
 IPTV-org#Space Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
@@ -50,10 +33,10 @@ IPTV-org#Telecine Cult#https://i.imgur.com/6GuHXnr.png
 IPTV-org#Telecine Fun#https://i.imgur.com/MO2Ynki.png
 IPTV-org#Telecine Premium#https://i.imgur.com/uVFgIr8.png
 IPTV-org#Telecine Touch#https://i.imgur.com/Nky0hRo.png
+IPTV-org#The Pet Collective Brazil (720p)#https://i.imgur.com/yH7n2dF.png
 IPTV-org#TLC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png
 IPTV-org#TNT Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
 IPTV-org#Warner Channel Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png
-LG#161 Sony One Emoções#http://img.platform.wurl.dev/channel/1422/lg/01620a/LG-Logo-PNG-100x100_v2.png
 LG#900 Dark Matter TV Brazil#https://image.xumo.com/v1/channels/channel/99992147/400x200.png?type=white_cropped
 LG#915 Runtime#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_brazil_1400x2000_0.png
 LG#916 CinEspanto#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/cinespanto_brazil_1400x2000.png
@@ -72,12 +55,13 @@ Movieark#Film Plus Emotion#https://yt3.googleusercontent.com/eGjUuYEUojgg-i0PY8k
 Movieark#Film Plus Family#https://mobdica.com/wp-content/uploads/2026/08/Canais-FilmPlus-Roku-A2Filmes-MobDica-5-1024x576.jpg
 Movieark#Filmelier TV#https://yt3.googleusercontent.com/_vATl2NPfiD7rocQVCzaUFilT83YPW7-VHASIhs_6yVgY2jlFUmd6j89jARhfbLaKy-JQkuD9g=s160-c-k-c0x00ffffff-no-rj
 Movieark#Filmelier TV Esperança#https://yt3.googleusercontent.com/hLEshhWnDH-pwrFJbRTv2pJ6wQH7rdv2BR2TKHs8yS4kBYkBRWz--UNi1E-m0FMOGq5rgKoC=s160-c-k-c0x00ffffff-no-rj
+Movieark#Filmelier TV Paixão#https://preview-amagicloud-sofa-automation-sofa.cloudport.amagi.tv/Images/S3/paxiao_Logo700x200.png
 Movieark#Filmelier TV Vida Real#https://yt3.googleusercontent.com/OAwx_vwElWh-0lXjYKYTCa9x-7dA1jE90QogEdoV5vGtN537NhHi4hokXvHb_I27bngP7rrtsA=s160-c-k-c0x00ffffff-no-rj
 Movieark#Medo TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGay7mqY6LQSqwVNzii1aORvT7auOJBYEWpQ&s
 Movieark#Netmovies#https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png
+Movieark#Romance Channel#https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png
 Redeitv#TOP MIX TV CANAL 4 FILMES#https://s3minio.webativa.com.br/redeitv/top-mix-tv-canal-4-filmes.png
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png
 SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#http://accio.its-newid.net/rt_channel/newid_rt077/lg_channels/img/channel_logo/default/channel_logo.png
 SamsungTVPlus#2732 Moviesphere (BR)#https://static.wikia.nocookie.net/logopedia/images/3/3f/MovieSphere_2022_logo.svg/revision/latest/scale-to-width-down/200?cb=20250814091532
-WhaleTVPlus#CINDIE#http://accio.its-newid.net/rt_channel/newid_rt077/lg_channels/img/channel_logo/default/channel_logo.png

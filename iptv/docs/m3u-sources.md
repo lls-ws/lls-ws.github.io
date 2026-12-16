@@ -2,17 +2,17 @@
 
 # Fontes M3U [apsattv](https://www.apsattv.com) | [iptv-org](https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md)
 
-Total: 83 canais
+Total: 67 canais
 
 ### Provedores M3U Utilizados
 
-* **LG Channels (10 Canais)**
+* **LG Channels (9 Canais)**
   * [brlg.m3u](https://www.apsattv.com/brlg.m3u)
 
-* **IPTV-org (55 Canais)**
+* **IPTV-org (39 Canais)**
   * [br.m3u](https://iptv-org.github.io/iptv/countries/br.m3u)
 
-* **Movieark (12 Canais)**
+* **Movieark (14 Canais)**
   * [moviearkbr.m3u](https://www.apsattv.com/moviearkbr.m3u)
 
 * **Whale TV Plus (1 Canal)**
