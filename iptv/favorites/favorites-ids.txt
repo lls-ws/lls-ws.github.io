@@ -62,5 +62,5 @@ Movieark#Romance Channel#
 Redeitv#TOP MIX TV CANAL 4 FILMES#
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#AdrenalinaPuraTV.us@Brazil
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#
-SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#
+SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#CindieTV.br@BR
 SamsungTVPlus#2732 Moviesphere (BR)#MovieSphere.us@BR
