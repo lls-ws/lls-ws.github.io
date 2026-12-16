@@ -1788,7 +1788,7 @@ IPTV-org#Telecine Touch
 IPTV-org#TLC Latin America Brazil (720p)
 IPTV-org#TNT Latin America Brazil (720p)
 IPTV-org#Warner Channel Brazil (720p)
-LG#161 Sony One Emoções
+#LG#161 Sony One Emoções
 LG#900 Dark Matter TV Brazil
 LG#915 Runtime
 LG#916 CinEspanto
