@@ -92,10 +92,10 @@
 #IPTV-org#ESPN 4 HD (720p)
 #IPTV-org#EUTV (1080p)
 #IPTV-org#EUTV (720p)
-#IPTV-org#FailArmy Brazil
+IPTV-org#FailArmy Brazil
 #IPTV-org#Fala Litoral (480p)
 #IPTV-org#FIFA+ Portuguese (720p)
-#IPTV-org#Filmes Suspense
+IPTV-org#Filmes Suspense
 #IPTV-org#Fish TV (1080p)
 #IPTV-org#Fish TV (720p)
 #IPTV-org#Fonte TV
@@ -179,29 +179,29 @@
 #IPTV-org#Plena TV (720p)
 #IPTV-org#Plenitude TV
 #IPTV-org#Plenitude TV (1080p)
-#IPTV-org#Pluto TV Aliens
+IPTV-org#Pluto TV Aliens
 #IPTV-org#Pluto TV Animais
 #IPTV-org#Pluto TV Anime Acao
 #IPTV-org#Pluto TV Anime BR
-#IPTV-org#Pluto TV Bang Bang
+IPTV-org#Pluto TV Bang Bang
 #IPTV-org#Pluto TV Canal UOL (720p)
-#IPTV-org#Pluto TV Cine Classicos
+IPTV-org#Pluto TV Cine Classicos
 #IPTV-org#Pluto TV Cine Comedia (United States) BR
-#IPTV-org#Pluto TV Cine Comedia Romantica
-#IPTV-org#Pluto TV Cine Crime
-#IPTV-org#Pluto TV Cine Drama
-#IPTV-org#Pluto TV Cine Familia
-#IPTV-org#Pluto TV Cine Inspiracao
-#IPTV-org#Pluto TV Cine Romance
-#IPTV-org#Pluto TV Cine Sucessos
+IPTV-org#Pluto TV Cine Comedia Romantica
+IPTV-org#Pluto TV Cine Crime
+IPTV-org#Pluto TV Cine Drama
+IPTV-org#Pluto TV Cine Familia
+IPTV-org#Pluto TV Cine Inspiracao
+IPTV-org#Pluto TV Cine Romance
+IPTV-org#Pluto TV Cine Sucessos
 #IPTV-org#Pluto TV Cozinha
-#IPTV-org#Pluto TV Desenhos Classicos
+IPTV-org#Pluto TV Desenhos Classicos
 #IPTV-org#Pluto TV Esportes
-#IPTV-org#Pluto TV Ficcao Cientifica
-#IPTV-org#Pluto TV Filmes Acao
-#IPTV-org#Pluto TV Filmes Aventura
-#IPTV-org#Pluto TV Filmes de Luta
-#IPTV-org#Pluto TV Filmes Nacionais
+IPTV-org#Pluto TV Ficcao Cientifica
+IPTV-org#Pluto TV Filmes Acao
+IPTV-org#Pluto TV Filmes Aventura
+IPTV-org#Pluto TV Filmes de Luta
+IPTV-org#Pluto TV Filmes Nacionais
 #IPTV-org#Pluto TV Historia (United States)
 #IPTV-org#Pluto TV Investigacao
 #IPTV-org#Pluto TV Junior
@@ -226,7 +226,7 @@
 #IPTV-org#Pluto TV Series Novelescas
 #IPTV-org#Pluto TV Series Sci-Fi
 #IPTV-org#Pluto TV Shows por Stingray (720p)
-#IPTV-org#Pluto TV Terror Trash
+IPTV-org#Pluto TV Terror Trash
 #IPTV-org#Pluto TV Turbo
 #IPTV-org#Pluto TV Viagens
 #IPTV-org#Pluto TV Vida Real
@@ -1815,4 +1815,4 @@ Redeitv#TOP MIX TV CANAL 4 FILMES
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)
 SamsungTVPlus#2732 Moviesphere (BR)
-TCL#1088 Watch Mojo (BR)
+#TCL#1088 Watch Mojo (BR)
