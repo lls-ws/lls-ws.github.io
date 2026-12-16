@@ -69,7 +69,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=11824
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=11826
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvLs3tK7wPtRK_7phyNMead3BShGbYH4nXmA&s" group-title="Premium",Ação Total
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa01e9e90f4e11dd3dee/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="http://accio.its-newid.net/rt_channel/newid_rt077/lg_channels/img/channel_logo/default/channel_logo.png" group-title="Premium",Cindie Lite
+#EXTINF:-1 tvg-id="CindieTV.br@BR" tvg-logo="http://accio.its-newid.net/rt_channel/newid_rt077/lg_channels/img/channel_logo/default/channel_logo.png" group-title="Premium",Cindie Lite
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/z3_Zb1xdf1HKV7-wda8AmN8HKyM00njbTnp1lcyqZKK5HR4vWkL_fa9XuPjlD6KImCehmYRX1KY=s160-c-k-c0x00ffffff-no-rj" group-title="Premium",Cine Familia
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ebdd098e1daf4002a64bb6e5014cd704/playlist.m3u8

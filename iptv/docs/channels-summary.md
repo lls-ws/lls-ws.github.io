@@ -10,8 +10,8 @@
 | Descrição | Total |
 | :-- | --: |
 | **Total de canais:** | **62** canais |
-| **Total com EPG** | **21** canais |
-| **Total sem EPG** | **41** canais |
+| **Total com EPG** | **22** canais |
+| **Total sem EPG** | **40** canais |
 
 ---
 #### Nota:
@@ -19,7 +19,7 @@
 * **0 canais de Séries**
 ---
 
-## Lista dos 41 Canais sem EPG
+## Lista dos 40 Canais sem EPG
 
 
 ### IPTV-org (24 canais)
@@ -69,6 +69,5 @@
 ### Redeitv (1 canal)
 * Top Mix
 
-### SamsungTVPlus (2 canais)
+### SamsungTVPlus (1 canal)
 * `2670` Adrenalina Pura Halloween
-* `2685` Cindie Lite
