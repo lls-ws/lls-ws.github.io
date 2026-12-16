@@ -1759,23 +1759,23 @@ IPTV-org#Investigation Discovery (Brazil) (720p)
 IPTV-org#L!ke (1080p)
 IPTV-org#Lifetime Latin America Brazil (720p)
 IPTV-org#MyTime Movie Network (Brazil) (720p)
-IPTV-org#Pluto TV Aliens
-IPTV-org#Pluto TV Bang Bang
-IPTV-org#Pluto TV Cine Classicos
-IPTV-org#Pluto TV Cine Comedia Romantica
-IPTV-org#Pluto TV Cine Crime
-IPTV-org#Pluto TV Cine Drama
-IPTV-org#Pluto TV Cine Familia
-IPTV-org#Pluto TV Cine Inspiracao
-IPTV-org#Pluto TV Cine Romance
-IPTV-org#Pluto TV Cine Sucessos
-IPTV-org#Pluto TV Desenhos Classicos
-IPTV-org#Pluto TV Ficcao Cientifica
-IPTV-org#Pluto TV Filmes Acao
-IPTV-org#Pluto TV Filmes Aventura
-IPTV-org#Pluto TV Filmes de Luta
-IPTV-org#Pluto TV Filmes Nacionais
-IPTV-org#Pluto TV Terror Trash
+#IPTV-org#Pluto TV Aliens
+#IPTV-org#Pluto TV Bang Bang
+#IPTV-org#Pluto TV Cine Classicos
+#IPTV-org#Pluto TV Cine Comedia Romantica
+#IPTV-org#Pluto TV Cine Crime
+#IPTV-org#Pluto TV Cine Drama
+#IPTV-org#Pluto TV Cine Familia
+#IPTV-org#Pluto TV Cine Inspiracao
+#IPTV-org#Pluto TV Cine Romance
+#IPTV-org#Pluto TV Cine Sucessos
+#IPTV-org#Pluto TV Desenhos Classicos
+#IPTV-org#Pluto TV Ficcao Cientifica
+#IPTV-org#Pluto TV Filmes Acao
+#IPTV-org#Pluto TV Filmes Aventura
+#IPTV-org#Pluto TV Filmes de Luta
+#IPTV-org#Pluto TV Filmes Nacionais
+#IPTV-org#Pluto TV Terror Trash
 IPTV-org#Sony Channel (Brazil) (720p)
 IPTV-org#Sony Movies (Brazil) (720p)
 IPTV-org#Space Brazil (720p)
