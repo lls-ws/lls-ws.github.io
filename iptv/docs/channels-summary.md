@@ -9,13 +9,13 @@
 
 | Descrição | Total |
 | :-- | --: |
-| **Total de canais:** | **63** canais |
-| **Total com EPG** | **22** canais |
+| **Total de canais:** | **62** canais |
+| **Total com EPG** | **21** canais |
 | **Total sem EPG** | **41** canais |
 
 ---
 #### Nota:
-* **63 canais de Filmes**
+* **62 canais de Filmes**
 * **0 canais de Séries**
 ---
 

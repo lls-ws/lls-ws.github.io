@@ -23,7 +23,6 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#https://upload.wikimedia.org/wi
 IPTV-org#L!ke (1080p)#https://i.imgur.com/chHsCzB.png
 IPTV-org#Lifetime Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://i.imgur.com/aiGQtzI.png
-IPTV-org#Pluto TV Cine Comedia (United States) BR#https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png
 IPTV-org#Sony Channel (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png
 IPTV-org#Sony Movies (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png
 IPTV-org#Space Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png

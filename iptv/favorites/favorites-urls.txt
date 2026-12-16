@@ -23,7 +23,6 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#https://streaming.sattvgo.com.b
 IPTV-org#L!ke (1080p)#https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 IPTV-org#Lifetime Latin America Brazil (720p)#http://170.83.16.50/LIFETIME/index.m3u8
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
-IPTV-org#Pluto TV Cine Comedia (United States) BR#https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
 IPTV-org#Sony Channel (Brazil) (720p)#http://170.83.16.50/SONY_CHANNEL/index.m3u8
 IPTV-org#Sony Movies (Brazil) (720p)#http://45.177.114.115/SONY_MOVIES/index.m3u8
 IPTV-org#Space Brazil (720p)#https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8

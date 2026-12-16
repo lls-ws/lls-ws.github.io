@@ -23,7 +23,6 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#Discovery
 IPTV-org#L!ke (1080p)#Diversos
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
 IPTV-org#MyTime Movie Network (Brazil) (720p)#Romance
-IPTV-org#Pluto TV Cine Comedia (United States) BR#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Sony Movies (Brazil) (720p)#OFF
 IPTV-org#Space Brazil (720p)#Plus
@@ -33,7 +32,7 @@ IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine
 IPTV-org#Telecine Touch#Telecine
-IPTV-org#The Pet Collective Brazil (720p)#NOGROUP
+IPTV-org#The Pet Collective Brazil (720p)#Diversos
 IPTV-org#TLC Latin America Brazil (720p)#Diversos
 IPTV-org#TNT Latin America Brazil (720p)#Plus
 IPTV-org#Warner Channel Brazil (720p)#Diversos

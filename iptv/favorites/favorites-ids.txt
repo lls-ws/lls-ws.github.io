@@ -23,7 +23,6 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#InvestigationDiscovery.br@SD
 IPTV-org#L!ke (1080p)#Lke.br@SD
 IPTV-org#Lifetime Latin America Brazil (720p)#LifetimeLatinAmerica.us@Brazil
 IPTV-org#MyTime Movie Network (Brazil) (720p)#MyTimeMovieNetwork.br@SD
-IPTV-org#Pluto TV Cine Comedia (United States) BR#PlutoTVCineComedia.us@BR
 IPTV-org#Sony Channel (Brazil) (720p)#SonyChannel.br@SD
 IPTV-org#Sony Movies (Brazil) (720p)#SonyMovies.br@SD
 IPTV-org#Space Brazil (720p)#Space.ar@Brazil
