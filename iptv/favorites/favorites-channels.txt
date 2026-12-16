@@ -1,6 +1,6 @@
 #IPTV-org#+MaisUm (720p)
 #IPTV-org#1001 Noites (480p)
-#IPTV-org#A&E Latin America Brazil (720p)
+IPTV-org#A&E Latin America Brazil (720p)
 #IPTV-org#Adesso TV (720p)
 #IPTV-org#Adrenalina Pura TV Brazil
 #IPTV-org#AgroBrasil TV (720p) [Not 24/7]
@@ -1767,9 +1767,9 @@ IPTV-org#History 2 Latin America Brazil (720p)
 IPTV-org#Investigation Discovery (Brazil) (720p)
 IPTV-org#L!ke (1080p)
 IPTV-org#Lifetime Latin America Brazil (720p)
-IPTV-org#Loading (720p)
+#IPTV-org#Loading (720p)
 IPTV-org#MyTime Movie Network (Brazil) (720p)
-IPTV-org#Retro Cartoon (720p)
+#IPTV-org#Retro Cartoon (720p)
 IPTV-org#Sony Channel (Brazil) (720p)
 IPTV-org#Sony Movies (Brazil) (720p)
 IPTV-org#Space Brazil (720p)
@@ -1815,4 +1815,4 @@ TCL#2125 Free TV Crime (BR)
 #WhaleTVPlus#Filmzie
 #WhaleTVPlus#FreeTV Crime
 #WhaleTVPlus#FreeTV Drama
-WhaleTVPlus#Movie Mania
+#WhaleTVPlus#Movie Mania
