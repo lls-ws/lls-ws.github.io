@@ -10,6 +10,6 @@ Pluto#Pluto|Filmes Suspense
 Premium#Cindie|Moviesphere|Netmovies|Ação Total|Cine Familia|TOP MIX|AMC
 Suspense#Booh!|Medo|Dark Matter|Sessao Trash
 Romance#Romance|Spark|MyTime
-Diversos#A&E|TLC|Lifetime|History|Cartoon|FailArmy|Warner|HGTV
+Diversos#A&E|AXN|TLC|Lifetime|History|Cartoon|FailArmy|Warner|HGTV|Animal
 Discovery#Discovery|Investigation
 Plus#Cinemax|Space|TCM|TNT
