@@ -10,8 +10,8 @@
 | Descrição | Total |
 | :-- | --: |
 | **Total de canais:** | **66** canais |
-| **Total com EPG** | **45** canais |
-| **Total sem EPG** | **21** canais |
+| **Total com EPG** | **46** canais |
+| **Total sem EPG** | **20** canais |
 
 ---
 #### Nota:
@@ -19,11 +19,10 @@
 * **0 canais de Séries**
 ---
 
-## Lista dos 21 Canais sem EPG
+## Lista dos 20 Canais sem EPG
 
 
-### IPTV-org (4 canais)
-* AMC
+### IPTV-org (3 canais)
 * Animal Planet
 * HBO
 * L!ke
