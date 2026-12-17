@@ -51,7 +51,7 @@
   <channel site="plex.tv" site_id="6623c114ed4918437ed56ebc" lang="pt" xmltv_id="SparkTVLuzyAmor.es@SD">Spark TV Luz y Amor</channel>
   <channel site="plex.tv" site_id="644874236e1dc0bf5664a674" lang="pt" xmltv_id="MyTimeMovieNetwork.br@SD">MyTime Movie Network</channel>
 
-  <!-- 19 Canais via Pluto TV (pluto.tv) -->
+  <!-- 20 Canais via Pluto TV (pluto.tv) -->
   <channel site="pluto.tv" site_id="61b790b985706b00072cb797" lang="pt" xmltv_id="AdrenalinaPuraTV.us@Brazil">Adrenalina Pura TV</channel>
   <channel site="pluto.tv" site_id="633dcebd80386500074a2461" lang="pt" xmltv_id="FilmelierTV.us@BR">Filmelier TV</channel>
   <channel site="pluto.tv" site_id="5f171d3442a0500007362f22" lang="pt" xmltv_id="FilmesSuspense.us@Brazil">Filmes Suspense</channel>
