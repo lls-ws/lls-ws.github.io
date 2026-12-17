@@ -60,7 +60,7 @@ Formatando nomes configurados em format-names.txt [samsung]...
 Ordenando playlist por prioridade de grupos (groups-map-order-samsung.txt) [samsung]...
 Playlist ordenada com sucesso! (59 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
-Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 66)
+Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 63)
 Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (65 total | 45 com EPG | 20 sem EPG)
-EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 978 programas)
-EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1253 programas)
+EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 1004 programas)
+EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1284 programas)

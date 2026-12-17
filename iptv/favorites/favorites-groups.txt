@@ -20,10 +20,10 @@ IPTV-org#HGTV Latin America Brazil (720p)#Diversos
 IPTV-org#History (Brazil) (720p)#OFF
 IPTV-org#History 2 Latin America Brazil (720p)#OFF
 IPTV-org#Investigation Discovery (Brazil) (720p)#Discovery
-IPTV-org#L!ke (1080p)#Diversos
+IPTV-org#L!ke (1080p)#Gênero
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
 IPTV-org#MyTime Movie Network (Brazil) (720p)#Plus
-IPTV-org#Sony Channel (Brazil) (720p)#Sony
+IPTV-org#Sony Channel (Brazil) (720p)#Plus
 IPTV-org#Sony Movies (Brazil) (720p)#OFF
 IPTV-org#Space Brazil (720p)#Top
 IPTV-org#TCM Latin America Brazil (720p)#Top
@@ -46,7 +46,7 @@ LG#919 Runtime Familia#Runtime
 LG#920 Runtime Comédia#Runtime
 LG#921 Runtime Ação#Runtime
 LG#923 Sessao Trash#Plus
-LG#940 Sony One Cinema#Sony
+LG#940 Sony One Cinema#Gênero
 Movieark#Ação Total TV#Gênero
 Movieark#Booh!#Gênero
 Movieark#Cine Familia#Gênero
@@ -63,7 +63,7 @@ Movieark#Netmovies#Plus
 Movieark#Romance Channel#Gênero
 Movieark#Spark TV Luz E Amor#Plus
 Redeitv#TOP MIX TV CANAL 4 FILMES#Gênero
-SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
-SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
+SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Plus
+SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Gênero
 SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#Plus
 SamsungTVPlus#2732 Moviesphere (BR)#Plus
