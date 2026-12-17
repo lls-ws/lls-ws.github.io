@@ -1,6 +1,6 @@
 **⚙️ Manutenção** [Painel de Controle](https://github.com/lls-ws/lls-ws.github.io/tree/main/iptv/README.md#painel)
 
-Total: 64 canais
+Total: 66 canais
 
 # [Fontes de EPG Utilizadas](https://github.com/lls-ws/epg/tree/master/sites)
 

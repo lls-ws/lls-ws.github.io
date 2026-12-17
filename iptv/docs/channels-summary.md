@@ -10,8 +10,8 @@
 | Descrição | Total |
 | :-- | --: |
 | **Total de canais:** | **65** canais |
-| **Total com EPG** | **43** canais |
-| **Total sem EPG** | **22** canais |
+| **Total com EPG** | **45** canais |
+| **Total sem EPG** | **20** canais |
 
 ---
 #### Nota:
@@ -19,15 +19,13 @@
 * **0 canais de Séries**
 ---
 
-## Lista dos 22 Canais sem EPG
+## Lista dos 20 Canais sem EPG
 
 
-### IPTV-org (5 canais)
+### IPTV-org (3 canais)
 * Animal Planet
-* FailArmy
 * HBO
 * L!ke
-* The Pet Collective
 
 ### LG (3 canais)
 * `897` Dark Matter
