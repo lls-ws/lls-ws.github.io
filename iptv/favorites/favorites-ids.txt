@@ -8,7 +8,6 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#DiscoveryScienceLatinAmer
 IPTV-org#Discovery Theater (720p)#DiscoveryTheater.br@SD
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#DiscoveryTurboLatinAmerica.us@Brazil
 IPTV-org#Discovery World Brazil (720p)#DiscoveryWorld.us@Brazil
-IPTV-org#DreamWorks Channel Latin America Brazil (720p)#DreamWorksChannelLatinAmerica.us@Brazil
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
 IPTV-org#HBO (Brazil) HD (720p)#HBO.br@HD
 IPTV-org#HBO 2 (Brazil) (720p)#HBO2.br@SD
@@ -37,10 +36,12 @@ IPTV-org#The Pet Collective Brazil (720p)#ThePetCollective.us@Brazil
 IPTV-org#TLC Latin America Brazil (720p)#TLCLatinAmerica.us@Brazil
 IPTV-org#TNT Latin America Brazil (720p)#TNTLatinAmerica.us@Brazil
 IPTV-org#Warner Channel Brazil (720p)#WarnerChannel.us@Brazil
+LG#897 Xumo Filmes Grátis#
 LG#900 Dark Matter TV Brazil#DarkMatterTV.br@BR
 LG#915 Runtime#Runtime.us@SD
 LG#916 CinEspanto#CinEspanto.br@BR
 LG#917 Runtime Crime#RuntimeCrimen.es@SD
+LG#918 Runtime Romance#RuntimeRomance.es@SD
 LG#919 Runtime Familia#RuntimeFamilia.br@BR
 LG#920 Runtime Comédia#RuntimeComedia.br@BR
 LG#921 Runtime Ação#RuntimeAcao.br@BR
@@ -60,6 +61,7 @@ Movieark#Filmelier TV Vida Real#
 Movieark#Medo TV#
 Movieark#Netmovies#PlutoTVNetmovies.us@BR
 Movieark#Romance Channel#
+Movieark#Spark TV Luz E Amor#
 Redeitv#TOP MIX TV CANAL 4 FILMES#
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#AdrenalinaPuraTV.us@Brazil
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#

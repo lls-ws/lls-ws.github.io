@@ -80,6 +80,7 @@
 #IPTV-org#Discovery Kids Latin America Brazil (720p)
 #IPTV-org#Discovery Kids Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#Discovery World Brazil (720p) [Geo-blocked]
+#IPTV-org#DreamWorks Channel Latin America Brazil (720p)
 #IPTV-org#DumDum (720p)
 #IPTV-org#Elemental Channel (1080p)
 #IPTV-org#ElyTV (360p)
@@ -621,7 +622,6 @@
 #LG#886 Herdeiros
 #LG#887 Where Stars Land
 #LG#890 K-Vibe
-LG#897 Xumo Filmes Grátis
 #LG#898 NEW KMOVIES
 #LG#899 American Classics
 #LG#901 Pluto TV Cine Sucessos
@@ -637,7 +637,6 @@ LG#897 Xumo Filmes Grátis
 #LG#911 Pluto TV Cine Comédia Romântica
 #LG#912 Pluto TV Ficção Científica
 #LG#913 Pluto TV Cine Família
-LG#918 Runtime Romance
 #LG#924 Cindie TV
 #LG#925 Filmelier TV Vida Real
 #LG#926 Filmelier TV Esperança
@@ -764,7 +763,6 @@ LG#918 Runtime Romance
 #Movieark#Sony One Cinema
 #Movieark#SONY ONE EMOÇÕES
 #Movieark#Sony One Shark Tank Brasil
-Movieark#Spark TV Luz E Amor
 #Movieark#Sporty Net
 #Movieark#Stingray Brazilian Pop
 #Movieark#Stingray Classica
@@ -1764,7 +1762,6 @@ IPTV-org#Discovery Science Latin America Brazil (720p)
 IPTV-org#Discovery Theater (720p)
 IPTV-org#Discovery Turbo Latin America Brazil (720p)
 IPTV-org#Discovery World Brazil (720p)
-#IPTV-org#DreamWorks Channel Latin America Brazil (720p)
 IPTV-org#FailArmy Brazil
 IPTV-org#HBO (Brazil) HD (720p)
 IPTV-org#HBO 2 (Brazil) (720p)
@@ -1793,10 +1790,12 @@ IPTV-org#The Pet Collective Brazil (720p)
 IPTV-org#TLC Latin America Brazil (720p)
 IPTV-org#TNT Latin America Brazil (720p)
 IPTV-org#Warner Channel Brazil (720p)
+LG#897 Xumo Filmes Grátis
 LG#900 Dark Matter TV Brazil
 LG#915 Runtime
 LG#916 CinEspanto
 LG#917 Runtime Crime
+LG#918 Runtime Romance
 LG#919 Runtime Familia
 LG#920 Runtime Comédia
 LG#921 Runtime Ação
@@ -1816,6 +1815,7 @@ Movieark#Filmelier TV Vida Real
 Movieark#Medo TV
 Movieark#Netmovies
 Movieark#Romance Channel
+Movieark#Spark TV Luz E Amor
 Redeitv#TOP MIX TV CANAL 4 FILMES
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)

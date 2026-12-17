@@ -8,7 +8,6 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#https://upload.wikimedia.
 IPTV-org#Discovery Theater (720p)#https://i.imgur.com/T07gvEb.png
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#https://i.imgur.com/1pQPxu3.png
 IPTV-org#Discovery World Brazil (720p)#https://i.imgur.com/yNFmUkE.png
-IPTV-org#DreamWorks Channel Latin America Brazil (720p)#https://i.imgur.com/mZnH8ep.png
 IPTV-org#FailArmy Brazil#https://i.imgur.com/VIpQJxL.png
 IPTV-org#HBO (Brazil) HD (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png
 IPTV-org#HBO 2 (Brazil) (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png
@@ -37,10 +36,12 @@ IPTV-org#The Pet Collective Brazil (720p)#https://i.imgur.com/yH7n2dF.png
 IPTV-org#TLC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png
 IPTV-org#TNT Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
 IPTV-org#Warner Channel Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png
+LG#897 Xumo Filmes Grátis#https://image.xumo.com/v1/channels/channel/99992307/400x200.png?type=white_cropped
 LG#900 Dark Matter TV Brazil#https://image.xumo.com/v1/channels/channel/99992147/400x200.png?type=white_cropped
 LG#915 Runtime#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_brazil_1400x2000_0.png
 LG#916 CinEspanto#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/cinespanto_brazil_1400x2000.png
 LG#917 Runtime Crime#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_crime_brazil_1400x2000.png
+LG#918 Runtime Romance#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_brazil_1400x2000.png
 LG#919 Runtime Familia#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_family_brazil_1400x2000.png
 LG#920 Runtime Comédia#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_comedy_brazil_1400x2000.png
 LG#921 Runtime Ação#https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_action_brazil_1400x2000.png
@@ -60,6 +61,7 @@ Movieark#Filmelier TV Vida Real#https://yt3.googleusercontent.com/OAwx_vwElWh-0l
 Movieark#Medo TV#https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGay7mqY6LQSqwVNzii1aORvT7auOJBYEWpQ&s
 Movieark#Netmovies#https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png
 Movieark#Romance Channel#https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png
+Movieark#Spark TV Luz E Amor#http://img.platform.wurl.dev/channel/1042/lg/7fd93c/LG-Logo-PNG-100x100_v1.png
 Redeitv#TOP MIX TV CANAL 4 FILMES#https://s3minio.webativa.com.br/redeitv/top-mix-tv-canal-4-filmes.png
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#https://i.imgur.com/Pvid2iH.png

@@ -9,27 +9,26 @@
 
 | Descrição | Total |
 | :-- | --: |
-| **Total de canais:** | **63** canais |
-| **Total com EPG** | **34** canais |
-| **Total sem EPG** | **29** canais |
+| **Total de canais:** | **65** canais |
+| **Total com EPG** | **35** canais |
+| **Total sem EPG** | **30** canais |
 
 ---
 #### Nota:
-* **63 canais de Filmes**
+* **65 canais de Filmes**
 * **0 canais de Séries**
 ---
 
-## Lista dos 29 Canais sem EPG
+## Lista dos 30 Canais sem EPG
 
 
-### IPTV-org (13 canais)
+### IPTV-org (12 canais)
 * Animal Planet
 * Discovery Channel
 * Discovery Science
 * Discovery Theater
 * Discovery Turbo
 * Discovery World
-* DreamWorks Channel
 * FailArmy
 * HBO
 * Investigation Discovery
@@ -37,11 +36,12 @@
 * The Pet Collective
 * Warner Channel
 
-### LG (2 canais)
-* `900` Dark Matter
+### LG (3 canais)
+* `897` Dark Matter
 * `940` Sony One Cinema
+* `897` Xumo
 
-### Movieark (12 canais)
+### Movieark (13 canais)
 * Ação Total
 * Booh!
 * Cine Familia
@@ -54,6 +54,7 @@
 * Filmelier Vida Real
 * Medo
 * Romance Channel
+* Spark Luz E Amor
 
 ### Redeitv (1 canal)
 * Top Mix
