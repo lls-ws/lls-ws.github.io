@@ -23,7 +23,7 @@ IPTV-org#Investigation Discovery (Brazil) (720p)#Discovery
 IPTV-org#L!ke (1080p)#Gênero
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
 IPTV-org#MyTime Movie Network (Brazil) (720p)#Plus
-IPTV-org#Sony Channel (Brazil) (720p)#Plus
+IPTV-org#Sony Channel (Brazil) (720p)#Top
 IPTV-org#Sony Movies (Brazil) (720p)#OFF
 IPTV-org#Space Brazil (720p)#Top
 IPTV-org#TCM Latin America Brazil (720p)#Top
