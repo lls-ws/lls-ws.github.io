@@ -22,7 +22,7 @@ IPTV-org#History 2 Latin America Brazil (720p)#OFF
 IPTV-org#Investigation Discovery (Brazil) (720p)#Discovery
 IPTV-org#L!ke (1080p)#Diversos
 IPTV-org#Lifetime Latin America Brazil (720p)#Diversos
-IPTV-org#MyTime Movie Network (Brazil) (720p)#Top
+IPTV-org#MyTime Movie Network (Brazil) (720p)#Plus
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Sony Movies (Brazil) (720p)#OFF
 IPTV-org#Space Brazil (720p)#Top
@@ -36,8 +36,8 @@ IPTV-org#The Pet Collective Brazil (720p)#Diversos
 IPTV-org#TLC Latin America Brazil (720p)#Diversos
 IPTV-org#TNT Latin America Brazil (720p)#Top
 IPTV-org#Warner Channel Brazil (720p)#Diversos
-LG#897 Xumo Filmes Grátis#Premium
-LG#900 Dark Matter TV Brazil#Premium
+LG#897 Xumo Filmes Grátis#Gênero
+LG#900 Dark Matter TV Brazil#Gênero
 LG#915 Runtime#Runtime
 LG#916 CinEspanto#Runtime
 LG#917 Runtime Crime#Runtime
@@ -45,11 +45,11 @@ LG#918 Runtime Romance#Runtime
 LG#919 Runtime Familia#Runtime
 LG#920 Runtime Comédia#Runtime
 LG#921 Runtime Ação#Runtime
-LG#923 Sessao Trash#Top
+LG#923 Sessao Trash#Plus
 LG#940 Sony One Cinema#Sony
-Movieark#Ação Total TV#Premium
-Movieark#Booh!#Premium
-Movieark#Cine Familia#Premium
+Movieark#Ação Total TV#Gênero
+Movieark#Booh!#Gênero
+Movieark#Cine Familia#Gênero
 Movieark#Film Plus#Film Plus
 Movieark#Film Plus Action#Film Plus
 Movieark#Film Plus Emotion#Film Plus
@@ -58,12 +58,12 @@ Movieark#Filmelier TV#Filmelier
 Movieark#Filmelier TV Esperança#Filmelier
 Movieark#Filmelier TV Paixão#Filmelier
 Movieark#Filmelier TV Vida Real#Filmelier
-Movieark#Medo TV#Premium
-Movieark#Netmovies#Top
-Movieark#Romance Channel#Premium
-Movieark#Spark TV Luz E Amor#Top
-Redeitv#TOP MIX TV CANAL 4 FILMES#Premium
+Movieark#Medo TV#Gênero
+Movieark#Netmovies#Plus
+Movieark#Romance Channel#Gênero
+Movieark#Spark TV Luz E Amor#Plus
+Redeitv#TOP MIX TV CANAL 4 FILMES#Gênero
 SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL)#Adrenalina
 SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL)#Adrenalina
-SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#Top
-SamsungTVPlus#2732 Moviesphere (BR)#Top
+SamsungTVPlus#2685 Cindie Lite Portuguese (BR)#Plus
+SamsungTVPlus#2732 Moviesphere (BR)#Plus
