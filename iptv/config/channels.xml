@@ -7,6 +7,7 @@
   <channel site="mi.tv" site_id="br#axn" lang="pt" xmltv_id="AXN.br@SD">AXN</channel>
   <channel site="mi.tv" site_id="br#cinemax" lang="pt" xmltv_id="Cinemax.br@SD">Cinemax</channel>
   <channel site="mi.tv" site_id="br#space" lang="pt" xmltv_id="Space.ar@Brazil">Space</channel>
+  <channel site="mi.tv" site_id="br#tcm" lang="pt" xmltv_id="TCMLatinAmerica.us@Brazil">TCM</channel>
   <channel site="mi.tv" site_id="br#sony" lang="pt" xmltv_id="SonyChannel.br@SD">Sony</channel>
   <channel site="mi.tv" site_id="br#telecine-cult" lang="pt" xmltv_id="TelecineCult.br@SD">Telecine Cult</channel>
   <channel site="mi.tv" site_id="br#telecine-fun" lang="pt" xmltv_id="TelecineFun.br@SD">Telecine Fun</channel>
