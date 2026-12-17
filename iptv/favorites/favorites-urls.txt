@@ -8,6 +8,7 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#https://streaming.sattvgo
 IPTV-org#Discovery Theater (720p)#https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
 IPTV-org#Discovery World Brazil (720p)#https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
+IPTV-org#DreamWorks Channel Latin America Brazil (720p)#https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
 IPTV-org#FailArmy Brazil#https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
 IPTV-org#HBO (Brazil) HD (720p)#https://streaming.sattvgo.com.br/HBO/playlist.m3u8
 IPTV-org#HBO 2 (Brazil) (720p)#https://streaming.sattvgo.com.br/HBO2/playlist.m3u8

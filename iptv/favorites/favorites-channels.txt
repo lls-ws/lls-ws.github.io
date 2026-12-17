@@ -80,7 +80,6 @@
 #IPTV-org#Discovery Kids Latin America Brazil (720p)
 #IPTV-org#Discovery Kids Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#Discovery World Brazil (720p) [Geo-blocked]
-IPTV-org#DreamWorks Channel Latin America Brazil (720p)
 #IPTV-org#DumDum (720p)
 #IPTV-org#Elemental Channel (1080p)
 #IPTV-org#ElyTV (360p)
@@ -1765,6 +1764,7 @@ IPTV-org#Discovery Science Latin America Brazil (720p)
 IPTV-org#Discovery Theater (720p)
 IPTV-org#Discovery Turbo Latin America Brazil (720p)
 IPTV-org#Discovery World Brazil (720p)
+IPTV-org#DreamWorks Channel Latin America Brazil (720p)
 IPTV-org#FailArmy Brazil
 IPTV-org#HBO (Brazil) HD (720p)
 IPTV-org#HBO 2 (Brazil) (720p)

@@ -9,26 +9,27 @@
 
 | Descrição | Total |
 | :-- | --: |
-| **Total de canais:** | **62** canais |
+| **Total de canais:** | **63** canais |
 | **Total com EPG** | **34** canais |
-| **Total sem EPG** | **28** canais |
+| **Total sem EPG** | **29** canais |
 
 ---
 #### Nota:
-* **62 canais de Filmes**
+* **63 canais de Filmes**
 * **0 canais de Séries**
 ---
 
-## Lista dos 28 Canais sem EPG
+## Lista dos 29 Canais sem EPG
 
 
-### IPTV-org (12 canais)
+### IPTV-org (13 canais)
 * Animal Planet
 * Discovery Channel
 * Discovery Science
 * Discovery Theater
 * Discovery Turbo
 * Discovery World
+* DreamWorks Channel
 * FailArmy
 * HBO
 * Investigation Discovery

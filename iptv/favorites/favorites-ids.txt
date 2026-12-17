@@ -8,6 +8,7 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#DiscoveryScienceLatinAmer
 IPTV-org#Discovery Theater (720p)#DiscoveryTheater.br@SD
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#DiscoveryTurboLatinAmerica.us@Brazil
 IPTV-org#Discovery World Brazil (720p)#DiscoveryWorld.us@Brazil
+IPTV-org#DreamWorks Channel Latin America Brazil (720p)#DreamWorksChannelLatinAmerica.us@Brazil
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
 IPTV-org#HBO (Brazil) HD (720p)#HBO.br@HD
 IPTV-org#HBO 2 (Brazil) (720p)#HBO2.br@SD
