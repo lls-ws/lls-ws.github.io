@@ -31,6 +31,12 @@
   <channel site="mi.tv" site_id="br#hgtv" lang="pt" xmltv_id="HGTVLatinAmerica.us@Brazil">HGTV</channel>
   <channel site="mi.tv" site_id="br#warner-channel" lang="pt" xmltv_id="WarnerChannel.us@Brazil">Warner Channel</channel>
 
+  <channel site="mi.tv" site_id="br#discovery" lang="pt" xmltv_id="DiscoveryChannelLatinAmerica.us@Brazil">Discovery</channel>
+  <channel site="mi.tv" site_id="br#discovery-science" lang="pt" xmltv_id="DiscoveryScienceLatinAmerica.us@Brazil">Discovery Science</channel>
+  <channel site="mi.tv" site_id="br#discovery-theater-hd" lang="pt" xmltv_id="DiscoveryTheater.br@SD">Discovery Theater</channel>
+  <channel site="mi.tv" site_id="br#discovery-turbo" lang="pt" xmltv_id="DiscoveryTurboLatinAmerica.us@Brazil">Discovery Turbo</channel>
+  <channel site="mi.tv" site_id="br#discovery-world-hd" lang="pt" xmltv_id="DiscoveryWorld.us@Brazil">Discovery World</channel>
+
   <!-- 12 Canais via Plex TV (plex.tv) -->
   <channel site="plex.tv" site_id="6685ad945ffde3f71a3977d5" lang="pt" xmltv_id="CindieTV.br@BR">Cindie TV</channel>
   <channel site="plex.tv" site_id="6683faa4cd6f1d394094114b" lang="pt" xmltv_id="CinEspanto.br@BR">CinEspanto</channel>
