@@ -22,6 +22,9 @@
   <channel site="mi.tv" site_id="br#hbo-family-hd" lang="pt" xmltv_id="HBOFamily.br@SD">HBO Family HD</channel>
   <channel site="mi.tv" site_id="br#hbo-plus-brasil-hd" lang="pt" xmltv_id="HBOPlus.br@SD">HBO Plus HD</channel>
   <channel site="mi.tv" site_id="br#hbo-signature" lang="pt" xmltv_id="HBOSignature.br@SD">HBO Signature</channel>
+  <channel site="mi.tv" site_id="br#max-1" lang="pt" xmltv_id="HBOMundi.br@SD">HBO Mundi</channel>
+  <channel site="mi.tv" site_id="br#max-up" lang="pt" xmltv_id="HBOPop.br@SD">HBO Pop</channel>
+
   <channel site="mi.tv" site_id="br#hgtv" lang="pt" xmltv_id="HGTVLatinAmerica.us@Brazil">HGTV</channel>
 
   <!-- 12 Canais via Plex TV (plex.tv) -->
