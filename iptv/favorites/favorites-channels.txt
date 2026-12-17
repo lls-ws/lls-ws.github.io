@@ -621,7 +621,7 @@
 #LG#886 Herdeiros
 #LG#887 Where Stars Land
 #LG#890 K-Vibe
-#LG#897 Xumo Filmes Grátis
+LG#897 Xumo Filmes Grátis
 #LG#898 NEW KMOVIES
 #LG#899 American Classics
 #LG#901 Pluto TV Cine Sucessos
@@ -637,7 +637,7 @@
 #LG#911 Pluto TV Cine Comédia Romântica
 #LG#912 Pluto TV Ficção Científica
 #LG#913 Pluto TV Cine Família
-#LG#918 Runtime Romance
+LG#918 Runtime Romance
 #LG#924 Cindie TV
 #LG#925 Filmelier TV Vida Real
 #LG#926 Filmelier TV Esperança
@@ -764,7 +764,7 @@
 #Movieark#Sony One Cinema
 #Movieark#SONY ONE EMOÇÕES
 #Movieark#Sony One Shark Tank Brasil
-#Movieark#Spark TV Luz E Amor
+Movieark#Spark TV Luz E Amor
 #Movieark#Sporty Net
 #Movieark#Stingray Brazilian Pop
 #Movieark#Stingray Classica
