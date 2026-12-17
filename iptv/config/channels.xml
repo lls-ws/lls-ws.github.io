@@ -2,6 +2,7 @@
 <channels>  
   <!-- 30 Canais via Mi TV (mi.tv) -->
   <channel site="mi.tv" site_id="br#a-e" lang="pt" xmltv_id="AELatinAmerica.us@Brazil">A&amp;E</channel>
+  <channel site="mi.tv" site_id="br#amc-brasil" lang="pt" xmltv_id="AMCLatinAmerica.us@Brazil">AMC Brasil</channel>
   <channel site="mi.tv" site_id="br#animal-planet" lang="pt" xmltv_id="AnimalPlanet.br@SD">Animal Planet</channel>
   <channel site="mi.tv" site_id="br#axn" lang="pt" xmltv_id="AXN.br@SD">AXN</channel>
   <channel site="mi.tv" site_id="br#cinemax" lang="pt" xmltv_id="Cinemax.br@SD">Cinemax</channel>
