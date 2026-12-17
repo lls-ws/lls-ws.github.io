@@ -12,4 +12,4 @@ Suspense#Booh!|Medo|Dark Matter
 Romance#Romance|Spark|MyTime
 Diversos#A&E|AXN|TLC|Lifetime|History|Cartoon|FailArmy|Warner|HGTV|Animal|L!ke|Pet Collective
 Discovery#Discovery|Investigation
-Top#Cinemax|Space|TCM|TNT|Cindie|Moviesphere|Netmovies|Sessao Trash
+Top#Cinemax|Space|TCM|TNT|Cindie|Moviesphere|Netmovies|Sessao Trash|DreamWorks
