@@ -17,6 +17,7 @@
 #IPTV-org#AWTV (1080p) [Geo-blocked]
 #IPTV-org#BabyFirst Brazil
 #IPTV-org#Band (720p)
+#IPTV-org#Band RS (720p)
 #IPTV-org#Band Sports (1080p)
 #IPTV-org#BandNews (1080p)
 #IPTV-org#Bem Mais TV (1080p)
@@ -79,6 +80,7 @@
 #IPTV-org#Discovery Kids Latin America Brazil (720p)
 #IPTV-org#Discovery Kids Latin America Brazil (720p) [Geo-blocked]
 #IPTV-org#Discovery World Brazil (720p) [Geo-blocked]
+#IPTV-org#DreamWorks Channel Latin America Brazil (720p)
 #IPTV-org#DumDum (720p)
 #IPTV-org#Elemental Channel (1080p)
 #IPTV-org#ElyTV (360p)
@@ -93,6 +95,7 @@
 #IPTV-org#EUTV (1080p)
 #IPTV-org#EUTV (720p)
 #IPTV-org#Fala Litoral (480p)
+#IPTV-org#FashionTV (Brazil) (720p)
 #IPTV-org#FIFA+ Portuguese (720p)
 #IPTV-org#Filmes Suspense
 #IPTV-org#Fish TV (1080p)
@@ -242,6 +245,7 @@
 #IPTV-org#RecordTV Interior SP
 #IPTV-org#RecordTV Itapoan (720p) [Geo-blocked]
 #IPTV-org#RecordTV Rio (720p) [Geo-blocked]
+#IPTV-org#RecordTV Sao Paulo (720p)
 #IPTV-org#RecordTV Sao Paulo (720p) [Geo-blocked]
 #IPTV-org#Red Bull TV BR (1080p)
 #IPTV-org#Rede Brasil (1080p)
@@ -302,6 +306,7 @@
 #IPTV-org#TNT Novelas Brazil (720p)
 #IPTV-org#TNT Series Latin America Brazil (720p)
 #IPTV-org#Tokusato
+#IPTV-org#Tooncast Brasil
 #IPTV-org#Tooncast Brasil (480p)
 #IPTV-org#Tooncast Brazil (720p)
 #IPTV-org#Trace Brazuca HD (1080p)

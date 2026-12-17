@@ -10,8 +10,8 @@
 | Descrição | Total |
 | :-- | --: |
 | **Total de canais:** | **62** canais |
-| **Total com EPG** | **22** canais |
-| **Total sem EPG** | **40** canais |
+| **Total com EPG** | **34** canais |
+| **Total sem EPG** | **28** canais |
 
 ---
 #### Nota:
@@ -19,13 +19,11 @@
 * **0 canais de Séries**
 ---
 
-## Lista dos 40 Canais sem EPG
+## Lista dos 28 Canais sem EPG
 
 
-### IPTV-org (24 canais)
+### IPTV-org (12 canais)
 * Animal Planet
-* AXN
-* Cinemax
 * Discovery Channel
 * Discovery Science
 * Discovery Theater
@@ -33,19 +31,9 @@
 * Discovery World
 * FailArmy
 * HBO
-* HBO 2
-* HBO Family
-* HBO Mundi
-* HBO Pop
-* HBO Signature
-* HBO+
-* HGTV
 * Investigation Discovery
 * L!ke
-* Space
-* TCM
 * The Pet Collective
-* TNT
 * Warner Channel
 
 ### LG (2 canais)

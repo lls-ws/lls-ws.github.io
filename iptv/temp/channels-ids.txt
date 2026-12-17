@@ -18,6 +18,7 @@ IPTV-org#Avatar: A lenda de Aang#AvatarAlendadeAang.us@BR
 IPTV-org#AWTV (1080p) [Geo-blocked]#AWTV.br@HD
 IPTV-org#AXN (Brazil) (720p)#AXN.br@SD
 IPTV-org#Band (720p)#Band.br@SD
+IPTV-org#Band RS (720p)#BandRS.br@SD
 IPTV-org#Band Sports (1080p)#BandSports.br@SD
 IPTV-org#BandNews (1080p)#BandNews.br@SD
 IPTV-org#Bem Mais TV (1080p)#BemMaisTV.br@HD
@@ -77,6 +78,7 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#DiscoveryScienceLatinAmer
 IPTV-org#Discovery Theater (720p)#DiscoveryTheater.br@SD
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#DiscoveryTurboLatinAmerica.us@Brazil
 IPTV-org#Discovery World Brazil (720p)#DiscoveryWorld.us@Brazil
+IPTV-org#DreamWorks Channel Latin America Brazil (720p)#DreamWorksChannelLatinAmerica.us@Brazil
 IPTV-org#DumDum (720p)#DumDum.br@SD
 IPTV-org#Elemental Channel (1080p)#ElementalChannel.br@SD
 IPTV-org#ElyTV (360p)#ElyTV.br@SD
@@ -89,6 +91,7 @@ IPTV-org#ESPN 4 HD (720p)#ESPN4.br@HD
 IPTV-org#EUTV (1080p)#EUTV.br@SD
 IPTV-org#FailArmy Brazil#FailArmy.us@Brazil
 IPTV-org#Fala Litoral (480p)#FalaLitoral.br@SD
+IPTV-org#FashionTV (Brazil) (720p)#FashionTV.br@SD
 IPTV-org#FIFA+ Portuguese (720p)#FIFAPlus.uk@Portuguese
 IPTV-org#Filmes Suspense#FilmesSuspense.us@BR
 IPTV-org#Fish TV (720p)#FishTV.br@SD
@@ -230,6 +233,7 @@ IPTV-org#RCTV Brasil#RCTVBrasil.br@SD
 IPTV-org#Record (720p)#Record.br@SD
 IPTV-org#Record News (720p)#RecordNews.br@SD
 IPTV-org#RecordTV Interior SP#RecordTVInteriorSP.br@SD
+IPTV-org#RecordTV Sao Paulo (720p)#RecordTVSaoPaulo.br@SD
 IPTV-org#Red Bull TV BR (1080p)#RedBullTV.at@BR
 IPTV-org#Rede Brasil (1080p)#RedeBrasil.br@SD
 IPTV-org#Rede CNT Rio de Janeiro (720p)#RedeCNTRiodeJaneiro.br@SD
@@ -294,6 +298,7 @@ IPTV-org#TNT Latin America Brazil (720p)#TNTLatinAmerica.us@Brazil
 IPTV-org#TNT Novelas Brazil (720p)#TNTNovelas.us@Brazil
 IPTV-org#TNT Series Latin America Brazil (720p)#TNTSeriesLatinAmerica.us@Brazil
 IPTV-org#Tokusato#Tokusato.us@Brazil
+IPTV-org#Tooncast Brasil#TooncastBrasil.br@SD
 IPTV-org#Tooncast Brazil (720p)#Tooncast.us@Brazil
 IPTV-org#Trace Brazuca HD (1080p)#TraceBrazuca.fr@HD
 IPTV-org#Travel Box Brazil (720p)#TravelBoxBrazil.br@SD

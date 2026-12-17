@@ -18,6 +18,7 @@ IPTV-org#Avatar: A lenda de Aang#https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3
 IPTV-org#AWTV (1080p) [Geo-blocked]#https://awtv.nuvemplay.live/hls/stream.m3u8
 IPTV-org#AXN (Brazil) (720p)#http://170.83.16.50/AXN/index.m3u8
 IPTV-org#Band (720p)#http://170.84.165.204/BAND_HD/index.m3u8
+IPTV-org#Band RS (720p)#https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 IPTV-org#Band Sports (1080p)#https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
 IPTV-org#BandNews (1080p)#https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
 IPTV-org#Bem Mais TV (1080p)#https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
@@ -77,6 +78,7 @@ IPTV-org#Discovery Science Latin America Brazil (720p)#https://streaming.sattvgo
 IPTV-org#Discovery Theater (720p)#https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
 IPTV-org#Discovery Turbo Latin America Brazil (720p)#https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
 IPTV-org#Discovery World Brazil (720p)#https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
+IPTV-org#DreamWorks Channel Latin America Brazil (720p)#https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
 IPTV-org#DumDum (720p)#http://186.219.52.187/zoomoo/index.m3u8
 IPTV-org#Elemental Channel (1080p)#https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8
 IPTV-org#ElyTV (360p)#https://stmv1.srvsite.com/ely/ely/playlist.m3u8
@@ -89,6 +91,7 @@ IPTV-org#ESPN 4 HD (720p)#https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u
 IPTV-org#EUTV (1080p)#https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 IPTV-org#FailArmy Brazil#https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
 IPTV-org#Fala Litoral (480p)#https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
+IPTV-org#FashionTV (Brazil) (720p)#https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 IPTV-org#FIFA+ Portuguese (720p)#https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
 IPTV-org#Filmes Suspense#https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 IPTV-org#Fish TV (720p)#http://170.83.16.50/FISH_TV/index.m3u8
@@ -230,6 +233,7 @@ IPTV-org#RCTV Brasil#https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
 IPTV-org#Record (720p)#http://170.84.165.204/Record_HD/index.m3u8
 IPTV-org#Record News (720p)#http://45.177.114.115/RECORD_NEWS/index.m3u8
 IPTV-org#RecordTV Interior SP#http://200.77.176.130:8000/udp/224.0.0.4:49152
+IPTV-org#RecordTV Sao Paulo (720p)#https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 IPTV-org#Red Bull TV BR (1080p)#https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
 IPTV-org#Rede Brasil (1080p)#https://redebrasil.nuvemplay.live/hls/stream.m3u8
 IPTV-org#Rede CNT Rio de Janeiro (720p)#http://170.83.49.66:8083/REDECNTHD/index.m3u8
@@ -294,6 +298,7 @@ IPTV-org#TNT Latin America Brazil (720p)#https://streaming.sattvgo.com.br/TNT_HD
 IPTV-org#TNT Novelas Brazil (720p)#https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
 IPTV-org#TNT Series Latin America Brazil (720p)#https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
 IPTV-org#Tokusato#https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
+IPTV-org#Tooncast Brasil#https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 IPTV-org#Tooncast Brazil (720p)#http://170.83.16.50/TOONCAST/index.m3u8
 IPTV-org#Trace Brazuca HD (1080p)#https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 IPTV-org#Travel Box Brazil (720p)#http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8

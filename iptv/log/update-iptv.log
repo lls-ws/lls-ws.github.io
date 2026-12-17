@@ -10,10 +10,10 @@ Baixando: WhaleTVPlus...
 Baixando: IPTV-org...
 === 2. Extraindo metadados para temp/ ===
 === 3. Atualizando favorites/favorites-channels.txt ===
-Novos canais adicionados em favorites-channels.txt: 0
+Novos canais adicionados em favorites-channels.txt: 5
 Download e extração concluídos!
 === 1. Detectando novos canais para news-channels.log ===
-Nenhum canal inédito encontrado nesta verificação.
+Adicionados 5 novos canais no topo de /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/news-channels.log
 === 2. Atualizando arquivos de favoritos [default] ===
 === 3. Herdando logos de canais semelhantes [default] ===
 Total de logos preenchidos por semelhança: 0
@@ -60,7 +60,7 @@ Formatando nomes configurados em format-names.txt [samsung]...
 Ordenando playlist por prioridade de grupos (groups-map-order-samsung.txt) [samsung]...
 Playlist ordenada com sucesso! (59 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
-Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 43)
-Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (62 total | 22 com EPG | 40 sem EPG)
-EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 922 programas)
-EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1205 programas)
+Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 57)
+Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (62 total | 34 com EPG | 28 sem EPG)
+EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 783 programas)
+EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1060 programas)
