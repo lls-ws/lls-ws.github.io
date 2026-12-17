@@ -15,10 +15,8 @@ Download e extração concluídos!
 === 1. Detectando novos canais para news-channels.log ===
 Nenhum canal inédito encontrado nesta verificação.
 === 2. Atualizando arquivos de favoritos [default] ===
-  [ID HERDADO DO XML] LG#918 Runtime Romance -> RuntimeRomance.es@SD
 === 3. Herdando logos de canais semelhantes [default] ===
-  [LOGO HERDADO] Movieark#Spark TV Luz E Amor -> http://img.platform.wurl.dev/channel/1042/lg/7fd93c/LG-Logo-PNG-100x100_v1.png
-Total de logos preenchidos por semelhança: 1
+Total de logos preenchidos por semelhança: 0
 Arquivos sincronizados [default]:
    69 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-ids.txt
    69 /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/favorites/favorites-logos.txt

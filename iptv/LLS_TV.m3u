@@ -95,6 +95,8 @@ https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa9ee9e90f4e11dd42ea/bunnycontent_main.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://s3minio.webativa.com.br/redeitv/top-mix-tv-canal-4-filmes.png" group-title="Premium",Top Mix
 https://video01.logicahost.com.br/topmixtvfilmes/topmixtvfilmes/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.xumo.com/v1/channels/channel/99992307/400x200.png?type=white_cropped" group-title="Premium",Xumo
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992307&ads.xumo_streamId=99992307&ads.channelId=99992307&ads.inventory_router_id=377&ads.csid=lgchannels_br_xumofreemoviesbrazil_ssai&ads.channelName=XumoFreeMoviesBrazil&ads.xumo_contentName=XumoFreeMoviesBrazil&ads.xumo_contentId=5&ads.xumo_providerName=XumoFreeMoviesBrazil&ads.xumo_providerId=5&ads.content_category=IAB1-7&ads.content_genre=Entertainment,Drama,GD&ads.content_language=en&ads.content_rating=tv-ma&ads.coppa=0&ads._fw_content_genre=Entertainment,Drama,GD&aws.brightLineAdSignalingEnabled=true
 #EXTINF:-1 tvg-id="AELatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Diversos",A&E
 http://79.127.238.228:14551
 #EXTINF:-1 tvg-id="AnimalPlanet.br@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Diversos",Animal Planet
@@ -127,5 +129,3 @@ https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
 https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscovery.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Discovery",Investigation Discovery
 https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://image.xumo.com/v1/channels/channel/99992307/400x200.png?type=white_cropped" group-title="NOGROUP",Xumo
-https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992307&ads.xumo_streamId=99992307&ads.channelId=99992307&ads.inventory_router_id=377&ads.csid=lgchannels_br_xumofreemoviesbrazil_ssai&ads.channelName=XumoFreeMoviesBrazil&ads.xumo_contentName=XumoFreeMoviesBrazil&ads.xumo_contentId=5&ads.xumo_providerName=XumoFreeMoviesBrazil&ads.xumo_providerId=5&ads.content_category=IAB1-7&ads.content_genre=Entertainment,Drama,GD&ads.content_language=en&ads.content_rating=tv-ma&ads.coppa=0&ads._fw_content_genre=Entertainment,Drama,GD&aws.brightLineAdSignalingEnabled=true
