@@ -7,7 +7,7 @@ Adrenalina#Adrenalina
 Film Plus#Film Plus
 Runtime#Runtime|CinEspanto
 Pluto#Pluto|Filmes Suspense
-Premium#Ação Total|Cine Familia|TOP MIX|AMC|Booh!|Medo|Dark Matter
+Premium#Ação Total|Cine Familia|TOP MIX|AMC|Booh!|Medo|Dark Matter|Xumo
 Diversos#A&E|AXN|TLC|Lifetime|History|Cartoon|FailArmy|Warner|HGTV|Animal|L!ke|Pet Collective
 Discovery#Discovery|Investigation
 Top#Cinemax|Space|TCM|TNT|Cindie|Moviesphere|Netmovies|Sessao Trash|Romance|Spark|MyTime
