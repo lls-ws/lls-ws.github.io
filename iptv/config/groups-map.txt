@@ -1,4 +1,4 @@
-OFF#AMC Latin America Brazil|History|History 2 Latin America Brazil|Sony Movies
+OFF#History|History 2 Latin America Brazil|Sony Movies
 Telecine#Telecine
 HBO#HBO
 Filmelier#Filmelier
@@ -8,5 +8,5 @@ Pluto#Pluto|Filmes Suspense
 Gênero#Ação Total|Cine Familia|TOP MIX|AMC|Booh!|Medo|Dark Matter|Xumo|Romance|L!ke|Halloween|Sony One
 Diversos#A&E|AXN|TLC|Lifetime|History|Cartoon|FailArmy|HGTV|Animal|Pet Collective
 Discovery#Discovery|Investigation
-Top#Cinemax|Space|TCM|TNT|Warner|Sony
+Top#Cinemax|Space|TCM|TNT|Warner|Sony|AMC
 Plus#Cindie|Moviesphere|Netmovies|Sessao Trash|Spark|MyTime|Adrenalina
