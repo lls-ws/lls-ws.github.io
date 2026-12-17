@@ -9,14 +9,18 @@
   <channel site="mi.tv" site_id="br#space" lang="pt" xmltv_id="Space.ar@Brazil">Space</channel>
   <channel site="mi.tv" site_id="br#tcm" lang="pt" xmltv_id="TCMLatinAmerica.us@Brazil">TCM</channel>
   <channel site="mi.tv" site_id="br#tnt" lang="pt" xmltv_id="TNTLatinAmerica.us@Brazil">TNT</channel>
+
   <channel site="mi.tv" site_id="br#sony" lang="pt" xmltv_id="SonyChannel.br@SD">Sony</channel>
+
   <channel site="mi.tv" site_id="br#telecine-cult" lang="pt" xmltv_id="TelecineCult.br@SD">Telecine Cult</channel>
   <channel site="mi.tv" site_id="br#telecine-fun" lang="pt" xmltv_id="TelecineFun.br@SD">Telecine Fun</channel>
   <channel site="mi.tv" site_id="br#telecine-premium" lang="pt" xmltv_id="TelecinePremium.br@SD">Telecine Premium</channel>
   <channel site="mi.tv" site_id="br#telecine-touch" lang="pt" xmltv_id="TelecineTouch.br@SD">Telecine Touch</channel>
   <channel site="mi.tv" site_id="br#telecine-action" lang="pt" xmltv_id="TelecineAction.br@SD">Telecine Action</channel>
+
   <channel site="mi.tv" site_id="br#tlc" lang="pt" xmltv_id="TLCLatinAmerica.us@Brazil">TLC</channel>
   <channel site="mi.tv" site_id="br#lifetime-brazil" lang="pt" xmltv_id="LifetimeLatinAmerica.us@Brazil">Lifetime Brazil</channel>
+
   <channel site="mi.tv" site_id="br#h2" lang="pt" xmltv_id="History2LatinAmerica.us@Brazil">History 2</channel>
   <channel site="mi.tv" site_id="br#history-channel" lang="pt" xmltv_id="History.br@SD">History Channel</channel>
 
@@ -36,6 +40,7 @@
   <channel site="mi.tv" site_id="br#discovery-theater-hd" lang="pt" xmltv_id="DiscoveryTheater.br@SD">Discovery Theater</channel>
   <channel site="mi.tv" site_id="br#discovery-turbo" lang="pt" xmltv_id="DiscoveryTurboLatinAmerica.us@Brazil">Discovery Turbo</channel>
   <channel site="mi.tv" site_id="br#discovery-world-hd" lang="pt" xmltv_id="DiscoveryWorld.us@Brazil">Discovery World</channel>
+  <channel site="mi.tv" site_id="br#investigacao-discovery" lang="pt" xmltv_id="InvestigationDiscovery.br@SD">Investigação Discovery</channel>
 
   <!-- 12 Canais via Plex TV (plex.tv) -->
   <channel site="plex.tv" site_id="6685ad945ffde3f71a3977d5" lang="pt" xmltv_id="CindieTV.br@BR">Cindie TV</channel>
