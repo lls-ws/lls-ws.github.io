@@ -35,7 +35,7 @@ IPTV-org#Telecine Touch#Telecine
 IPTV-org#The Pet Collective Brazil (720p)#Diversos
 IPTV-org#TLC Latin America Brazil (720p)#Diversos
 IPTV-org#TNT Latin America Brazil (720p)#Top
-IPTV-org#Warner Channel Brazil (720p)#Diversos
+IPTV-org#Warner Channel Brazil (720p)#Top
 LG#897 Xumo Filmes Grátis#Gênero
 LG#900 Dark Matter TV Brazil#Gênero
 LG#915 Runtime#Runtime
