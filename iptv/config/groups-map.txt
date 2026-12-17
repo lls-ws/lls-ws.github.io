@@ -5,7 +5,7 @@ Filmelier#Filmelier
 Film Plus#Film Plus
 Runtime#Runtime|CinEspanto
 Pluto#Pluto|Filmes Suspense
-Gênero#Ação Total|Cine Familia|TOP MIX|AMC|Booh!|Medo|Dark Matter|Xumo|Romance|L!ke|Halloween|Sony One
+Gênero#Ação Total|Cine Familia|TOP MIX|Booh!|Medo|Dark Matter|Xumo|Romance|L!ke|Halloween|Sony One
 Diversos#A&E|AXN|TLC|Lifetime|History|Cartoon|FailArmy|HGTV|Animal|Pet Collective
 Discovery#Discovery|Investigation
 Top#Cinemax|Space|TCM|TNT|Warner|Sony|AMC
