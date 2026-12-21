@@ -8,7 +8,6 @@ IPTV-org#AgroCanal (720p)#https://i.imgur.com/5XyopHf.png
 IPTV-org#AgroMais (720p)#https://i.imgur.com/sFcOZeo.png
 IPTV-org#Alpha Channel (720p)#https://i.imgur.com/c1QqslA.png
 IPTV-org#Amazon Sat (1080p)#https://i.imgur.com/7rjCS5i.png
-IPTV-org#AMC Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
 IPTV-org#Angel TV Portuguese (720p)#https://i.imgur.com/qKLEGU7.png
 IPTV-org#Animal Planet (Brazil) HD (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png
 IPTV-org#Araruna TV (614p)#https://i.imgur.com/jl39ula.png
@@ -27,7 +26,6 @@ IPTV-org#Blitstv#https://i.imgur.com/FO4QTRf.jpeg
 IPTV-org#BM&C News (720p)#https://i.imgur.com/pOUY2Uz.png
 IPTV-org#Boas Novas (1080p)#https://i.imgur.com/ZqhizdP.png
 IPTV-org#Bob Esponja Calca Quadrada (720p)#https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png
-IPTV-org#Box Kids TV (720p)#https://upload.wikimedia.org/wikipedia/commons/1/18/Boxkidstv.png
 IPTV-org#BR8 TV#https://i.ibb.co/1QZv2q1/Br8-fb-graph.png
 IPTV-org#Cabo Frio TV (720p)#https://i.imgur.com/mPi6Wp3.png
 IPTV-org#Canal 25 Jundiai (404p) [Not 24/7]#https://i.imgur.com/7igGMwH.png
@@ -96,8 +94,8 @@ IPTV-org#FIFA+ Portuguese (720p)#https://upload.wikimedia.org/wikipedia/commons/
 IPTV-org#Filmes Suspense#https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png
 IPTV-org#Fish TV (720p)#https://www.fishtv.com/public/site/images/logos/fishtv.svg
 IPTV-org#Fonte TV#https://i.imgur.com/7q2BmNc.png
+IPTV-org#Food Network Latin America Brazil (720p)#https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png
 IPTV-org#Fora Tedio TV (720p)#https://i.imgur.com/R9ul4T1.png
-IPTV-org#Futura (720p)#https://i.ibb.co/Pz6Nqk7w/logo-futura-vazado.png
 IPTV-org#Geekdot (720p)#https://i.imgur.com/jML1u4O.png
 IPTV-org#Ghost TV (712p) [Not 24/7]#https://i.imgur.com/ZVO8GVI.png
 IPTV-org#GloboNews (1080p)#https://i.imgur.com/3yZyaCm.png
@@ -151,7 +149,6 @@ IPTV-org#MTV Pluto TV BR#https://images.pluto.tv/channels/5f1212fb81e85c00077ae9
 IPTV-org#MTV Reality (720p)#https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png
 IPTV-org#MTV Rocks#https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png
 IPTV-org#MTV Shore#https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png
-IPTV-org#Music Box Brazil (720p)#https://i.imgur.com/CDPCF2X.png
 IPTV-org#MyTime Movie Network (Brazil) (720p)#https://i.imgur.com/aiGQtzI.png
 IPTV-org#N Sports (1080p)#https://i.imgur.com/7QnJojr.png
 IPTV-org#Naruto Brazil#https://i.imgur.com/M8X3Kvc.png
@@ -301,7 +298,6 @@ IPTV-org#Tokusato#https://i.imgur.com/tWpjXtl.png
 IPTV-org#Tooncast Brasil#https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058
 IPTV-org#Tooncast Brazil (720p)#https://i.imgur.com/3yXRbQy.png
 IPTV-org#Trace Brazuca HD (1080p)#https://i.imgur.com/DFBocPu.png
-IPTV-org#Travel Box Brazil (720p)#https://i.imgur.com/3tBJERH.png
 IPTV-org#Turma da Monica (720p)#https://i.imgur.com/nrvPPrW.png
 IPTV-org#TV 3 Curitiba (720p)#https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776133208960-o2l2f7f02f.png
 IPTV-org#TV A Critica (1080p)#https://i.imgur.com/j51rBro.png
@@ -421,7 +417,6 @@ LG#132 CNN Brasil#https://d3bd0tgyk368z1.cloudfront.net/feeds/images/cnn_brasil/
 LG#133 CNN MONEY#https://d3bd0tgyk368z1.cloudfront.net/feeds/cnn_money_artwork/Logo_700X200.png
 LG#134 Times Brasil#https://lge-static.ottera.tv/prod/tbr/linear_channel/anamorphic-logo/400x200/anamorphic_logo_tb.png
 LG#135 Bandeirantes#https://d3bd0tgyk368z1.cloudfront.net/feeds/images/bandnews/Bandeirantes/05102026-161638519/logo_400x200.png
-LG#137 TIME#https://image.xumo.com/v1/channels/channel/99992482/400x200.png?type=white_cropped
 LG#138 Record News#https://lge-static.ottera.tv/prod/ottpri/linear_channel/logo/711x400/16x9_rectangle_0.png
 LG#140 Euronews Português#https://images.pluto.tv/channels/619e6614c9d9650007a2b171/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png
 LG#141 USA TODAY News#https://image.xumo.com/v1/channels/channel/99992484/400x200.png?type=white_cropped
@@ -433,6 +428,7 @@ LG#147 AuriVerde Brasil#https://lge-static.ottera.tv/prod/avb/linear_channel/ana
 LG#151 Terraviva#http://img.platform.wurl.dev/channel/2176/lg/3943d0/LG-Logo-PNG-100x100_v1.png
 LG#152 Canal Rural#https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Canal_Rural/lg_artwork/canal_rural700x200.png
 LG#153 Brintv#https://d3bd0tgyk368z1.cloudfront.net/feeds/brintv/Logo700x200.png
+LG#154 Fish TV#http://img.platform.wurl.dev/channel/2388/lg/d6f13a/LG-Logo-PNG-100x100_v1.png
 LG#155 TV Aparecida#https://d3bd0tgyk368z1.cloudfront.net/feeds/tvaparecida/MARCA_TV_AP_FUNDO_ID_800x200.png
 LG#156 Rede Vida#https://d3bd0tgyk368z1.cloudfront.net/feeds/redevida_turnaround/artwork/RedevidaLGLogo.png
 LG#158 The Chosen#https://db6iftd8li11q.cloudfront.net/Chosen_Logo_400x200.png
@@ -447,13 +443,13 @@ LG#166 PlayTV#https://lge-static.ottera.tv/prod/pla/linear_channel/thumbnails/po
 LG#167 Amor de Aluguel by Noverama TV#https://d3bd0tgyk368z1.cloudfront.net/feeds/images/sofa-amorde/Logo_400x200.png
 LG#170 Heartland#https://d2mxb63djushzm.cloudfront.net/images/Heartland_LGChannel_Logo_400x200.png
 LG#171 Rookie Blue#https://d3bd0tgyk368z1.cloudfront.net/feeds/images/RookieBlue_Logo_400x200.png
+LG#190 Kwai#https://lge-static.ottera.tv/prod/kwa/linear_channel/anamorphic-logo/400x200/lg_channel_logo_400x200.png
 LG#191 Porta TV#https://d3bd0tgyk368z1.cloudfront.net/feeds/epg/sofa/podfbr_LG_Artwork/Logo.png
 LG#192 DiaTV#http://d3bd0tgyk368z1.cloudfront.net/feeds/diatv/Logo.png
 LG#193 Podpah#http://img.platform.wurl.dev/channel/2384/lg/38647e/LG-Logo-PNG-100x100_v1.png
 LG#194 TV Flow#https://lge-static.ottera.tv/prod/gpf/linear_channel/anamorphic-logo/400x200/logo_flow.png
 LG#195 Manual do Mundo#http://img.platform.wurl.dev/channel/2381/lg/e1a8b6/LG-Logo-PNG-100x100_v1.png
 LG#198 Caras+#https://lge-static.ottera.tv/prod/prf/linear_channel/anamorphic-logo/400x200/lg_channel_logo_400x200.png
-LG#205 IA Channel#https://lge-static.ottera.tv/prod/ter/linear_channel/anamorphic-logo/400x200/ia_channel_coolvetica_fonte.png
 LG#206 Canal Like+#https://lge-static.ottera.tv/prod/cnl/linear_channel/anamorphic-logo/400x200/horizontal_transparente_400x200.png
 LG#209 TVPS#https://d3bd0tgyk368z1.cloudfront.net/feeds/epg/tvps-LGBR/Logo+-+400x200.png
 LG#230 Receitas FAST#https://preview-amagicloud-globo-live-globo-live.cloudport.amagi.tv/Images/S3/LGreceitasLOGOCOLOR-400x200.png
@@ -570,7 +566,7 @@ LG#818 People Are Awesome#http://img.platform.wurl.dev/channel/1161/lg/f9dc8b/LG
 LG#820 Fit Dance#http://img.platform.wurl.dev/channel/2377/lg/dd1e51/LG-Logo-PNG-100x100_v1.png
 LG#821 PFL MMA#https://images.pluto.tv/channels/64f6180130ab3300083d896b/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png
 LG#822 SFT Combat#https://lge-static.ottera.tv/prod/hrm/linear_channel/anamorphic-logo/400x200/fc8sy-v4ix9wydbfbegukocveydophhpdmhxe8e_vka_copy.png
-LG#824 World Billiards TV#http://accio.its-newid.net/channel/newid_003/lg_channels/img/default/channel_logo/channel_logo.png
+LG#824 World Billiards TV#http://accio.its-newid.net/channel/newid_003/lg_channels/img/channel_logo/default/channel_logo.png
 LG#825 Billiard TV#https://image.xumo.com/v1/channels/channel/99992250/400x200.png?type=white_cropped
 LG#826 Waypoint TV#https://image.xumo.com/v1/channels/channel/99992493/400x200.png?type=white_cropped
 LG#829 GLORY Kickboxing#http://img.platform.wurl.dev/channel/1360/lg/e8ee82/LG-Logo-PNG-100x100_v2.png
@@ -589,11 +585,11 @@ LG#854 Stingray Hip Hop#https://epg.sam.stingray.com/IMAGE/133ADS/lg-direct/Chan
 LG#855 Stingray Today's Latin Pop#https://epg.sam.stingray.com/IMAGE/190ADS/lg-direct/Channel_Logo_296x200.png
 LG#856 Stingray Hit List#https://epg.sam.stingray.com/IMAGE/107ADS/lg-direct/Channel_Logo_272x200.png
 LG#857 Stingray Greatest Holiday Hits#https://epg.sam.stingray.com/IMAGE/155ADS-H/lg-direct/Channel_Logo_398x200.png
-LG#858 Stingray Hot Country#https://epg.sam.stingray.com/IMAGE/108ADS/lg-direct/Channel_Logo_272x200.png
-LG#859 Stingray Soul Storm#https://epg.sam.stingray.com/IMAGE/134ADS/lg-direct/Channel_Logo_296x200.png
+LG#858 Stingray Hot Country Christmas#https://epg.sam.stingray.com/IMAGE/108ADS-H/lg-direct/Channel_Logo_356x200.png
+LG#859 Stingray Soul Storm Christmas#https://epg.sam.stingray.com/IMAGE/134ADS-H/lg-direct/Channel_Logo_354x200.png
 LG#860 Stingray Remember the 80's#https://epg.sam.stingray.com/IMAGE/128ADS/lg-direct/Channel_Logo_272x200.png
 LG#861 Tik Tok Radio By Stingray Brasil#https://epg.sam.stingray.com/IMAGE/385ADS/lg-direct/Channel_Logo_303x200.png
-LG#862 Qello Concerts By Stingray (International)#https://epg.sam.stingray.com/IMAGE/QELLO001/lg-direct/Channel_Logo_372x157.png
+LG#862 Qello Concerts By Stingray#https://epg.sam.stingray.com/IMAGE/QELLO001/lg-direct/Channel_Logo_372x157.png
 LG#863 ZenLIFE by Stingray#https://epg.sam.stingray.com/IMAGE/ZEN-001/lg-direct/Channel_Logo_551x200.png
 LG#883 Minha Vênus#http://accio.its-newid.net/channel/newid_205/lg_channels/img/channel_logo/default/channel_logo.png
 LG#884 Friendly Rivalry#http://accio.its-newid.net/channel/newid_209/lg_channels/img/channel_logo/default/channel_logo.png
