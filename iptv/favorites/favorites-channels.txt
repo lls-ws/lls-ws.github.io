@@ -63,6 +63,7 @@
 #IPTV-org#Classique TV (360p)
 #IPTV-org#CNN Brasil (1080p)
 #IPTV-org#COM Brasil (720p)
+#IPTV-org#Combate (1080p)
 #IPTV-org#Combate (720p)
 #IPTV-org#Comedy Central Brasil (480p)
 #IPTV-org#Comedy Central Pluto TV BR
@@ -261,6 +262,7 @@
 #IPTV-org#Rede NGT (1080p)
 #IPTV-org#Rede Premium TV (720p)
 #IPTV-org#Rede RC (720p) [Not 24/7]
+#IPTV-org#REDE SBC
 #IPTV-org#Rede Seculo 21 (720p)
 #IPTV-org#Rede SPTV (360p)
 #IPTV-org#Rede TV! (720p)
@@ -427,6 +429,7 @@
 #IPTV-org#VEJA+ TV (1080p)
 #IPTV-org#VRT Channel (720p)
 #IPTV-org#WooHoo (720p)
+#IPTV-org#Xsports (576i)
 #LG#126 Veja+
 #LG#127 Jovem Pan
 #LG#129 Bloomberg TV+
@@ -446,6 +449,7 @@
 #LG#144 Pluto TV Canal UOL
 #LG#146 Superfinanças
 #LG#147 AuriVerde Brasil
+#LG#150 NewBrasil
 #LG#151 Terraviva
 #LG#152 Canal Rural
 #LG#153 Brintv
@@ -471,10 +475,12 @@
 #LG#194 TV Flow
 #LG#195 Manual do Mundo
 #LG#198 CARAS+
+#LG#205 AdoroCinema
 #LG#205 IA Channel
 #LG#206 Canal Like+
 #LG#209 TVPS
 #LG#230 Receitas FAST
+#LG#231 Sabor & Arte
 #LG#232 Tastemade
 #LG#236 Homeful
 #LG#237 NEW KFOOD
