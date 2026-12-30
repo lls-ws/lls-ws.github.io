@@ -1,6 +1,6 @@
 ==========================================================
-Perfil: samsung | Verificação em: 23/12/2026 às 15:41:08
-Total testado: 63 | Com problema: 5
+Perfil: samsung | Verificação em: 30/12/2026 às 15:56:01
+Total testado: 63 | Com problema: 14
 ==========================================================
 IPTV-org#AMC Latin America Brazil (720p)  |  Grupo: [OFF]  |  Erro: TIMEOUT / SEM RESPOSTA
     URL: http://170.83.49.66:8083/AMCHD/index.m3u8
@@ -10,5 +10,23 @@ IPTV-org#History 2 Latin America Brazil (720p)  |  Grupo: [OFF]  |  Erro: TIMEOU
     URL: http://45.177.114.114/HISTORY_2/index.m3u8
 IPTV-org#Sony Movies (Brazil) (720p)  |  Grupo: [OFF]  |  Erro: TIMEOUT / SEM RESPOSTA
     URL: http://45.177.114.115/SONY_MOVIES/index.m3u8
+IPTV-org#Telecine Action (1080p)  |  Grupo: [Telecine]  |  Erro: TIMEOUT / SEM RESPOSTA
+    URL: http://46.151.196.223:14326
 Movieark#Spark TV Luz E Amor  |  Grupo: [Romance]  |  Erro: HTTP 400
     URL: https://17aaa99d12174024acbe552cc2f26b17.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCL-br_SparkTVLuzyAmor/playlist.m3u8?ads.wurl_channel=1042&ads.wurl_name=SparkTVLuzyAmor&ads.coppa=0&ads.device_id={{DID}}&ads.dnt={{DNT}}&ads.us_privacy={{UsPrivacy}}&ads.gdpr={{Gdpr}}&ads.app_name={{appName}}&ads.app_bundle={{appPackage}}&ads.app_store_url={{AppStoreUrl}}&ads.ifa_type=%7BIFA_TYPE%7D&ads.custom=%7BCUSTOM%7D&ads.video_id=66ebc0dcd4f4b36851a814b9&ads.consent={{GdprConsent}}
+LG#902 Pluto TV Filmes Ação  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+LG#903 Pluto TV Cine Comédia  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
+LG#904 Pluto TV Cine Drama  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+LG#905 Pluto TV Cine Terror  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+LG#906 Filmes Suspense  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
+LG#908 Pluto TV Cine Clássicos  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+LG#912 Pluto TV Ficção Científica  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+LG#913 Pluto TV Cine Família  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8

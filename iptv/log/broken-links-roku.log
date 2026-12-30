@@ -1,8 +1,30 @@
 ==========================================================
-Perfil: roku | Verificação em: 23/12/2026 às 15:39:25
-Total testado: 66 | Com problema: 2
+Perfil: roku | Verificação em: 30/12/2026 às 15:54:36
+Total testado: 66 | Com problema: 13
 ==========================================================
 IPTV-org#AMC Latin America Brazil (720p)  |  Grupo: [OFF]  |  Erro: TIMEOUT / SEM RESPOSTA
     URL: http://170.83.49.66:8083/AMCHD/index.m3u8
+IPTV-org#Nickelodeon Toons (720p)  |  Grupo: [Nickelodeon]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
 IPTV-org#NickOnline HD (720p)  |  Grupo: [Nickelodeon]  |  Erro: HTTP 218
     URL: https://x1colegal.com/hls/stream.m3u8
+IPTV-org#The Pet Collective Brazil (720p)  |  Grupo: [Diversos]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
+WhaleTVPlus#Scifi World  |  Grupo: [Ficção]  |  Erro: HTTP 404
+    URL: https://streams2.sofast.tv/ptnr-whaletv/title-SCIFI-WORLD-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/793a5e43-6bf1-4088-a10c-819b89538a54/manifest.m3u8?ads.tag_id=148557&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.ic=IAB1&ads.url=&ads.channel_name=Scifi+World&ads.wtv_channel_id=0552&ads.content_id=&ads.content_genre=Movies+and+Series&ads.content_title=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.language=&ads.content_len=&ads.rating=12%2B&ads.content_producer_name=SoFast_SoFast_ScifiWorld&ads.content_categories=IAB1-5%2CIAB1-7%2CIAB9-26&ads.content_custom_1_param=SoFast&ads.content_custom_2_param=M%2CF&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tv_language=&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.device_model=&ads.tv_model=&ads.gdpr=0&ads.gdpr_consent=&ads.did=ff4c0917-443b-4038-84fb-584c960b6b89&ads.dnt=0&ads.lmt=&ads.coppa=0&ads.us_privacy=1YNN&ads.min_dur=5&ads.max_dur=30&ads.sid=ff4c0917-443b-4038-84fb-584c960b6b89&ads.h=&ads.w=&ads.placement=1&ads.ap=1&ads.mute=0&ads.skip=0
+IPTV-org#Pluto TV Filmes de Luta  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
+IPTV-org#Pluto TV Terror Trash  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+LG#904 Pluto TV Cine Drama  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+LG#905 Pluto TV Cine Terror  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+LG#906 Filmes Suspense  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
+LG#908 Pluto TV Cine Clássicos  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+LG#912 Pluto TV Ficção Científica  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+LG#913 Pluto TV Cine Família  |  Grupo: [Pluto]  |  Erro: HTTP 429
+    URL: https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8

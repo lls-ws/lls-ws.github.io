@@ -15,7 +15,7 @@ IPTV-org#Pluto TV Filmes de Luta#Pluto
 IPTV-org#Pluto TV Terror Trash#Pluto
 IPTV-org#Sony Channel (Brazil) (720p)#Sony
 IPTV-org#Sony Movies (Brazil) (720p)#OFF
-IPTV-org#Telecine Action (1080p)#Telecine
+IPTV-org#Telecine Action (1080p)#OFF
 IPTV-org#Telecine Cult#Telecine
 IPTV-org#Telecine Fun#Telecine
 IPTV-org#Telecine Premium#Telecine

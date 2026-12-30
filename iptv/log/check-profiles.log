@@ -11,20 +11,20 @@
 [010/066] Testando: IPTV-org#NCIS                       -> [OK]
 [011/066] Testando: IPTV-org#Nickelodeon Classico (720p) -> [OK]
 [012/066] Testando: IPTV-org#Nickelodeon Teen (720p)    -> [OK]
-[013/066] Testando: IPTV-org#Nickelodeon Toons (720p)   -> [OK]
+[013/066] Testando: IPTV-org#Nickelodeon Toons (720p)   -> [FALHA: HTTP 429]
 [014/066] Testando: IPTV-org#NickOnline HD (720p)       -> [FALHA: HTTP 218]
-[015/066] Testando: IPTV-org#The Pet Collective Brazil (720p) -> [OK]
+[015/066] Testando: IPTV-org#The Pet Collective Brazil (720p) -> [FALHA: HTTP 429]
 [016/066] Testando: LG#897 Xumo Filmes Grátis          -> [OK]
 [017/066] Testando: Movieark#Filmelier TV Paixão       -> [OK]
 [018/066] Testando: Movieark#Malhação Fast            -> [OK]
 [019/066] Testando: Movieark#Romance Channel            -> [OK]
 [020/066] Testando: WhaleTVPlus#Filmzie                 -> [OK]
-[021/066] Testando: WhaleTVPlus#Scifi World             -> [OK]
+[021/066] Testando: WhaleTVPlus#Scifi World             -> [FALHA: HTTP 404]
 [022/066] Testando: IPTV-org#Pluto TV Cine Crime        -> [OK]
 [023/066] Testando: IPTV-org#Pluto TV Cine Inspiracao   -> [OK]
 [024/066] Testando: IPTV-org#Pluto TV Filmes Aventura   -> [OK]
-[025/066] Testando: IPTV-org#Pluto TV Filmes de Luta    -> [OK]
-[026/066] Testando: IPTV-org#Pluto TV Terror Trash      -> [OK]
+[025/066] Testando: IPTV-org#Pluto TV Filmes de Luta    -> [FALHA: HTTP 429]
+[026/066] Testando: IPTV-org#Pluto TV Terror Trash      -> [FALHA: HTTP 429]
 [027/066] Testando: IPTV-org#Sony Channel (Brazil) (720p) -> [OK]
 [028/066] Testando: IPTV-org#Telecine Cult              -> [OK]
 [029/066] Testando: IPTV-org#Telecine Fun               -> [OK]
@@ -34,12 +34,12 @@
 [033/066] Testando: LG#901 Pluto TV Cine Sucessos       -> [OK]
 [034/066] Testando: LG#902 Pluto TV Filmes Ação       -> [OK]
 [035/066] Testando: LG#903 Pluto TV Cine Comédia       -> [OK]
-[036/066] Testando: LG#904 Pluto TV Cine Drama          -> [OK]
-[037/066] Testando: LG#905 Pluto TV Cine Terror         -> [OK]
-[038/066] Testando: LG#906 Filmes Suspense              -> [OK]
-[039/066] Testando: LG#908 Pluto TV Cine Clássicos     -> [OK]
-[040/066] Testando: LG#912 Pluto TV Ficção Científica -> [OK]
-[041/066] Testando: LG#913 Pluto TV Cine Família       -> [OK]
+[036/066] Testando: LG#904 Pluto TV Cine Drama          -> [FALHA: HTTP 429]
+[037/066] Testando: LG#905 Pluto TV Cine Terror         -> [FALHA: HTTP 429]
+[038/066] Testando: LG#906 Filmes Suspense              -> [FALHA: HTTP 429]
+[039/066] Testando: LG#908 Pluto TV Cine Clássicos     -> [FALHA: HTTP 429]
+[040/066] Testando: LG#912 Pluto TV Ficção Científica -> [FALHA: HTTP 429]
+[041/066] Testando: LG#913 Pluto TV Cine Família       -> [FALHA: HTTP 429]
 [042/066] Testando: LG#915 Runtime                      -> [OK]
 [043/066] Testando: LG#916 CinEspanto                   -> [OK]
 [044/066] Testando: LG#917 Runtime Crime                -> [OK]
@@ -65,7 +65,7 @@
 [064/066] Testando: SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL) -> [OK]
 [065/066] Testando: SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL) -> [OK]
 [066/066] Testando: SamsungTVPlus#2732 Moviesphere (BR) -> [OK]
-Resumo [roku]: 66 testados | 2 com problema
+Resumo [roku]: 66 testados | 13 com problema
 Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/broken-links-roku.log
 
 === Verificando canais ativos (incluindo OFF) [samsung] ===
@@ -81,8 +81,7 @@ Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/lo
 [009/063] Testando: IPTV-org#Pluto TV Cine Comedia Romantica -> [OK]
 [010/063] Testando: IPTV-org#Pluto TV Cine Romance      -> [OK]
 [011/063] Testando: IPTV-org#Sony Movies (Brazil) (720p) -> [FALHA: TIMEOUT / SEM RESPOSTA]
-[012/063] Testando: IPTV-org#Telecine Action (1080p)    -> tr: write error: Broken pipe
-[OK]
+[012/063] Testando: IPTV-org#Telecine Action (1080p)    -> [FALHA: TIMEOUT / SEM RESPOSTA]
 [013/063] Testando: IPTV-org#TLC Latin America Brazil (720p) -> tr: write error: Broken pipe
 [OK]
 [014/063] Testando: LG#918 Runtime Romance              -> [OK]
@@ -102,14 +101,14 @@ Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/lo
 [028/063] Testando: LG#161 Sony One Emoções           -> [OK]
 [029/063] Testando: LG#900 Dark Matter TV Brazil        -> [OK]
 [030/063] Testando: LG#901 Pluto TV Cine Sucessos       -> [OK]
-[031/063] Testando: LG#902 Pluto TV Filmes Ação       -> [OK]
-[032/063] Testando: LG#903 Pluto TV Cine Comédia       -> [OK]
-[033/063] Testando: LG#904 Pluto TV Cine Drama          -> [OK]
-[034/063] Testando: LG#905 Pluto TV Cine Terror         -> [OK]
-[035/063] Testando: LG#906 Filmes Suspense              -> [OK]
-[036/063] Testando: LG#908 Pluto TV Cine Clássicos     -> [OK]
-[037/063] Testando: LG#912 Pluto TV Ficção Científica -> [OK]
-[038/063] Testando: LG#913 Pluto TV Cine Família       -> [OK]
+[031/063] Testando: LG#902 Pluto TV Filmes Ação       -> [FALHA: HTTP 429]
+[032/063] Testando: LG#903 Pluto TV Cine Comédia       -> [FALHA: HTTP 429]
+[033/063] Testando: LG#904 Pluto TV Cine Drama          -> [FALHA: HTTP 429]
+[034/063] Testando: LG#905 Pluto TV Cine Terror         -> [FALHA: HTTP 429]
+[035/063] Testando: LG#906 Filmes Suspense              -> [FALHA: HTTP 429]
+[036/063] Testando: LG#908 Pluto TV Cine Clássicos     -> [FALHA: HTTP 429]
+[037/063] Testando: LG#912 Pluto TV Ficção Científica -> [FALHA: HTTP 429]
+[038/063] Testando: LG#913 Pluto TV Cine Família       -> [FALHA: HTTP 429]
 [039/063] Testando: LG#915 Runtime                      -> [OK]
 [040/063] Testando: LG#916 CinEspanto                   -> [OK]
 [041/063] Testando: LG#917 Runtime Crime                -> [OK]
@@ -135,7 +134,8 @@ Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/lo
 [061/063] Testando: SamsungTVPlus#2646 Adrenalina Pura TV (BR) (Substituto TCL) -> [OK]
 [062/063] Testando: SamsungTVPlus#2670 Adrenalina Pura TV Halloween (BR) (Substituto TCL) -> [OK]
 [063/063] Testando: SamsungTVPlus#2732 Moviesphere (BR) -> [OK]
-Resumo [samsung]: 63 testados | 5 com problema
+Resumo [samsung]: 63 testados | 14 com problema
+  [OFF -> samsung] Movidos para OFF (TIMEOUT): Telecine Action
 Relatório salvo em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/log/broken-links-samsung.log
 
 === 1. Detectando novos canais para news-channels.log ===
@@ -180,13 +180,13 @@ Formatando nomes configurados em format-names.txt [roku]...
 Ordenando playlist por prioridade de grupos (groups-map-order-roku.txt) [roku]...
 Playlist ordenada com sucesso! (65 canais organizados)
 === Gerando playlist final [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/LLS_TV-samsung.m3u ===
-Playlist gerada com sucesso! Total de canais: 59
+Playlist gerada com sucesso! Total de canais: 58
 Limpando tags, números e palavras configuradas em clean-words.txt [samsung]...
 Formatando nomes configurados em format-names.txt [samsung]...
 Ordenando playlist por prioridade de grupos (groups-map-order-samsung.txt) [samsung]...
-Playlist ordenada com sucesso! (59 canais organizados)
+Playlist ordenada com sucesso! (58 canais organizados)
 Resumo de provedores atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/m3u-sources.md
 Resumo de EPG atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/epg-sources.md (Total: 64)
 Balanço final atualizado em: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/docs/channels-summary.md (66 total | 46 com EPG | 20 sem EPG)
-EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 894 programas)
-EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (45 canais | 1163 programas)
+EPG filtrado gerado [roku]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/roku/guide-roku.xml (49 canais | 943 programas)
+EPG filtrado gerado [samsung]: /home/runner/work/lls-ws.github.io/lls-ws.github.io/iptv/profiles/samsung/guide-samsung.xml (44 canais | 1177 programas)
